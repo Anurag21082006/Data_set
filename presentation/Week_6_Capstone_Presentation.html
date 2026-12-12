@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NovaCart Capstone Presentation</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; font-family:'Segoe UI',system-ui,sans-serif; }
+  body { background:#0F172A; color:#1E293B; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:100vh; }
+  .deck { width:92vw; max-width:1160px; aspect-ratio:16/9; background:#F8FAFC; border-radius:12px; overflow:hidden; box-shadow:0 24px 60px rgba(0,0,0,0.45); position:relative; }
+  .slide { display:none; width:100%; height:100%; flex-direction:column; }
+  .slide.active { display:flex; }
+  .hdr { background:#1E3A8A; color:#fff; padding:18px 32px; }
+  .hdr h2 { font-size:24px; }
+  .hdr p { color:#BFDBFE; font-size:13px; margin-top:4px; }
+  .body { padding:20px 32px; flex:1; overflow:auto; display:flex; flex-direction:column; justify-content:center; gap:14px; }
+  .cover { background:linear-gradient(135deg,#1E3A8A,#0F766E); color:#fff; padding:60px; justify-content:center; }
+  .cover h1 { font-size:44px; line-height:1.15; margin:12px 0; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .card { background:#fff; border:1px solid #CBD5E1; border-top:4px solid #2563EB; border-radius:8px; padding:16px; }
+  .card h3 { color:#1E3A8A; margin-bottom:8px; font-size:16px; }
+  .card ul { padding-left:18px; line-height:1.55; font-size:13.5px; }
+  img.viz { max-width:100%; max-height:430px; object-fit:contain; margin:0 auto; display:block; border-radius:6px; border:1px solid #E2E8F0; background:#fff; }
+  .controls { margin-top:14px; display:flex; gap:12px; align-items:center; color:#E2E8F0; font-size:14px; }
+  button { padding:8px 18px; border-radius:6px; border:none; background:#2563EB; color:#fff; font-weight:600; cursor:pointer; }
+  button:hover { background:#1D4ED8; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <div class="slide active cover">
+    <div style="letter-spacing:.08em;font-weight:700;color:#99F6E4;">INTERNNOVA DATA ANALYTICS — WEEK 6 CAPSTONE</div>
+    <h1>NovaCart E-Commerce &amp; Customer Analytics</h1>
+    <p style="font-size:18px;color:#E2E8F0;">Git/GitHub Workflow • Python Cleaning &amp; EDA • Power BI Star Schema • Business Strategy</p>
+    <div style="margin-top:36px;font-size:15px;"><strong>Anurag Pandey</strong> | B.Tech CSE, ITM SLS Baroda University | December 2026</div>
+  </div>
+  <div class="slide"><div class="hdr"><h2>1. Problem Statement &amp; Architecture</h2><p>From 1,228 noisy logs to executive business strategy</p></div>
+    <div class="body"><div class="grid2">
+      <div class="card"><h3>Business Challenge</h3><ul><li>Strong 2026 growth ($379.9K net revenue), yet uneven margins and high returns in Fashion &amp; Central region.</li><li>Need quantitative correlation, outlier, and cohort diagnostics.</li></ul></div>
+      <div class="card" style="border-top-color:#0F766E"><h3>Technical Stack</h3><ul><li>Git 2.52 repository with 5 atomic commits on <code>main</code>.</li><li>Python (<code>pandas</code>, <code>seaborn</code>, Jupyter) + Power BI (<code>.pbip</code>, TMDL, DAX).</li></ul></div>
+    </div></div>
+  </div>
+  <div class="slide"><div class="hdr"><h2>2. Data Cleaning &amp; Star Schema</h2><p>Removed 20 duplicates, 8 invalid rows, fixed 6 extreme delivery anomalies</p></div>
+    <div class="body"><img class="viz" src="../power_bi_project/screenshots/pbi_01_data_model_star_schema.png" /></div>
+  </div>
+  <div class="slide"><div class="hdr"><h2>3. Monthly Seasonality &amp; Growth</h2><p>FY 2026: $379,870.60 Net Revenue | $132,954.60 Profit (35.0% Margin) | 1200 Orders</p></div>
+    <div class="body"><img class="viz" src="../visualizations/01_monthly_revenue_profit_trend.png" /></div>
+  </div>
+  <div class="slide"><div class="hdr"><h2>4. Category Margin vs. Return Risk</h2><p>Electronics leads revenue ($168.8K); Home &amp; Living leads profit ($41.2K); Fashion has 20.1% returns</p></div>
+    <div class="body"><img class="viz" src="../visualizations/02_category_revenue_profit_margin.png" /></div>
+  </div>
+  <div class="slide"><div class="hdr"><h2>5. Segments &amp; Channels</h2><p>Corporate AOV = $573.84; Email &amp; Referral outperform Paid Social margins by +6–7 pts</p></div>
+    <div class="body"><img class="viz" src="../visualizations/03_customer_segment_channel_analysis.png" /></div>
+  </div>
+  <div class="slide"><div class="hdr"><h2>6. Correlation &amp; Outlier Analysis</h2><p>Delivery_Days vs Rating (r = -0.587) &amp; Discount Erosion (r = -0.380)</p></div>
+    <div class="body"><div class="grid2"><img class="viz" src="../visualizations/04_correlation_heatmap.png" /><img class="viz" src="../visualizations/06_discount_margin_and_outliers.png" /></div></div>
+  </div>
+  <div class="slide"><div class="hdr"><h2>7. Logistics SLA Bottleneck</h2><p>Central averages 5.88 delivery days (3.86 rating, 17.6% return rate)</p></div>
+    <div class="body"><img class="viz" src="../visualizations/05_delivery_days_vs_rating_returns.png" /></div>
+  </div>
+  <div class="slide"><div class="hdr"><h2>8. Power BI Executive Dashboard</h2><p>5 KPI Cards, 4 Slicers, 5 Interactive Visuals</p></div>
+    <div class="body"><img class="viz" src="../power_bi_project/screenshots/pbi_02_dashboard_overview.png" /></div>
+  </div>
+  <div class="slide"><div class="hdr"><h2>9. Recommendations &amp; Next Steps</h2><p>Four measurable levers to expand profit margin and cut returns</p></div>
+    <div class="body"><div class="grid2">
+      <div class="card" style="border-top-color:#DC2626"><h3>1. Central Fulfillment Hub</h3><ul><li>Cut Central delivery from 5.88d to &le;3.2d; target halving 17.6% returns.</li></ul></div>
+      <div class="card" style="border-top-color:#D97706"><h3>2. Cap Fashion Paid Discounts</h3><ul><li>Cap Paid Social Fashion promos at 15% + add interactive size guides.</li></ul></div>
+      <div class="card" style="border-top-color:#0F766E"><h3>3. Email/Referral Beauty Bundles</h3><ul><li>Shift 20% Paid Social budget toward 60%-margin Beauty &amp; Home bundles.</li></ul></div>
+      <div class="card"><h3>4. Q4 Tiered Corporate Pricing</h3><ul><li>Pre-stage Electronics inventory in Q3 with B2B volume tiers.</li></ul></div>
+    </div></div>
+  </div>
+</div>
+<div class="controls">
+  <button onclick="go(-1)">← Previous</button>
+  <span id="cnt">Slide 1 / 10</span>
+  <button onclick="go(1)">Next →</button>
+</div>
+<script>
+let idx=0; const slides=document.querySelectorAll('.slide');
+function go(d){ slides[idx].classList.remove('active'); idx=(idx+d+slides.length)%slides.length; slides[idx].classList.add('active'); document.getElementById('cnt').textContent=`Slide ${idx+1} / ${slides.length}`; }
+document.addEventListener('keydown', e => { if(e.key==='ArrowRight') go(1); if(e.key==='ArrowLeft') go(-1); });
+</script>
+</body>
+</html>
