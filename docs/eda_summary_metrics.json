@@ -1,0 +1,706 @@
+{
+  "cleaning_audit": {
+    "raw_rows": 1228,
+    "raw_cols": 17,
+    "dropped_legacy_columns": [
+      "Temp_ETL_Flag",
+      "Legacy_Audit_Note"
+    ],
+    "duplicates_removed": 20,
+    "invalid_date_rows_dropped": 2,
+    "invalid_qty_or_price_rows_dropped": 6,
+    "impossible_delivery_days_corrected": 6,
+    "imputed_delivery_days": 40,
+    "imputed_discount_pct": 28,
+    "imputed_acquisition_channel": 18,
+    "imputed_customer_rating": 54,
+    "clean_rows": 1200,
+    "clean_cols": 29
+  },
+  "kpis": {
+    "total_net_revenue": 379870.6,
+    "gross_revenue": 429192.27,
+    "total_profit": 132954.6,
+    "profit_margin_pct": 35.0,
+    "total_orders": 1200,
+    "total_units_sold": 2757,
+    "average_order_value": 316.56,
+    "avg_customer_rating": 4.29,
+    "return_rate_pct": 10.0,
+    "unique_customers": 343
+  },
+  "descriptive_stats": {
+    "Quantity": {
+      "count": 1200,
+      "mean": 2.3,
+      "std": 1.61,
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 2.0,
+      "q75": 3.0,
+      "max": 12.0,
+      "skewness": 2.66
+    },
+    "Unit_Price": {
+      "count": 1200,
+      "mean": 162.2,
+      "std": 158.01,
+      "min": 43.14,
+      "q25": 65.49,
+      "median": 94.23,
+      "q75": 206.84,
+      "max": 805.05,
+      "skewness": 2.48
+    },
+    "Discount_Pct": {
+      "count": 1200,
+      "mean": 12.22,
+      "std": 7.45,
+      "min": 0.0,
+      "q25": 5.0,
+      "median": 10.0,
+      "q75": 15.0,
+      "max": 30.0,
+      "skewness": 0.241
+    },
+    "Net_Sales": {
+      "count": 1200,
+      "mean": 316.56,
+      "std": 488.52,
+      "min": 37.2,
+      "q25": 104.92,
+      "median": 181.85,
+      "q75": 343.4,
+      "max": 8846.06,
+      "skewness": 8.335
+    },
+    "Profit": {
+      "count": 1200,
+      "mean": 110.8,
+      "std": 132.09,
+      "min": -54.98,
+      "q25": 45.16,
+      "median": 75.72,
+      "q75": 129.26,
+      "max": 1886.06,
+      "skewness": 6.662
+    },
+    "Profit_Margin_Pct": {
+      "count": 1200,
+      "mean": 43.08,
+      "std": 13.46,
+      "min": -4.98,
+      "q25": 34.37,
+      "median": 43.26,
+      "q75": 54.01,
+      "max": 66.0,
+      "skewness": -0.328
+    },
+    "Delivery_Days": {
+      "count": 1200,
+      "mean": 3.44,
+      "std": 1.55,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 10.0,
+      "skewness": 1.008
+    },
+    "Customer_Rating": {
+      "count": 1200,
+      "mean": 4.29,
+      "std": 0.43,
+      "min": 2.3,
+      "q25": 4.1,
+      "median": 4.4,
+      "q75": 4.6,
+      "max": 5.0,
+      "skewness": -0.86
+    }
+  },
+  "correlations": {
+    "Quantity": {
+      "Quantity": 1.0,
+      "Unit_Price": -0.059,
+      "Discount_Pct": 0.002,
+      "Net_Sales": 0.482,
+      "Profit": 0.642,
+      "Profit_Margin_Pct": 0.096,
+      "Delivery_Days": -0.018,
+      "Customer_Rating": 0.019,
+      "Is_Returned": -0.001
+    },
+    "Unit_Price": {
+      "Quantity": -0.059,
+      "Unit_Price": 1.0,
+      "Discount_Pct": -0.053,
+      "Net_Sales": 0.624,
+      "Profit": 0.401,
+      "Profit_Margin_Pct": -0.72,
+      "Delivery_Days": -0.006,
+      "Customer_Rating": -0.011,
+      "Is_Returned": -0.041
+    },
+    "Discount_Pct": {
+      "Quantity": 0.002,
+      "Unit_Price": -0.053,
+      "Discount_Pct": 1.0,
+      "Net_Sales": -0.119,
+      "Profit": -0.261,
+      "Profit_Margin_Pct": -0.38,
+      "Delivery_Days": 0.02,
+      "Customer_Rating": -0.065,
+      "Is_Returned": 0.115
+    },
+    "Net_Sales": {
+      "Quantity": 0.482,
+      "Unit_Price": 0.624,
+      "Discount_Pct": -0.119,
+      "Net_Sales": 1.0,
+      "Profit": 0.893,
+      "Profit_Margin_Pct": -0.389,
+      "Delivery_Days": 0.003,
+      "Customer_Rating": -0.008,
+      "Is_Returned": -0.021
+    },
+    "Profit": {
+      "Quantity": 0.642,
+      "Unit_Price": 0.401,
+      "Discount_Pct": -0.261,
+      "Net_Sales": 0.893,
+      "Profit": 1.0,
+      "Profit_Margin_Pct": -0.161,
+      "Delivery_Days": 0.002,
+      "Customer_Rating": 0.007,
+      "Is_Returned": -0.031
+    },
+    "Profit_Margin_Pct": {
+      "Quantity": 0.096,
+      "Unit_Price": -0.72,
+      "Discount_Pct": -0.38,
+      "Net_Sales": -0.389,
+      "Profit": -0.161,
+      "Profit_Margin_Pct": 1.0,
+      "Delivery_Days": -0.012,
+      "Customer_Rating": 0.058,
+      "Is_Returned": -0.066
+    },
+    "Delivery_Days": {
+      "Quantity": -0.018,
+      "Unit_Price": -0.006,
+      "Discount_Pct": 0.02,
+      "Net_Sales": 0.003,
+      "Profit": 0.002,
+      "Profit_Margin_Pct": -0.012,
+      "Delivery_Days": 1.0,
+      "Customer_Rating": -0.587,
+      "Is_Returned": 0.108
+    },
+    "Customer_Rating": {
+      "Quantity": 0.019,
+      "Unit_Price": -0.011,
+      "Discount_Pct": -0.065,
+      "Net_Sales": -0.008,
+      "Profit": 0.007,
+      "Profit_Margin_Pct": 0.058,
+      "Delivery_Days": -0.587,
+      "Customer_Rating": 1.0,
+      "Is_Returned": -0.539
+    },
+    "Is_Returned": {
+      "Quantity": -0.001,
+      "Unit_Price": -0.041,
+      "Discount_Pct": 0.115,
+      "Net_Sales": -0.021,
+      "Profit": -0.031,
+      "Profit_Margin_Pct": -0.066,
+      "Delivery_Days": 0.108,
+      "Customer_Rating": -0.539,
+      "Is_Returned": 1.0
+    }
+  },
+  "outliers_iqr": {
+    "Net_Sales": {
+      "q1": 104.92,
+      "q3": 343.4,
+      "iqr": 238.48,
+      "lower_bound": -252.8,
+      "upper_bound": 701.11,
+      "outlier_count": 103,
+      "outlier_pct": 8.58
+    },
+    "Profit": {
+      "q1": 45.16,
+      "q3": 129.26,
+      "iqr": 84.1,
+      "lower_bound": -80.99,
+      "upper_bound": 255.42,
+      "outlier_count": 85,
+      "outlier_pct": 7.08
+    },
+    "Delivery_Days": {
+      "q1": 2.0,
+      "q3": 4.0,
+      "iqr": 2.0,
+      "lower_bound": -1.0,
+      "upper_bound": 7.0,
+      "outlier_count": 22,
+      "outlier_pct": 1.83
+    },
+    "Discount_Pct": {
+      "q1": 5.0,
+      "q3": 15.0,
+      "iqr": 10.0,
+      "lower_bound": -10.0,
+      "upper_bound": 30.0,
+      "outlier_count": 0,
+      "outlier_pct": 0.0
+    }
+  },
+  "monthly": [
+    {
+      "Order_Month_Num": 1,
+      "Order_Month": "Jan",
+      "Orders": 72,
+      "Revenue": 26637.54,
+      "Profit": 9158.54,
+      "Avg_Order_Value": 369.97,
+      "Margin_Pct": 34.38
+    },
+    {
+      "Order_Month_Num": 2,
+      "Order_Month": "Feb",
+      "Orders": 65,
+      "Revenue": 13742.4,
+      "Profit": 6007.4,
+      "Avg_Order_Value": 211.42,
+      "Margin_Pct": 43.71
+    },
+    {
+      "Order_Month_Num": 3,
+      "Order_Month": "Mar",
+      "Orders": 82,
+      "Revenue": 34134.53,
+      "Profit": 10847.53,
+      "Avg_Order_Value": 416.27,
+      "Margin_Pct": 31.78
+    },
+    {
+      "Order_Month_Num": 4,
+      "Order_Month": "Apr",
+      "Orders": 88,
+      "Revenue": 21707.4,
+      "Profit": 8403.4,
+      "Avg_Order_Value": 246.68,
+      "Margin_Pct": 38.71
+    },
+    {
+      "Order_Month_Num": 5,
+      "Order_Month": "May",
+      "Orders": 94,
+      "Revenue": 36088.37,
+      "Profit": 12192.37,
+      "Avg_Order_Value": 383.92,
+      "Margin_Pct": 33.78
+    },
+    {
+      "Order_Month_Num": 6,
+      "Order_Month": "Jun",
+      "Orders": 98,
+      "Revenue": 30868.79,
+      "Profit": 11775.79,
+      "Avg_Order_Value": 314.99,
+      "Margin_Pct": 38.15
+    },
+    {
+      "Order_Month_Num": 7,
+      "Order_Month": "Jul",
+      "Orders": 108,
+      "Revenue": 31427.88,
+      "Profit": 10962.88,
+      "Avg_Order_Value": 291.0,
+      "Margin_Pct": 34.88
+    },
+    {
+      "Order_Month_Num": 8,
+      "Order_Month": "Aug",
+      "Orders": 96,
+      "Revenue": 36552.12,
+      "Profit": 13084.12,
+      "Avg_Order_Value": 380.75,
+      "Margin_Pct": 35.8
+    },
+    {
+      "Order_Month_Num": 9,
+      "Order_Month": "Sep",
+      "Orders": 102,
+      "Revenue": 27344.96,
+      "Profit": 10277.96,
+      "Avg_Order_Value": 268.09,
+      "Margin_Pct": 37.59
+    },
+    {
+      "Order_Month_Num": 10,
+      "Order_Month": "Oct",
+      "Orders": 122,
+      "Revenue": 36359.37,
+      "Profit": 13135.37,
+      "Avg_Order_Value": 298.03,
+      "Margin_Pct": 36.13
+    },
+    {
+      "Order_Month_Num": 11,
+      "Order_Month": "Nov",
+      "Orders": 138,
+      "Revenue": 41174.71,
+      "Profit": 13790.71,
+      "Avg_Order_Value": 298.37,
+      "Margin_Pct": 33.49
+    },
+    {
+      "Order_Month_Num": 12,
+      "Order_Month": "Dec",
+      "Orders": 135,
+      "Revenue": 43832.53,
+      "Profit": 13318.53,
+      "Avg_Order_Value": 324.69,
+      "Margin_Pct": 30.39
+    }
+  ],
+  "by_quarter": [
+    {
+      "Order_Quarter": "Q1",
+      "Orders": 219,
+      "Revenue": 74514.47,
+      "Profit": 26013.47,
+      "Margin_Pct": 34.91
+    },
+    {
+      "Order_Quarter": "Q2",
+      "Orders": 280,
+      "Revenue": 88664.56,
+      "Profit": 32371.56,
+      "Margin_Pct": 36.51
+    },
+    {
+      "Order_Quarter": "Q3",
+      "Orders": 306,
+      "Revenue": 95324.96,
+      "Profit": 34324.96,
+      "Margin_Pct": 36.01
+    },
+    {
+      "Order_Quarter": "Q4",
+      "Orders": 395,
+      "Revenue": 121366.61,
+      "Profit": 40244.61,
+      "Margin_Pct": 33.16
+    }
+  ],
+  "by_category": [
+    {
+      "Category": "Electronics",
+      "Orders": 273,
+      "Units": 539,
+      "Revenue": 168822.9,
+      "Profit": 38982.9,
+      "Avg_Discount": 11.67,
+      "Return_Rate": 7.33,
+      "Avg_Rating": 4.32,
+      "Margin_Pct": 23.09
+    },
+    {
+      "Category": "Home & Living",
+      "Orders": 256,
+      "Units": 528,
+      "Revenue": 103388.01,
+      "Profit": 41170.01,
+      "Avg_Discount": 10.21,
+      "Return_Rate": 7.03,
+      "Avg_Rating": 4.29,
+      "Margin_Pct": 39.82
+    },
+    {
+      "Category": "Fashion",
+      "Orders": 348,
+      "Units": 895,
+      "Revenue": 68001.39,
+      "Profit": 28979.39,
+      "Avg_Discount": 15.68,
+      "Return_Rate": 20.11,
+      "Avg_Rating": 4.22,
+      "Margin_Pct": 42.62
+    },
+    {
+      "Category": "Beauty & Wellness",
+      "Orders": 323,
+      "Units": 795,
+      "Revenue": 39658.3,
+      "Profit": 23822.3,
+      "Avg_Discount": 10.56,
+      "Return_Rate": 3.72,
+      "Avg_Rating": 4.36,
+      "Margin_Pct": 60.07
+    }
+  ],
+  "by_region": [
+    {
+      "Region": "West",
+      "Orders": 385,
+      "Revenue": 119661.64,
+      "Profit": 42138.64,
+      "Avg_Delivery_Days": 2.79,
+      "Avg_Rating": 4.4,
+      "Return_Rate": 8.05,
+      "Margin_Pct": 35.21
+    },
+    {
+      "Region": "North",
+      "Orders": 265,
+      "Revenue": 88566.85,
+      "Profit": 31438.85,
+      "Avg_Delivery_Days": 3.42,
+      "Avg_Rating": 4.31,
+      "Return_Rate": 9.81,
+      "Margin_Pct": 35.5
+    },
+    {
+      "Region": "South",
+      "Orders": 292,
+      "Revenue": 88565.32,
+      "Profit": 29967.32,
+      "Avg_Delivery_Days": 2.79,
+      "Avg_Rating": 4.4,
+      "Return_Rate": 8.56,
+      "Margin_Pct": 33.84
+    },
+    {
+      "Region": "East",
+      "Orders": 133,
+      "Revenue": 49777.64,
+      "Profit": 17977.64,
+      "Avg_Delivery_Days": 4.47,
+      "Avg_Rating": 4.12,
+      "Return_Rate": 12.03,
+      "Margin_Pct": 36.12
+    },
+    {
+      "Region": "Central",
+      "Orders": 125,
+      "Revenue": 33299.15,
+      "Profit": 11432.15,
+      "Avg_Delivery_Days": 5.88,
+      "Avg_Rating": 3.86,
+      "Return_Rate": 17.6,
+      "Margin_Pct": 34.33
+    }
+  ],
+  "by_segment": [
+    {
+      "Customer_Segment": "Corporate",
+      "Customers": 68,
+      "Orders": 229,
+      "Revenue": 131408.33,
+      "Profit": 46243.33,
+      "AOV": 573.84,
+      "Avg_Discount": 11.33,
+      "Return_Rate": 7.86,
+      "Margin_Pct": 35.19
+    },
+    {
+      "Customer_Segment": "Regular",
+      "Customers": 106,
+      "Orders": 367,
+      "Revenue": 99278.99,
+      "Profit": 33652.99,
+      "AOV": 270.51,
+      "Avg_Discount": 12.66,
+      "Return_Rate": 9.54,
+      "Margin_Pct": 33.9
+    },
+    {
+      "Customer_Segment": "New",
+      "Customers": 81,
+      "Orders": 281,
+      "Revenue": 74618.0,
+      "Profit": 24857.0,
+      "AOV": 265.54,
+      "Avg_Discount": 13.19,
+      "Return_Rate": 13.88,
+      "Margin_Pct": 33.31
+    },
+    {
+      "Customer_Segment": "VIP Loyal",
+      "Customers": 88,
+      "Orders": 323,
+      "Revenue": 74565.28,
+      "Profit": 28201.28,
+      "AOV": 230.85,
+      "Avg_Discount": 11.52,
+      "Return_Rate": 8.67,
+      "Margin_Pct": 37.82
+    }
+  ],
+  "by_channel": [
+    {
+      "Acquisition_Channel": "Organic Search",
+      "Orders": 397,
+      "Revenue": 132057.68,
+      "Profit": 46997.68,
+      "Avg_Discount": 11.22,
+      "Return_Rate": 9.82,
+      "Avg_Rating": 4.32,
+      "Margin_Pct": 35.59
+    },
+    {
+      "Acquisition_Channel": "Email Marketing",
+      "Orders": 326,
+      "Revenue": 109338.07,
+      "Profit": 39889.07,
+      "Avg_Discount": 10.89,
+      "Return_Rate": 8.28,
+      "Avg_Rating": 4.29,
+      "Margin_Pct": 36.48
+    },
+    {
+      "Acquisition_Channel": "Paid Social",
+      "Orders": 288,
+      "Revenue": 79542.48,
+      "Profit": 23979.48,
+      "Avg_Discount": 15.75,
+      "Return_Rate": 12.85,
+      "Avg_Rating": 4.25,
+      "Margin_Pct": 30.15
+    },
+    {
+      "Acquisition_Channel": "Referral",
+      "Orders": 189,
+      "Revenue": 58932.37,
+      "Profit": 22088.37,
+      "Avg_Discount": 11.24,
+      "Return_Rate": 8.99,
+      "Avg_Rating": 4.32,
+      "Margin_Pct": 37.48
+    }
+  ],
+  "by_delivery_tier": [
+    {
+      "Delivery_Tier": "Express (1-2d)",
+      "Orders": 332,
+      "Avg_Rating": 4.55,
+      "Return_Rate": 8.43,
+      "Revenue": 101193.27
+    },
+    {
+      "Delivery_Tier": "Slow (5+d)",
+      "Orders": 233,
+      "Avg_Rating": 3.87,
+      "Return_Rate": 16.74,
+      "Revenue": 72142.22
+    },
+    {
+      "Delivery_Tier": "Standard (3-4d)",
+      "Orders": 635,
+      "Avg_Rating": 4.32,
+      "Return_Rate": 8.35,
+      "Revenue": 206535.11
+    }
+  ],
+  "by_payment": [
+    {
+      "Payment_Method": "UPI",
+      "Orders": 499,
+      "Revenue": 156106.26
+    },
+    {
+      "Payment_Method": "Credit Card",
+      "Orders": 365,
+      "Revenue": 125693.9
+    },
+    {
+      "Payment_Method": "Debit Card",
+      "Orders": 223,
+      "Revenue": 66745.56
+    },
+    {
+      "Payment_Method": "Net Banking",
+      "Orders": 113,
+      "Revenue": 31324.88
+    }
+  ],
+  "top_products": [
+    {
+      "Product_ID": "PRD-101",
+      "Product_Name": "ProBook Ultrabook 15\"",
+      "Category": "Electronics",
+      "Orders": 46,
+      "Units": 103,
+      "Revenue": 72166.51,
+      "Profit": 12426.51
+    },
+    {
+      "Product_ID": "PRD-103",
+      "Product_Name": "VisionPro 4K Monitor 27\"",
+      "Category": "Electronics",
+      "Orders": 70,
+      "Units": 139,
+      "Revenue": 44784.21,
+      "Profit": 10729.21
+    },
+    {
+      "Product_ID": "PRD-301",
+      "Product_Name": "ErgoFlex Office Chair",
+      "Category": "Home & Living",
+      "Orders": 63,
+      "Units": 144,
+      "Revenue": 38673.99,
+      "Profit": 14913.99
+    },
+    {
+      "Product_ID": "PRD-302",
+      "Product_Name": "BaristaPro Espresso Maker",
+      "Category": "Home & Living",
+      "Orders": 41,
+      "Units": 98,
+      "Revenue": 30415.17,
+      "Profit": 11795.17
+    },
+    {
+      "Product_ID": "PRD-102",
+      "Product_Name": "SoundMax ANC Headphones",
+      "Category": "Electronics",
+      "Orders": 87,
+      "Units": 171,
+      "Revenue": 28580.19,
+      "Profit": 8915.19
+    },
+    {
+      "Product_ID": "PRD-303",
+      "Product_Name": "PureAir HEPA Purifier",
+      "Category": "Home & Living",
+      "Orders": 70,
+      "Units": 137,
+      "Revenue": 25176.09,
+      "Profit": 10106.09
+    },
+    {
+      "Product_ID": "PRD-104",
+      "Product_Name": "PulseTrack Smartwatch",
+      "Category": "Electronics",
+      "Orders": 70,
+      "Units": 126,
+      "Revenue": 23291.99,
+      "Profit": 6911.99
+    },
+    {
+      "Product_ID": "PRD-202",
+      "Product_Name": "UrbanCraft Denim Jacket",
+      "Category": "Fashion",
+      "Orders": 75,
+      "Units": 217,
+      "Revenue": 20157.69,
+      "Profit": 8439.69
+    }
+  ]
+}
