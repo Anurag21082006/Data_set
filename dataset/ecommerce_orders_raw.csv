@@ -1,0 +1,1229 @@
+Order_ID,Order_Date,Customer_ID,Customer_Segment,Region,Product_ID,Category,Acquisition_Channel,Payment_Method,Quantity,Unit_Price,Discount_Pct,Delivery_Days,Customer_Rating,Return_Status,Temp_ETL_Flag,Legacy_Audit_Note
+ORD-10913,2026-10-17,CUS-0053,VIP Loyal,North,PRD-203,Fashion,Email Marketing,Net Banking,4,82.97,10.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10281,2026-04-19,CUS-0079,Regular,South,PRD-104,Electronics,Email Marketing,Debit Card,3,211.05,5.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10267,2026-04-21,CUS-0143,New, north,PRD-201,Fashion,Email Marketing,UPI,1,93.2,15.0,6.0,3.1,Yes,BATCH_2026_OK,
+ORD-10130,2026-02-04,CUS-0083,Corporate,West,PRD-202,Fashion,Paid Social,UPI,3,109.07,25.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10098,2026-02-26,CUS-0022,Corporate,West,PRD-203,Fashion,Paid Social,UPI,5,81.58,25.0,2.0,4.1,No,BATCH_2026_OK,
+ORD-10241,2026-04-13,CUS-0042,Corporate,North,PRD-203,Fashion,Referral,Net Banking,2,83.41,15.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-10137,2026-02-16,CUS-0150,New,West,PRD-302,Home & Living,Paid Social,Credit Card,3,336.92,15.0,3.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10157,2026-03-13,CUS-0248,VIP Loyal,West,PRD-103,Electronics,Email Marketing,Debit Card,1,363.27,10.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10647,2026-08-02,CUS-0220,New,North,PRD-201,Fashion,Paid Social,UPI,3,94.1,15.0,5.0,3.4,Yes,BATCH_2026_OK,legacy_sync
+ORD-10046,2026-01-15,CUS-0162,VIP Loyal,West,PRD-402,Beauty & Wellness,Paid Social,UPI,1,63.72,15.0,,4.8,No,BATCH_2026_OK,
+ORD-10874,2026-10-20,CUS-0339,New,Central,PRD-401,Beauty & Wellness,Referral,UPI,4,52.2,20.0,,3.6,No,BATCH_2026_OK,
+ORD-11191,2026-12-10,CUS-0045,New,West,PRD-103,Electronics,Referral,UPI,1,357.9,20.0,2.0,3.9,Yes,BATCH_2026_OK,
+ORD-10043,2026-01-28,CUS-0121,New,South,PRD-203,Fashion,Paid Social,UPI,1,83.45,15.0,3.0,5.0,No,BATCH_2026_OK,
+ORD-10537,2026-07-06,CUS-0229,Regular,South,PRD-102,Electronics,Email Marketing,Credit Card,1,184.55,0.0,1.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10310,2026-05-09,CUS-0286,Regular,North,PRD-202,Fashion,Organic Search,Credit Card,1,111.94,15.0,2.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10014,2026-01-30,CUS-0291,Regular,West,PRD-401,Beauty & Wellness,Paid Social,UPI,2,51.4,20.0,4.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10958,2026-11-04,CUS-0062,New,North,PRD-102,Electronics,Paid Social,UPI,2,182.26,10.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10320,2026-05-19,CUS-0119,New,West,PRD-302,Home & Living,Paid Social,Credit Card,3,343.03,10.0,3.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10961,2026-11-25,CUS-0166,Regular,South,PRD-201,Fashion,Organic Search,Net Banking,1,96.07,10.0,4.0,3.7,No,BATCH_2026_OK,
+ORD-10682,2026-08-09,CUS-0279,Corporate,North,PRD-302,Home & Living,Organic Search,Debit Card,2,338.18,5.0,3.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10189,2026-03-26,CUS-0059,Corporate,North,PRD-404,Beauty & Wellness,Referral,Net Banking,4,62.55,10.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10615,2026-08-16,CUS-0254,VIP Loyal,North,PRD-404,Beauty & Wellness,Organic Search,Debit Card,1,60.95,0.0,5.0,4.3,No,BATCH_2026_OK,
+ORD-10911,2026-10-30,CUS-0341,New,Central,PRD-202,Fashion,Paid Social,UPI,2,109.79,15.0,6.0,2.7,Yes,BATCH_2026_OK,
+ORD-10246,2026-04-03,CUS-0057,Regular,South,PRD-404,Beauty & Wellness,Organic Search,Credit Card,2,62.24,20.0,3.0,3.7,Yes,BATCH_2026_OK,
+ORD-10290,2026-04-30,CUS-0296,Regular,South,PRD-402,Beauty & Wellness,Referral,Credit Card,2,64.19,10.0,2.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10937,2026-11-21,CUS-0340,Corporate,West,PRD-401,Beauty & Wellness,Organic Search,UPI,11,52.08,20.0,,4.4,No,BATCH_2026_OK,
+ORD-10457,2026-06-25,CUS-0064,Regular,West,PRD-303,Home & Living,Referral,Debit Card,3,204.05,15.0,,4.7,No,BATCH_2026_OK,
+ORD-10611,2026-08-09,CUS-0336,Corporate,South,PRD-202,Fashion,Organic Search,UPI,12,110.78,20.0,2.0,4.0,No,BATCH_2026_OK,
+ORD-10554,2026-07-14,CUS-0310,VIP Loyal,East,PRD-304,Home & Living,Paid Social,Credit Card,1,67.15,10.0,6.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-11163,2026-12-23,CUS-0240,Corporate,North,PRD-204,Fashion,Paid Social,Debit Card,9,72.64,15.0,4.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10880,2026-10-17,CUS-0295,New,North,PRD-304,Home & Living,Paid Social,Credit Card,1,69.16,,3.0,4.6,No,BATCH_2026_OK,
+ORD-10598,2026-07-12,CUS-0210,Corporate,North,PRD-202,Fashion,Email Marketing,UPI,4,109.98,20.0,3.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10036,2026-01-28,CUS-0039,New,North,PRD-204,Fashion,Paid Social,UPI,3,72.81,25.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-10766,2026-09-17,CUS-0070,Corporate,South,PRD-203,Fashion,Organic Search,Credit Card,4,80.39,15.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10655,2026-08-31,CUS-0021,New,East,PRD-401,Beauty & Wellness,Paid Social,UPI,2,51.75,10.0,5.0,4.0,no,BATCH_2026_OK,
+ORD-10806,2026-10-11,CUS-0282,Corporate,North,PRD-202,Fashion,Email Marketing,Debit Card,3,111.16,15.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10253,2026-04-15,CUS-0246,New,West,PRD-304,Home & Living,Paid Social,UPI,1,68.85,20.0,4.0,3.7,Yes,BATCH_2026_OK,legacy_sync
+ORD-10879,2026-10-24,CUS-0310,VIP Loyal,East,PRD-403,Beauty & Wellness,Organic Search,Credit Card,4,43.63,5.0,6.0,3.6,No,BATCH_2026_OK,
+ORD-10787,2026-09-26,CUS-0225,Regular,North,PRD-402,Beauty & Wellness,Organic Search,UPI,1,63.76,0.0,3.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-11046,2026-11-24,CUS-0228,New,West,PRD-402,Beauty & Wellness,Paid Social,Net Banking,2,65.79,15.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10854,2026-10-08,CUS-0219,Corporate,East,PRD-203,Fashion,Organic Search,Credit Card,4,82.77,15.0,3.0,4.0,No,BATCH_2026_OK,
+ORD-10723,2026-09-27,CUS-0287,New,South,PRD-303,Home & Living,Paid Social,UPI,1,203.75,10.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-11142,2026-12-11,CUS-0232,Regular,North,PRD-301,Home & Living,Organic Search,Credit Card,3,290.68,5.0,4.0,4.8,No,BATCH_2026_OK,
+ORD-11153,2026-12-23,CUS-0204,Corporate,East,PRD-401,Beauty & Wellness,Referral,Credit Card,3,52.43,15.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10710,2026-09-19,CUS-0130,Regular,West,PRD-201,Fashion,Organic Search,UPI,3,94.71,25.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10934,2026-11-02,CUS-0291,Regular,West,PRD-301,Home & Living,Organic Search,Debit Card,3,293.45,15.0,3.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-11010,2026-11-07,CUS-0068,VIP Loyal,West,PRD-203,Fashion,Email Marketing,Credit Card,2,81.14,10.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10652,2026-08-29,CUS-0110,New,South,PRD-401,Beauty & Wellness,Organic Search,Net Banking,2,51.65,15.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10543,2026-07-26,CUS-0099,Regular,East,PRD-103,Electronics,Organic Search,DEBIT CARD,1,363.88,5.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-11096,2026-12-16,CUS-0221,VIP Loyal,West,PRD-103,Electronics,Email Marketing,Credit Card,1,368.15,,3.0,4.4,No,BATCH_2026_OK,
+ORD-10557,2026-07-01,CUS-0089,Corporate,South,PRD-104,Electronics,Email Marketing,Credit Card,2,212.83,10.0,3.0,,No,BATCH_2026_OK,
+ORD-11162,2026-12-02,CUS-0097,Regular,Central,PRD-104,Electronics,Organic Search,Credit Card,1,207.73,20.0,6.0,3.2,Yes,BATCH_2026_OK,
+ORD-10473,2026-06-09,CUS-0269,Regular,Central,PRD-102,Electronics,Paid Social,UPI,1,186.57,25.0,7.0,3.7,No,BATCH_2026_OK,
+ORD-10924,2026-10-17,CUS-0207,Regular,West,PRD-404,Beauty & Wellness,Organic Search,Credit Card,1,62.87,5.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10895,2026-10-26,CUS-0020,Corporate,West,PRD-403,Beauty & Wellness,Organic Search,UPI,1,43.9,10.0,1.0,4.2,Yes,BATCH_2026_OK,
+ORD-10251,2026-04-08,CUS-0337,New,East,PRD-304,Home & Living,Referral, upi ,1,68.74,5.0,7.0,4.0, NO ,BATCH_2026_OK,
+ORD-10561,2026-07-24,CUS-0047,VIP Loyal,West,PRD-202,Fashion,Referral,Credit Card,1,109.5,5.0,5.0,4.5,No,BATCH_2026_OK,
+ORD-11020,2026-11-12,CUS-0137,VIP Loyal,South,PRD-301,Home & Living,Organic Search,UPI,3,294.09,15.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10592,2026-07-21,CUS-0131,Corporate,West,PRD-402,Beauty & Wellness,Referral,Debit Card,1,65.24,10.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-11143,2026-12-11,CUS-0145,New,South,PRD-104,Electronics,Email Marketing,Credit Card,1,209.28,20.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10454,2026-06-27,CUS-0069,Regular,East,PRD-304,Home & Living,Paid Social,Debit Card,3,67.03,5.0,7.0,3.7,No,BATCH_2026_OK,
+ORD-10588,2026-07-03,CUS-0024,Regular,South,PRD-202,Fashion,Organic Search,UPI,2,109.81,20.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-11038,2026-11-25,CUS-0294,VIP Loyal,South,PRD-401,Beauty & Wellness,Referral,Credit Card,1,52.62,25.0,4.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-10172,2026-03-29,CUS-0276,VIP Loyal,North,PRD-103,Electronics,Email Marketing,UPI,2,364.32,0.0,3.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10664,2026-08-24,CUS-0300,New,South,PRD-102,Electronics,Referral,UPI,3,187.58,,3.0,4.2,No,BATCH_2026_OK,
+ORD-10945,2026-11-26,CUS-0121,New,South,PRD-301,Home & Living,Paid Social,Debit Card,1,298.53,25.0,3.0,4.9,No,BATCH_2026_OK,
+ORD-10205,2026-03-22,CUS-0304,New,West,PRD-301,Home & Living,Paid Social,Debit Card,2,296.97,15.0,3.0,3.7,Yes,BATCH_2026_OK,
+ORD-10178,2026-03-02,CUS-0171,VIP Loyal,North,PRD-201,Fashion,Organic Search,Credit Card,1,96.09,20.0,6.0,3.3,Yes,BATCH_2026_OK,legacy_sync
+ORD-10784,2026-09-16,CUS-0306,Regular,North,PRD-104,Electronics,Paid Social,Credit Card,1,212.27,15.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10834,2026-10-01,CUS-0150,New,West,PRD-404,Beauty & Wellness,Paid Social,Debit Card,4,61.72,5.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-11174,2026-12-25,CUS-0205,VIP Loyal,North,PRD-102,Electronics,Referral,Debit Card,1,187.61,20.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10087,2026-02-16,CUS-0015,Corporate,West,PRD-203,Fashion,Organic Search,UPI,5,82.98,30.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10562,2026-07-31,CUS-0110,New,South,PRD-404,Beauty & Wellness,Email Marketing,UPI,1,62.37,10.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10207,2026-03-09,CUS-0149,Corporate,West,PRD-202,Fashion,Email Marketing,UPI,9,111.09,20.0,4.0,,Yes,BATCH_2026_OK,
+ORD-10769,2026-09-13,CUS-0194,Regular,South,PRD-201,Fashion,Referral,UPI,2,93.4,5.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10385,2026-05-27,CUS-0039,New,North ,PRD-203,Fashion,Paid Social,UPI,3,82.88,25.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-10168,2026-03-22,CUS-0345,New,North,PRD-201,Fashion,Email Marketing,UPI,3,94.55,10.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10777,2026-09-16,CUS-0093,Corporate,North,PRD-104,Electronics,Organic Search,Credit Card,2,212.66,15.0,4.0,3.6,No,BATCH_2026_OK,
+ORD-10621,2026-08-11,CUS-0287,New,South,PRD-402,Beauty & Wellness,Email Marketing,UPI,3,65.26,10.0,3.0,3.8,No,BATCH_2026_OK,
+ORD-11124,2026-12-22,CUS-0298,New,West,PRD-403,Beauty & Wellness,Paid Social,Debit Card,3,43.56,15.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-11120,2026-12-09,CUS-0338,Corporate,North,PRD-303,Home & Living,,UPI,1,208.8,15.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10382,2026-05-27,CUS-0204,Corporate,East,PRD-102,Electronics,Email Marketing,Credit Card,4,183.08,0.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10156,2026-03-19,CUS-0154,Corporate,West,PRD-304,Home & Living,Email Marketing,Credit Card,5,67.32,5.0,4.0,3.5,No,BATCH_2026_OK,
+ORD-11194,2026-12-01,CUS-0060,Regular,East,PRD-104,Electronics,Email Marketing,Credit Card,1,212.01,15.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-11178,2026-12-14,CUS-0047,VIP Loyal,West,PRD-402,Beauty & Wellness,,Debit Card,2,65.81,25.0,4.0,3.9,No,BATCH_2026_OK,
+ORD-10690,2026-08-19,CUS-0335,Corporate,East,PRD-404,Beauty & Wellness,Email Marketing,UPI,8,61.69,5.0,6.0,3.8,No,BATCH_2026_OK,
+ORD-10835,2026-10-23,CUS-0051,VIP Loyal,West,PRD-202,Fashion,Organic Search,Debit Card,2,111.61,30.0,4.0,3.9,No,BATCH_2026_OK,
+ORD-10315,2026-05-09,CUS-0288,Regular,South,PRD-401,Beauty & Wellness,Email Marketing,UPI,2,51.25,15.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10438,2026-06-02,CUS-0142,VIP Loyal,East,PRD-404,Beauty & Wellness,Paid Social,Debit Card,4,61.07,5.0,4.0,,No,BATCH_2026_OK,
+ORD-10648,2026-08-01,CUS-0170,Regular,East,PRD-204,Fashion,Paid Social,Debit Card,4,75.29,15.0,4.0,3.1,Yes,BATCH_2026_OK,legacy_sync
+ORD-10479,2026-06-02,CUS-0092,Regular,South,PRD-201,Fashion,Email Marketing,Debit Card,3,96.83,5.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10204,2026-03-09,CUS-0111,New,West,PRD-402,Beauty & Wellness,Paid Social,UPI,3,64.0,,4.0,4.4,No,BATCH_2026_OK,
+ORD-10928,2026-11-07,CUS-0285,New,North,PRD-203,Fashion,Paid Social,Debit Card,2,83.12,15.0,4.0,3.8,Yes,BATCH_2026_OK,legacy_sync
+ORD-10164,2026-03-17,CUS-0257,Regular,West,PRD-201,Fashion,Paid Social,UPI,1,94.08,20.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10139,2026-03-29,CUS-0070,Corporate,South,PRD-404,Beauty & Wellness,Organic Search,Debit Card,12,62.72,10.0,3.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10750,2026-09-20,CUS-0102,Regular,East,PRD-303,Home & Living,Email Marketing,UPI,2,206.23,10.0,5.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-11009,2026-11-15,CUS-0254,VIP Loyal,North,PRD-201,Fashion,Email Marketing,UPI,1,95.22,20.0,5.0,3.7,Yes,BATCH_2026_OK,legacy_sync
+ORD-11059,2026-11-10,CUS-0272,Regular,South,PRD-304,Home & Living,Referral,Debit Card,1,68.04,20.0,1.0,4.6,No,BATCH_2026_OK,
+ORD-10972,2026-11-21,CUS-0104,Regular,North,PRD-104,Electronics,Paid Social,Debit Card,2,206.13,10.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10305,2026-04-22,CUS-0125,Regular,South,PRD-101,Electronics,Email Marketing,Net Banking,2,804.16,0.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10833,2026-10-01,CUS-0035,Corporate,South,PRD-203,Fashion,Paid Social,Credit Card,5,83.15,20.0,3.0,3.8, NO ,BATCH_2026_OK,legacy_sync
+ORD-10319,2026-05-07,CUS-0148,Regular,North,PRD-202,Fashion,Referral,UPI,2,110.64,25.0,5.0,4.5,No,BATCH_2026_OK,
+ORD-10211,2026-03-26,CUS-0317,Regular,West,PRD-204,Fashion,Referral,Debit Card,4,75.24,15.0,2.0,4.0,Yes,BATCH_2026_OK,legacy_sync
+ORD-11018,2026-11-18,CUS-0105,Corporate,West,PRD-103,Electronics,Organic Search,Credit Card,2,365.58,15.0,4.0,4.7,no,BATCH_2026_OK,legacy_sync
+ORD-10279,2026-04-12,CUS-0266,VIP Loyal,West,PRD-202,Fashion,Paid Social,UPI,1,108.9,,3.0,4.4,No,BATCH_2026_OK,
+ORD-10187,2026-03-20,CUS-0076,New,West,PRD-102,Electronics,Organic Search,UPI,1,183.34,10.0,4.0,,No,BATCH_2026_OK,
+ORD-11044,2026-11-02,CUS-0342,New,West,PRD-203,Fashion,Organic Search,Net Banking,2,80.85,10.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10006,2026-01-03,CUS-0195,Regular,Central,PRD-102,Electronics,Paid Social,UPI,1,187.57,10.0,10.0,3.4,No,BATCH_2026_OK,legacy_sync
+ORD-11184,2026-12-09,CUS-0182,VIP Loyal,Central,PRD-201,Fashion,Email Marketing,Credit Card,3,93.41,10.0,8.0,3.3,No,BATCH_2026_OK,
+ORD-10513,2026-07-20,CUS-0113,New,South,PRD-101,Electronics,Paid Social,Debit Card,2,789.3,30.0,1.0,,No,BATCH_2026_OK,
+ORD-10333,2026-05-14,CUS-0282,Corporate,North,PRD-301,Home & Living,Referral,UPI,5,298.84,10.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10337,2026-05-17,CUS-0229,Regular,South,PRD-403,Beauty & Wellness,Referral,UPI,1,43.92,15.0,4.0,4.4,no,BATCH_2026_OK,
+ORD-10135,2026-02-04,CUS-0015,Corporate,West,PRD-304,Home & Living,Referral,  UPI,2,68.57,5.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10151,2026-03-06,CUS-0154,Corporate,West,PRD-101,Electronics,Organic Search,Credit Card,12,775.97,5.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10803,2026-09-24,CUS-0286,Regular,North,PRD-204,Fashion,Email Marketing,UPI,4,72.83,15.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10086,2026-02-24,CUS-0280,New,West,PRD-403,Beauty & Wellness,Referral,Net Banking,3,44.7,5.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10938,2026-11-29,CUS-0176,Regular,South,PRD-302,Home & Living,Organic Search,Credit Card,1,339.58,10.0,,4.1,No,BATCH_2026_OK,
+ORD-10944,2026-11-06,CUS-0303,New,North,PRD-402,Beauty & Wellness,Paid Social,Credit Card,1,65.41,5.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-10073,2026-02-25,CUS-0121,New,South,PRD-401,Beauty & Wellness,Paid Social,UPI,2,51.43,15.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-11003,2026-11-29,CUS-0152,Corporate,West,PRD-304,Home & Living,Organic Search,Debit Card,5,69.23,10.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-ERR-7,2026-13-45,CUS-0212,Regular,North,PRD-201,Fashion,Email Marketing,UPI,4,95.65,10.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10430,2026-06-24,CUS-0254,VIP Loyal,North,PRD-303,Home & Living,Referral,  Credit Card,2,201.83,15.0,1.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10518,2026-07-21,CUS-0250,Corporate,Central,PRD-401,Beauty & Wellness,Referral,Net Banking,5,52.97,5.0,7.0,3.7,No,BATCH_2026_OK,legacy_sync
+ORD-10305,2026-04-22,CUS-0125,Regular,South,PRD-101,Electronics,Email Marketing,Net Banking,2,804.16,0.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10353,2026-05-12,CUS-0330,Regular,South,PRD-401,Beauty & Wellness,Email Marketing,UPI,2,52.59,10.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10891,2026-10-29,CUS-0182,VIP Loyal,Central,PRD-102,Electronics,Referral,Debit Card,1,183.38,15.0,4.0,3.1,Yes,BATCH_2026_OK,legacy_sync
+ORD-10936,2026-11-09,CUS-0239,New,Central,PRD-302,Home & Living,Email Marketing,Net Banking,1,340.32,10.0,,3.8,No,BATCH_2026_OK,
+ORD-10707,2026-09-25,CUS-0120,VIP Loyal,South,PRD-404,Beauty & Wellness,Organic Search,Debit Card,1,61.46,,3.0,4.5,No,BATCH_2026_OK,
+ORD-10919,2026-10-27,CUS-0306,Regular,North,PRD-402,Beauty & Wellness,Organic Search,Debit Card,2,64.55,,4.0,4.1,No,BATCH_2026_OK,
+ORD-10019,2026-01-09,CUS-0284,VIP Loyal,North,PRD-404,Beauty & Wellness,Organic Search,UPI,1,62.45,0.0,999.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-11132,2026-12-26,CUS-0063,Regular,North,PRD-302,Home & Living,Email Marketing,Credit Card,1,344.86,20.0,4.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10858,2026-10-31,CUS-0026,Corporate,West,PRD-104,Electronics,Paid Social,Net Banking,3,213.23,20.0,3.0,4.0,No,BATCH_2026_OK,
+ORD-10970,2026-11-11,CUS-0350,Regular,North,PRD-202,Fashion,Paid Social,Credit Card,2,108.04,15.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10222,2026-04-02,CUS-0231,VIP Loyal,West,PRD-103,Electronics,Email Marketing,Debit Card,1,372.04,20.0,3.0,3.7,Yes,BATCH_2026_OK,
+ORD-10068,2026-01-29,CUS-0154,Corporate,West,PRD-301,Home & Living,Organic Search,UPI,3,292.95,15.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10681,2026-08-01,CUS-0298,New,West,PRD-303,Home & Living,Paid Social,UPI,2,207.21,10.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-11005,2026-11-19,CUS-0243,Regular,South,PRD-404,Beauty & Wellness,Referral,UPI,2,61.45,25.0,3.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10946,2026-11-03,CUS-0075,Regular,North,PRD-304,Home & Living,Paid Social,Net Banking,1,68.92,15.0,1.0,4.6,No,BATCH_2026_OK,
+ORD-10070,2026-01-10,CUS-0208,VIP Loyal,South,PRD-303,Home & Living,Referral,Debit Card,1,203.39,10.0,3.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10798,2026-09-30,CUS-0107,VIP Loyal,West,PRD-401,Beauty & Wellness,Email Marketing,Debit Card,2,52.89,5.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-11131,2026-12-26,CUS-0344,Corporate,West,PRD-201,Fashion,Organic Search,UPI,3,94.28,15.0,5.0,4.4,No,BATCH_2026_OK,
+ORD-10155,2026-03-29,CUS-0148,Regular,North,PRD-401,Beauty & Wellness,Organic Search,UPI,3,51.29,15.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10695,2026-08-01,CUS-0125,Regular,South,PRD-102,Electronics,Paid Social,Credit Card,1,185.54,15.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10665,2026-08-10,CUS-0155,New,Central,PRD-304,Home & Living,Organic Search,Debit Card,1,67.41,5.0,5.0,4.5,No,BATCH_2026_OK,
+ORD-10907,2026-10-21,CUS-0229,Regular,South,PRD-304,Home & Living,Paid Social,UPI,1,67.49,15.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10749,2026-09-30,CUS-0132,Regular,West,PRD-203,Fashion,Referral,Net Banking,1,81.71,15.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10373,2026-05-09,CUS-0275,VIP Loyal,West,PRD-202,Fashion,Organic Search,UPI,1,110.01,15.0,3.0,4.9,No,BATCH_2026_OK,
+ORD-10638,2026-08-05,CUS-0028,New,South,PRD-401,Beauty & Wellness,Paid Social,UPI,1,51.38,15.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10099,2026-02-28,CUS-0216,VIP Loyal,South,PRD-404,Beauty & Wellness,Paid Social,Credit Card,2,61.02,20.0,4.0,3.9,No,BATCH_2026_OK,
+ORD-11025,2026-11-07,CUS-0267,VIP Loyal,West,PRD-304,Home & Living,Organic Search,UPI,1,67.44,20.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10544,2026-07-27,CUS-0322,New,North,PRD-103,Electronics,Referral,Credit Card,2,361.47,0.0,3.0,,No,BATCH_2026_OK,legacy_sync
+ORD-11127,2026-12-14,CUS-0131,Corporate,West,PRD-404,Beauty & Wellness,Email Marketing,Credit Card,3,62.08,10.0,4.0,3.6,No,BATCH_2026_OK,
+ORD-11072,2026-12-30,CUS-0309,Regular,East,PRD-201,Fashion,Organic Search,UPI,3,96.52,15.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10658,2026-08-17,CUS-0043,VIP Loyal,West,PRD-102,Electronics,Email Marketing,Net Banking,1,188.49,15.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10179,2026-03-18,CUS-0107,VIP Loyal,West,PRD-303,Home & Living,Organic Search,UPI,1,207.57,15.0,3.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10104,2026-02-12,CUS-0133,VIP Loyal,East,PRD-203,Fashion,Email Marketing,Debit Card,2,83.25,25.0,5.0,3.5,No,BATCH_2026_OK,
+ORD-11180,2026-12-22,CUS-0080,Regular,East,PRD-301,Home & Living,Organic Search,Credit Card,2,296.53,15.0,5.0,3.9,No,BATCH_2026_OK,
+ORD-10985,2026-11-14,CUS-0087,Corporate,West,PRD-401,Beauty & Wellness,Referral,UPI,2,51.87,15.0,-2.0,4.9,No,BATCH_2026_OK,
+ORD-10459,2026-06-25,CUS-0014,VIP Loyal,East,PRD-404,Beauty & Wellness,Organic Search,Credit Card,4,62.93,5.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10210,2026-03-23,CUS-0328,VIP Loyal,South,PRD-204,Fashion,Organic Search,UPI,2,72.86,20.0,3.0,3.8,Yes,BATCH_2026_OK,
+ORD-10971,2026-11-12,CUS-0274,Regular,Central,PRD-404,Beauty & Wellness,Referral,UPI,2,60.96,15.0,6.0,3.7,No,BATCH_2026_OK,legacy_sync
+ORD-10393,2026-05-14,CUS-0199,VIP Loyal,West,PRD-403,Beauty & Wellness,Organic Search,UPI,1,44.4,10.0,3.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10996,2026-11-01,CUS-0249,VIP Loyal,West,PRD-302,Home & Living,Organic Search,UPI,1,334.16,15.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10400,2026-05-31,CUS-0204,Corporate,East,PRD-202,Fashion,Paid Social,UPI,5,110.58,20.0,6.0,3.8,No,BATCH_2026_OK,legacy_sync
+ORD-10825,2026-10-11,CUS-0177,New,West,PRD-304,Home & Living,Paid Social,Credit Card,3,66.71,30.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10428,2026-06-27,CUS-0228,New,West,PRD-301,Home & Living,Paid Social,UPI,1,290.08,20.0,5.0,,Yes,BATCH_2026_OK,legacy_sync
+ORD-10587,2026-07-23,CUS-0177,New,West,PRD-202,Fashion,Paid Social,Credit Card,1,108.25,15.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10693,2026-08-06,CUS-0186,VIP Loyal,West,PRD-304,Home & Living,Email Marketing,Credit Card,3,68.86,,3.0,4.5,No,BATCH_2026_OK,
+ORD-10599,2026-07-11,CUS-0121,New,South,PRD-101,Electronics,Paid Social,Debit Card,1,795.42,20.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-11141,2026-12-27,CUS-0333,Regular,West,PRD-402,Beauty & Wellness,Organic Search,Credit Card,1,65.9,10.0,3.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10146,2026-03-15,CUS-0008,Regular,South,PRD-402,Beauty & Wellness,Organic Search,Debit Card,1,64.77,10.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10715,2026-09-02,CUS-0083,Corporate,West,PRD-203,Fashion,Paid Social,UPI,1,83.0,15.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10871,2026-10-20,CUS-0322,New,North,PRD-303,Home & Living,Paid Social,Debit Card,1,201.3,10.0,4.0,3.7,No,BATCH_2026_OK,
+ORD-10069,2026-01-07,CUS-0216,VIP Loyal,South,PRD-401,Beauty & Wellness,Referral,UPI,2,52.37,0.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-11011,2026-11-22,CUS-0157,VIP Loyal,West,PRD-104,Electronics,Referral,UPI,3,209.66,20.0,1.0,4.1,No,BATCH_2026_OK,
+ORD-10349,2026-05-25,CUS-0029,Regular, north,PRD-103,Electronics,Paid Social,UPI,2,372.2,15.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10706,2026-09-12,CUS-0302,Corporate,East,PRD-403,Beauty & Wellness,Email Marketing,UPI,5,44.13,5.0,5.0,3.6,No,BATCH_2026_OK,
+ORD-10849,2026-10-08,CUS-0014,VIP Loyal,EAST,PRD-203,Fashion,Referral,UPI,1,82.62,20.0,3.0,3.8,No,BATCH_2026_OK,
+ORD-10632,2026-08-15,CUS-0069,Regular,East,PRD-103,Electronics,Paid Social,Debit Card,2,366.5,10.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10677,2026-08-24,CUS-0329,VIP Loyal,North,PRD-204,Fashion,Referral,Credit Card,2,75.01,5.0,2.0,4.4,Yes,BATCH_2026_OK,legacy_sync
+ORD-10789,2026-09-07,CUS-0291,Regular,West,PRD-104,Electronics,,Debit Card,2,208.72,10.0,4.0,4.8,No,BATCH_2026_OK,
+ORD-11067,2026-12-17,CUS-0176,Regular,South,PRD-104,Electronics,Referral,Net Banking,3,208.36,15.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-11110,2026-12-12,CUS-0040,Regular,East,PRD-401,Beauty & Wellness,Organic Search,Debit Card,2,52.01,10.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10142,2026-03-13,CUS-0234,VIP Loyal,West,PRD-202,Fashion,Email Marketing,Net Banking,1,112.12,10.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-11168,2026-12-01,CUS-0146,New,North,PRD-401,Beauty & Wellness,Paid Social,UPI,4,51.21,20.0,4.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10912,2026-10-12,CUS-0246,New,West,PRD-204,Fashion,Paid Social,Credit Card,1,73.36,10.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-11125,2026-12-04,CUS-0161,New,Central,PRD-202,Fashion,Paid Social,Debit Card,3,111.04,20.0,9.0,3.5,No,BATCH_2026_OK,legacy_sync
+ORD-10121,2026-02-02,CUS-0119,New,West,PRD-202,Fashion,Organic Search,UPI,4,109.04,10.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10982,2026-11-03,CUS-0104,Regular,North,PRD-204,Fashion,Email Marketing,UPI,2,74.92,20.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10173,2026-03-31,CUS-0277,New,South,PRD-204,Fashion,Paid Social,UPI,3,74.72,5.0,3.0,3.6,Yes,BATCH_2026_OK,
+ORD-10755,2026-09-13,CUS-0139,VIP Loyal,South,PRD-204,Fashion,Organic Search,Credit Card,2,74.73,20.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10595,2026-07-14,CUS-0339,New,Central,PRD-102,Electronics,Paid Social,UPI,3,185.15,5.0,5.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10229,2026-04-23,CUS-0270,Corporate,South,PRD-102,Electronics,Email Marketing,Credit Card,3,185.06,0.0,3.0,3.4,Yes,BATCH_2026_OK,
+ORD-10096,2026-02-22,CUS-0193,Corporate,South,PRD-203,Fashion,Referral,UPI,2,80.61,25.0,1.0,4.5,No,BATCH_2026_OK,
+ORD-10250,2026-04-21,CUS-0199,VIP Loyal,West,PRD-203,Fashion,Email Marketing,Debit Card,2,82.81,10.0,1.0,4.8,No,BATCH_2026_OK,
+ORD-10376,2026-05-08,CUS-0116,New,North,PRD-202,Fashion,Paid Social,UPI,4,111.44,5.0,5.0,3.6,Yes,BATCH_2026_OK,legacy_sync
+ORD-11116,2026-12-28,CUS-0033,Regular,West,PRD-304,Home & Living,Organic Search,Net Banking,1,68.94,,4.0,4.4,No,BATCH_2026_OK,
+ORD-10898,2026-10-05,CUS-0106,VIP Loyal,South,PRD-402,Beauty & Wellness,Organic Search,Debit Card,1,64.89,0.0,4.0,3.9,No,BATCH_2026_OK,
+ORD-10776,2026-09-11,CUS-0042,Corporate,North,PRD-404,Beauty & Wellness,Organic Search,Debit Card,2,60.9,5.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10197,2026-03-26,CUS-0220,New,NORTH,PRD-404,Beauty & Wellness,Email Marketing,Debit Card,3,63.18,0.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10374,2026-05-31,CUS-0092,Regular,South,PRD-103,Electronics,Paid Social,Credit Card,1,365.36,25.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10377,2026-05-21,CUS-0017,VIP Loyal,West,PRD-102,Electronics,Referral,UPI,2,184.11,20.0,,4.0,No,BATCH_2026_OK,
+ORD-10162,2026-03-15,CUS-0018,Regular,West,PRD-303,Home & Living,Paid Social,UPI,1,206.91,25.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10939,2026-11-24,CUS-0170,Regular,East,PRD-204,Fashion,Paid Social,UPI,2,75.36,,6.0,3.7,No,BATCH_2026_OK,
+ORD-10992,2026-11-08,CUS-0238,VIP Loyal,West,PRD-402,Beauty & Wellness,Organic Search,Credit Card,4,65.41,15.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10983,2026-11-11,CUS-0062,New,North,PRD-401,Beauty & Wellness,Paid Social,  UPI,3,52.1,30.0,3.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10307,2026-04-28,CUS-0032,New,South,PRD-401,Beauty & Wellness,Paid Social,UPI,1,52.04,10.0,4.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10311,2026-05-23,CUS-0107,VIP Loyal,West,PRD-401,Beauty & Wellness,Email Marketing,UPI,4,51.98,5.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-10283,2026-04-09,CUS-0334,VIP Loyal,Central,PRD-201,Fashion,Email Marketing,UPI,3,94.68,10.0,7.0,3.9,No,BATCH_2026_OK,
+ORD-10684,2026-08-08,CUS-0315,Regular,North,PRD-401,Beauty & Wellness,Paid Social,UPI,1,52.53,15.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10317,2026-05-23,CUS-0242,New,Central,PRD-102,Electronics,Referral,Credit Card,3,187.0,15.0,5.0,3.7,Yes,BATCH_2026_OK,
+ORD-10974,2026-11-15,CUS-0098,Regular,West,PRD-103,Electronics,Organic Search,UPI,1,360.52,20.0,1.0,4.4,No,BATCH_2026_OK,
+ORD-10850,2026-10-20,CUS-0241,Regular,East,PRD-401,Beauty & Wellness,Paid Social,Net Banking,4,51.74,15.0,6.0,3.5,No,BATCH_2026_OK,
+ORD-10892,2026-10-21,CUS-0274,Regular,Central,PRD-404,Beauty & Wellness,Email Marketing,Debit Card,1,62.18,15.0,6.0,4.1,No,BATCH_2026_OK,
+ORD-11157,2026-12-19,CUS-0092,Regular,South,PRD-201,Fashion,Organic Search,Debit Card,1,95.01,15.0,4.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10718,2026-09-25,CUS-0090,New,West,PRD-304,Home & Living,Paid Social,Credit Card,2,67.83,,3.0,4.6,No,BATCH_2026_OK,
+ORD-11175,2026-12-10,CUS-0332,VIP Loyal,South,PRD-402,Beauty & Wellness,Referral,Debit Card,4,64.1,20.0,1.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-11043,2026-11-03,CUS-0263,New,West,PRD-203,Fashion,Paid Social,Net Banking,1,81.97,5.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10032,2026-01-16,CUS-0125,Regular,South,PRD-403,Beauty & Wellness,Referral,UPI,2,44.54,10.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10583,2026-07-06,CUS-0296,Regular,South,PRD-402,Beauty & Wellness,Organic Search,UPI,1,64.97,0.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-10264,2026-04-01,CUS-0074,New,Central,PRD-404,Beauty & Wellness,Paid Social,Credit Card,3,62.44,15.0,7.0,3.9,No,BATCH_2026_OK,
+ORD-11196,2026-12-02,CUS-0171,VIP Loyal,North,PRD-101,Electronics,Referral,UPI,1,794.12,15.0,3.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10016,2026-01-24,CUS-0300,New,South,PRD-204,Fashion,Organic Search,Credit Card,3,73.7,10.0,4.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10779,2026-09-24,CUS-0049,Corporate,West,PRD-302,Home & Living,Organic Search,Credit Card,2,339.63,15.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10227,2026-04-12,CUS-0159,VIP Loyal,West,PRD-401,Beauty & Wellness,Email Marketing,Credit Card,4,52.34,5.0,2.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-10680,2026-08-09,CUS-0321,Regular,West,PRD-102,Electronics,Paid Social,UPI,3,181.86,5.0,3.0,4.2,Yes,BATCH_2026_OK,
+ORD-10529,2026-07-06,CUS-0193,Corporate,South,PRD-104,Electronics,Organic Search,Debit Card,4,213.71,5.0,,4.7,No,BATCH_2026_OK,
+ORD-10604,2026-07-01,CUS-0071,Regular,West,PRD-401,Beauty & Wellness,Organic Search,UPI,4,51.31,5.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10363,2026-05-09,CUS-0185,Regular,West,PRD-302,Home & Living,Email Marketing,Net Banking,2,339.54,15.0,3.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-11199,2026-12-27,CUS-0250,Corporate,Central,PRD-201,Fashion,Email Marketing,  Debit Card,4,93.17,25.0,5.0,3.7,No,BATCH_2026_OK,
+ORD-11073,2026-12-03,CUS-0075,Regular,North,PRD-404,Beauty & Wellness,Referral,Debit Card,4,63.1,20.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-11076,2026-12-25,CUS-0276,VIP Loyal,North,PRD-101,Electronics,Referral,UPI,3,777.32,15.0,,4.4,No,BATCH_2026_OK,
+ORD-10085,2026-02-01,CUS-0181,Regular,North,PRD-202,Fashion,Organic Search,Net Banking,2,111.56,20.0,4.0,4.7,No,BATCH_2026_OK,
+ORD-10568,2026-07-22,CUS-0056,VIP Loyal,West,PRD-301,Home & Living,Email Marketing,Credit Card,1,293.07,5.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-11002,2026-11-05,CUS-0057,Regular,South,PRD-404,Beauty & Wellness,Referral,Net Banking,2,61.9,10.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10449,2026-06-22,CUS-0333,Regular,West,PRD-104,Electronics,Email Marketing,UPI,1,209.13,15.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10230,2026-04-07,CUS-0175,VIP Loyal,West,PRD-402,Beauty & Wellness,Referral,UPI,2,64.2,10.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-11071,2026-12-09,CUS-0023,VIP Loyal,South,PRD-102,Electronics,Email Marketing,UPI,1,186.24,20.0,2.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10183,2026-03-04,CUS-0033,Regular,West,PRD-301,Home & Living,Paid Social,UPI,2,298.28,5.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10352,2026-05-31,CUS-0303,New,North,PRD-402,Beauty & Wellness,Paid Social,UPI,1,65.33,5.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-10044,2026-01-02,CUS-0318,Regular,West,PRD-102,Electronics,Referral,UPI,2,186.16,5.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10395,2026-05-09,CUS-0253,VIP Loyal,South,PRD-103,Electronics,Referral,UPI,1,360.14,10.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10711,2026-09-22,CUS-0204,Corporate,East,PRD-402,Beauty & Wellness,Organic Search,UPI,4,65.74,5.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-11140,2026-12-11,CUS-0295,New,North,PRD-102,Electronics,Organic Search,UPI,1,182.47,15.0,7.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-10261,2026-04-14,CUS-0086,New,North,PRD-401,Beauty & Wellness,Paid Social,UPI,2,51.69,15.0,5.0,3.8,Yes,BATCH_2026_OK,legacy_sync
+ORD-11036,2026-11-16,CUS-0075,Regular,North,PRD-204,Fashion,Paid Social,Net Banking,2,72.98,10.0,5.0,4.4,No,BATCH_2026_OK,
+ORD-10185,2026-03-10,CUS-0235,New,South,PRD-304,Home & Living,Paid Social,UPI,1,66.81,15.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10407,2026-06-30,CUS-0044,Regular,South,PRD-103,Electronics,Paid Social,UPI,1,367.3,15.0,1.0,4.9,No,BATCH_2026_OK,
+ORD-10120,2026-02-08,CUS-0089,Corporate,South,PRD-303,Home & Living,Email Marketing,UPI,6,204.25,5.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10801,2026-09-10,CUS-0040,Regular,East,PRD-201,Fashion,Email Marketing,Debit Card,3,93.47,15.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10836,2026-10-17,CUS-0235,New,South,PRD-303,Home & Living,Paid Social,  UPI,3,201.08,30.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10703,2026-08-29,CUS-0273,VIP Loyal,Central,PRD-301,Home & Living,Referral,Debit Card,1,290.2,10.0,4.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10347,2026-05-01,CUS-0124,Regular,North,PRD-201,Fashion,Referral,Credit Card,1,93.48,20.0,5.0,3.3,Yes,BATCH_2026_OK,
+ORD-11190,2026-12-20,CUS-0316,New,South,PRD-203,Fashion,Email Marketing,Credit Card,4,82.57,25.0,4.0,4.9,No,BATCH_2026_OK,
+ORD-10045,2026-01-09,CUS-0105,Corporate,West,PRD-401,Beauty & Wellness,Paid Social,UPI,2,51.51,30.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-11041,2026-11-02,CUS-0312,Regular,West,PRD-304,Home & Living,Organic Search,Credit Card,1,68.23,20.0,3.0,4.3,no,BATCH_2026_OK,legacy_sync
+ORD-10357,2026-05-30,CUS-0231,VIP Loyal,West,PRD-404,Beauty & Wellness,Organic Search,Credit Card,2,60.99,0.0,3.0,4.9,No,BATCH_2026_OK,
+ORD-10487,2026-06-12,CUS-0235,New,South,PRD-402,Beauty & Wellness,Paid Social,Debit Card,1,65.21,15.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-10921,2026-10-15,CUS-0273,VIP Loyal,Central,PRD-202,Fashion,Email Marketing,UPI,2,110.51,15.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-10765,2026-09-03,CUS-0227,Regular,East,PRD-202,Fashion,Organic Search,UPI,2,109.61,10.0,5.0,4.1,No,BATCH_2026_OK,
+ORD-10199,2026-03-06,CUS-0140,VIP Loyal,Central,PRD-401,Beauty & Wellness,Referral,UPI,2,52.88,0.0,5.0,,No,BATCH_2026_OK,
+ORD-10304,2026-04-06,CUS-0269,Regular,Central,PRD-304,Home & Living,Paid Social,UPI,3,68.33,10.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10445,2026-06-05,CUS-0290,New,North,PRD-404,Beauty & Wellness,Paid Social,Credit Card,2,62.71,10.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10530,2026-07-20,CUS-0248,VIP Loyal,West,PRD-401,Beauty & Wellness,Email Marketing,Credit Card,1,51.86,20.0,1.0,,No,BATCH_2026_OK,
+ORD-10300,2026-04-10,CUS-0304,New,West,PRD-203,Fashion,Paid Social,Debit Card,3,83.08,10.0,2.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10389,2026-05-23,CUS-0325,New,South,PRD-104,Electronics,Organic Search,Credit Card,3,209.07,5.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10775,2026-09-11,CUS-0216,VIP Loyal,South,PRD-202,Fashion,Email Marketing,Debit Card,2,112.19,15.0,3.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10622,2026-08-15,CUS-0059,Corporate,North,PRD-102,Electronics,Paid Social,Credit Card,2,181.32,30.0,5.0,4.3,No,BATCH_2026_OK,
+ORD-10201,2026-03-03,CUS-0272,Regular,South,PRD-201,Fashion,Organic Search,Credit Card,2,94.7,10.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10453,2026-06-03,CUS-0053,VIP Loyal,North,PRD-103,Electronics,Organic Search,Credit Card,1,363.07,15.0,4.0,3.4,No,BATCH_2026_OK,
+ORD-10808,2026-10-09,CUS-0185,Regular,West,PRD-204,Fashion,Referral,Credit Card,2,75.36,15.0,3.0,4.0,Yes,BATCH_2026_OK,
+ORD-10280,2026-04-05,CUS-0321,Regular,West,PRD-202,Fashion,Organic Search,Net Banking,3,110.15,20.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-10051,2026-01-10,CUS-0310,VIP Loyal,East,PRD-201,Fashion,Referral,Debit Card,4,94.4,25.0,5.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-11030,2026-11-06,CUS-0134,VIP Loyal,South,PRD-201,Fashion,Paid Social,UPI,2,94.51,15.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10524,2026-07-22,CUS-0328,VIP Loyal,South,PRD-402,Beauty & Wellness,Organic Search,UPI,2,64.86,0.0,3.0,3.7,No,BATCH_2026_OK,
+ORD-10614,2026-08-05,CUS-0286,Regular,North,PRD-304,Home & Living,Organic Search,  Credit Card,1,66.67,15.0,,4.6,No,BATCH_2026_OK,
+ORD-10252,2026-04-02,CUS-0181,Regular,North,PRD-302,Home & Living,Organic Search,Credit Card,1,344.26,0.0,5.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-11050,2026-11-23,CUS-0291,Regular,West,PRD-402,Beauty & Wellness,Email Marketing,Credit Card,1,64.22,15.0,3.0,,No,BATCH_2026_OK,
+ORD-10422,2026-06-10,CUS-0315,Regular,North,PRD-303,Home & Living,Email Marketing,Credit Card,1,206.41,10.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-10410,2026-06-23,CUS-0295,New,North,PRD-201,Fashion,Paid Social,Credit Card,2,94.52,5.0,3.0,3.7,No,BATCH_2026_OK,
+ORD-10817,2026-10-08,CUS-0335,Corporate,East,PRD-404,Beauty & Wellness,Organic Search,UPI,1,62.33,0.0,5.0,,No,BATCH_2026_OK,
+ORD-10920,2026-10-07,CUS-0072,Regular,East,PRD-303,Home & Living,Organic Search,Credit Card,3,207.54,5.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-11089,2026-12-09,CUS-0251,Corporate,East,PRD-301,Home & Living,Organic Search,Credit Card,2,289.45,20.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10646,2026-08-06,CUS-0350,Regular,North,PRD-102,Electronics,Email Marketing,Credit Card,1,188.42,15.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10669,2026-08-01,CUS-0294,VIP Loyal,South,PRD-304,Home & Living,Email Marketing,Net Banking,2,68.1,10.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10580,2026-07-05,CUS-0103,Regular,North,PRD-203,Fashion,Paid Social,Debit Card,2,83.6,20.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10744,2026-09-28,CUS-0196,New,East,PRD-104,Electronics,Paid Social,Net Banking,1,212.52,20.0,6.0,,No,BATCH_2026_OK,
+ORD-10591,2026-07-01,CUS-0302,Corporate,East,PRD-301,Home & Living,Email Marketing,Debit Card,2,297.49,10.0,5.0,4.6,No,BATCH_2026_OK,
+ORD-11187,2026-12-11,CUS-0096,VIP Loyal,West,PRD-201,Fashion,Email Marketing,Credit Card,1,93.4,15.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10245,2026-04-08,CUS-0155,New,Central,PRD-103,Electronics,Paid Social,UPI,1,361.18,10.0,7.0,3.9,No,BATCH_2026_OK,
+ORD-10441,2026-06-29,CUS-0048,Regular,Central,PRD-203,Fashion,Paid Social,UPI,3,82.82,25.0,3.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10110,2026-02-25,CUS-0095,New,West,PRD-104,Electronics,Organic Search,UPI,1,212.0,0.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-10525,2026-07-03,CUS-0180,VIP Loyal,Central,PRD-201,Fashion,Paid Social,UPI,1,95.84,10.0,4.0,3.3,Yes,BATCH_2026_OK,
+ORD-10547,2026-07-05,CUS-0291,Regular,West,PRD-303,Home & Living,Paid Social,Credit Card,2,207.12,5.0,2.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-11069,2026-12-14,CUS-0058,Regular,South,PRD-102,Electronics,Organic Search,Debit Card,1,187.03,15.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10010,2026-01-27,CUS-0187,Regular,South,PRD-104,Electronics,Organic Search,Net Banking,1,208.78,20.0,3.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10877,2026-10-28,CUS-0141,VIP Loyal,West,PRD-202,Fashion,Organic Search,UPI,3,109.62,15.0,4.0,3.9,No,BATCH_2026_OK,
+ORD-10596,2026-07-14,CUS-0054,Regular,West,PRD-302,Home & Living,Paid Social,UPI,3,341.6,15.0,2.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10158,2026-03-23,CUS-0152,Corporate,WEST,PRD-101,Electronics,Paid Social,Credit Card,5,786.71,15.0,4.0,3.2,Yes,BATCH_2026_OK,legacy_sync
+ORD-10148,2026-03-28,CUS-0346,Corporate,West,PRD-404,Beauty & Wellness,Referral,UPI,2,62.31,0.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10618,2026-08-16,CUS-0335,Corporate,East,PRD-101,Electronics,Email Marketing,UPI,9,775.33,0.0,6.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10066,2026-01-17,CUS-0276,VIP Loyal,North,PRD-401,Beauty & Wellness,Email Marketing,Credit Card,4,52.92,0.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10191,2026-03-11,CUS-0341,New,Central,PRD-201,Fashion,Referral,Credit Card,2,96.72,20.0,5.0,4.5,No,BATCH_2026_OK,
+ORD-10244,2026-04-27,CUS-0077,New,Central,PRD-303,Home & Living,Paid Social,Credit Card,3,205.89,25.0,7.0,3.4,no,BATCH_2026_OK,legacy_sync
+ORD-10308,2026-05-16,CUS-0270,Corporate,South,PRD-203,Fashion,Organic Search,Net Banking,2,81.87,20.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-11103,2026-12-18,CUS-0167,Corporate,East,PRD-101,Electronics,Organic Search,UPI,3,792.15,20.0,6.0,3.6, NO ,BATCH_2026_OK,
+ORD-10008,2026-01-29,CUS-0186,VIP Loyal,West,PRD-303,Home & Living,Email Marketing,Net Banking,1,206.68,0.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10113,2026-02-02,CUS-0284,VIP Loyal,North,PRD-202,Fashion,Organic Search,Credit Card,4,111.95,10.0,3.0,3.8,No,BATCH_2026_OK,legacy_sync
+ORD-10822,2026-10-25,CUS-0070,Corporate, south,PRD-301,Home & Living,Referral,Debit Card,3,293.76,5.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10132,2026-02-13,CUS-0264,New,South,PRD-404,Beauty & Wellness,Paid Social,Debit Card,1,62.39,10.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10295,2026-04-07,CUS-0186,VIP Loyal,West,PRD-303,Home & Living,Paid Social,Credit Card,1,201.5,25.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10840,2026-10-05,CUS-0045,New,West,PRD-402,Beauty & Wellness,Paid Social,Debit Card,2,65.05,15.0,2.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10165,2026-03-26,CUS-0152,Corporate,West,PRD-402,Beauty & Wellness,Email Marketing,Credit Card,1,64.92,5.0,2.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10773,2026-09-01,CUS-0078,Regular,Central,PRD-102,Electronics,Email Marketing,Credit Card,2,181.46,15.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-11026,2026-11-05,CUS-0243,Regular,South,PRD-203,Fashion,Referral,Credit Card,2,81.82,10.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10740,2026-09-19,CUS-0052,Regular,West,PRD-202,Fashion,Organic Search,UPI,2,110.5,10.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10236,2026-04-15,CUS-0145,New,South,PRD-403,Beauty & Wellness,Paid Social,UPI,2,44.01,15.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10306,2026-04-11,CUS-0215,Corporate,West,PRD-104,Electronics,Email Marketing,UPI,2,209.25,5.0,,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10713,2026-09-05,CUS-0338,Corporate,North,PRD-103,Electronics,Email Marketing,UPI,3,369.13,10.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10631,2026-08-14,CUS-0312,Regular,West,PRD-401,Beauty & Wellness,Paid Social,Debit Card,1,51.53,25.0,2.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10429,2026-06-10,CUS-0017,VIP Loyal,West,PRD-201,Fashion,Email Marketing,Debit Card,1,95.14,20.0,,3.5,Yes,BATCH_2026_OK,
+ORD-10606,2026-07-13,CUS-0234,VIP Loyal,West,PRD-201,Fashion,Email Marketing,UPI,2,95.72,10.0,3.0,,No,BATCH_2026_OK,
+ORD-10125,2026-02-13,CUS-0140,VIP Loyal,Central,PRD-301,Home & Living,Referral,Credit Card,2,294.93,0.0,4.0,3.8,No,BATCH_2026_OK,
+ORD-10903,2026-10-18,CUS-0264,New,South,PRD-103,Electronics,Paid Social,UPI,1,365.62,5.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10549,2026-07-09,CUS-0197,Corporate,West,PRD-401,Beauty & Wellness,Organic Search,Credit Card,4,51.94,5.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10368,2026-05-06,CUS-0181,Regular,North,PRD-104,Electronics,Organic Search,Credit Card,1,211.85,15.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10954,2026-11-07,CUS-0267,VIP Loyal, west,PRD-203,Fashion,Organic Search,Credit Card,4,82.62,5.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10177,2026-03-27,CUS-0233,Regular,North,PRD-102,Electronics,Email Marketing,UPI,3,182.87,10.0,5.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-10855,2026-10-20,CUS-0293,VIP Loyal, east,PRD-304,Home & Living,Referral,UPI,2,68.07,0.0,6.0,3.8,No,BATCH_2026_OK,legacy_sync
+ORD-10432,2026-06-14,CUS-0053,VIP Loyal,North,PRD-402,Beauty & Wellness,Organic Search,UPI,4,65.65,5.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10091,2026-02-27,CUS-0216,VIP Loyal,South,PRD-201,Fashion,Organic Search,Credit Card,1,94.89,10.0,1.0,4.6,No,BATCH_2026_OK,
+ORD-10327,2026-05-27,CUS-0219,Corporate,EAST,PRD-302,Home & Living,Email Marketing,Net Banking,3,342.3,5.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10942,2026-11-10,CUS-0249,VIP Loyal,West,PRD-102,Electronics,Organic Search,Credit Card,1,185.04,15.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10058,2026-01-29,CUS-0212,Regular,North,PRD-101,Electronics,Organic Search,UPI,1,797.48,5.0,3.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10041,2026-01-24,CUS-0161,New,Central,PRD-102,Electronics,Paid Social,UPI,1,185.62,25.0,7.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10168,2026-03-22,CUS-0345,New,North,PRD-201,Fashion,Email Marketing,UPI,3,94.55,10.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10293,2026-04-27,CUS-0335,Corporate,East,PRD-401,Beauty & Wellness,Organic Search,Credit Card,4,50.98,5.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10268,2026-04-30,CUS-0288,Regular,South,PRD-103,Electronics,Email Marketing,UPI,1,369.01,5.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10612,2026-08-19,CUS-0115,VIP Loyal,West,PRD-401,Beauty & Wellness,Organic Search,Credit Card,2,52.04,0.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10431,2026-06-27,CUS-0188,New,North,PRD-302,Home & Living,Referral,UPI,1,343.54,10.0,5.0,4.4,No,BATCH_2026_OK,
+ORD-11152,2026-12-08,CUS-0190,Corporate,North,PRD-303,Home & Living,Referral,Credit Card,3,201.6,10.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10450,2026-06-08,CUS-0220,New,North,PRD-401,Beauty & Wellness,Organic Search,Credit Card,1,52.42,10.0,4.0,2.9,Yes,BATCH_2026_OK,
+ORD-11195,2026-12-01,CUS-0231,VIP Loyal,West,PRD-303,Home & Living,Email Marketing,Debit Card,1,202.55,15.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10131,2026-02-18,CUS-0019,Regular,West,PRD-204,Fashion,Organic Search,UPI,1,73.45,20.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10111,2026-02-25,CUS-0269,Regular,Central,PRD-304,Home & Living,Email Marketing,Debit Card,1,69.31,10.0,,4.2,No,BATCH_2026_OK,
+ORD-10620,2026-08-22,CUS-0234,VIP Loyal,West,PRD-203,Fashion,Email Marketing,UPI,2,83.07,15.0,5.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-10034,2026-01-21,CUS-0051,VIP Loyal,West,PRD-102,Electronics,Organic Search,Credit Card,2,186.69,5.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-11151,2026-12-26,CUS-0075,Regular,North,PRD-101,Electronics,Organic Search,Credit Card,1,805.05,10.0,6.0,3.7,No,BATCH_2026_OK,
+ORD-10617,2026-08-15,CUS-0294,VIP Loyal,South,PRD-204,Fashion,Organic Search, upi ,1,75.06,15.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10957,2026-11-03,CUS-0030,New,South,PRD-304,Home & Living,Email Marketing,UPI,3,69.07,15.0,1.0,4.9,No,BATCH_2026_OK,
+ORD-10209,2026-03-28,CUS-0022,Corporate,West,PRD-204,Fashion,Organic Search,UPI,6,75.07,20.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10115,2026-02-28,CUS-0245,Corporate,North,PRD-103,Electronics,Email Marketing,Credit Card,3,364.88,5.0,3.0,,No,BATCH_2026_OK,
+ORD-10686,2026-08-08,CUS-0250,Corporate,Central,PRD-201,Fashion,Email Marketing,Net Banking,8,93.99,15.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10724,2026-09-07,CUS-0233,Regular,North,PRD-203,Fashion,Email Marketing,UPI,3,80.38,20.0,5.0,3.2,Yes,BATCH_2026_OK,
+ORD-10839,2026-10-27,CUS-0016,Regular,West,PRD-303,Home & Living,Email Marketing,UPI,1,202.75,0.0,,4.8,No,BATCH_2026_OK,
+ORD-10492,2026-06-04,CUS-0275,VIP Loyal,West,PRD-203,Fashion,Email Marketing,UPI,1,81.84,15.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10213,2026-03-11,CUS-0087,Corporate,WEST,PRD-102,Electronics,Organic Search,UPI,1,185.23,15.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10053,2026-01-01,CUS-0171,VIP Loyal,North,PRD-402,Beauty & Wellness,Email Marketing,CREDIT CARD,1,65.36,0.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-11164,2026-12-16,CUS-0235,New,South,PRD-301,Home & Living,Paid Social,UPI,1,299.08,15.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10477,2026-06-28,CUS-0019,Regular,West,PRD-303,Home & Living,Paid Social,Net Banking,3,206.97,20.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-11074,2026-12-06,CUS-0257,Regular,West,PRD-403,Beauty & Wellness,Referral,UPI,4,44.2,5.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10042,2026-01-06,CUS-0030,New,South,PRD-302,Home & Living,Referral,Credit Card,1,344.78,5.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-10301,2026-04-10,CUS-0244,VIP Loyal,East,PRD-403,Beauty & Wellness,Referral,UPI,1,43.77,15.0,4.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10397,2026-05-20,CUS-0101,VIP Loyal,East,PRD-204,Fashion,Email Marketing,Net Banking,1,72.92,25.0,2.0,4.2,Yes,BATCH_2026_OK,
+ORD-10642,2026-08-26,CUS-0148,Regular,North,PRD-401,Beauty & Wellness,Organic Search,Credit Card,4,51.06,10.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10969,2026-11-01,CUS-0197,Corporate,West,PRD-401,Beauty & Wellness,Organic Search,Credit Card,3,51.21,5.0,3.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10388,2026-05-25,CUS-0317,Regular,West,PRD-202,Fashion,Paid Social,Debit Card,1,110.94,15.0,3.0,3.5,Yes,BATCH_2026_OK,
+ORD-10419,2026-06-28,CUS-0275,VIP Loyal,West,PRD-104,Electronics,Email Marketing,Credit Card,1,208.54,5.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10262,2026-04-12,CUS-0315,Regular,North,PRD-204,Fashion,Referral,Credit Card,2,74.41,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10500,2026-07-03,CUS-0170,Regular,East,PRD-103,Electronics,Paid Social,Credit Card,1,371.46,15.0,5.0,3.6,No,BATCH_2026_OK,legacy_sync
+ORD-10628,2026-08-01,CUS-0272,Regular,South,PRD-402,Beauty & Wellness,Paid Social,Credit Card,1,65.14,30.0,2.0,5.0, NO ,BATCH_2026_OK,
+ORD-10508,2026-07-25,CUS-0300,New,South,PRD-201,Fashion,Paid Social,Debit Card,1,93.48,20.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10581,2026-07-05,CUS-0162,VIP Loyal,West,PRD-404,Beauty & Wellness,Email Marketing,UPI,4,61.21,10.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10170,2026-03-20,CUS-0114,Regular,South,PRD-304,Home & Living,Email Marketing,UPI,1,68.37,10.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10678,2026-08-29,CUS-0246,New,West,PRD-204,Fashion,Paid Social,Credit Card,2,73.58,25.0,,4.6,No,BATCH_2026_OK,
+ORD-10762,2026-09-30,CUS-0140,VIP Loyal,Central,PRD-303,Home & Living,Email Marketing,Credit Card,2,202.01,5.0,7.0,3.5,No,BATCH_2026_OK,
+ORD-10691,2026-08-12,CUS-0177,New,West,PRD-301,Home & Living,Organic Search,Debit Card,2,299.57,0.0,1.0,3.3,Yes,BATCH_2026_OK,legacy_sync
+ORD-10275,2026-04-16,CUS-0270,Corporate,SOUTH,PRD-204,Fashion,Organic Search,Credit Card,4,72.74,20.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10559,2026-07-21,CUS-0064,Regular,West,PRD-401,Beauty & Wellness,Organic Search,UPI,1,51.46,10.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10896,2026-10-17,CUS-0079,Regular,South,PRD-104,Electronics,Paid Social,Debit Card,1,213.56,15.0,2.0,3.9,No,BATCH_2026_OK,
+ORD-10318,2026-05-30,CUS-0081,VIP Loyal,East,PRD-204,Fashion,Email Marketing,Credit Card,4,75.29,10.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-11172,2026-12-05,CUS-0109,Regular,North,PRD-404,Beauty & Wellness,Organic Search,UPI,1,62.75,25.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10685,2026-08-19,CUS-0290,New,North,PRD-401,Beauty & Wellness,Paid Social,UPI,1,52.49,15.0,5.0,4.3,No,BATCH_2026_OK,
+ORD-10526,2026-07-14,CUS-0086,New,North,PRD-204,Fashion,Organic Search,Debit Card,2,75.13,20.0,5.0,4.3,No,BATCH_2026_OK,
+ORD-10498,2026-06-07,CUS-0206,New,West,PRD-203,Fashion,Email Marketing,UPI,4,82.43,15.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10672,2026-08-28,CUS-0028,New,South,PRD-404,Beauty & Wellness,Email Marketing,UPI,3,61.9,5.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10651,2026-08-03,CUS-0259,Regular,West,PRD-104,Electronics,Organic Search,UPI,2,210.36,,2.0,4.3,No,BATCH_2026_OK,
+ORD-10735,2026-09-28,CUS-0278,Regular,South,PRD-102,Electronics,Email Marketing,Credit Card,2,184.05,5.0,2.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10292,2026-04-08,CUS-0111,New,West,PRD-303,Home & Living,Organic Search,Credit Card,1,201.3,10.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10716,2026-09-20,CUS-0223,Regular,Central,PRD-102,Electronics,Referral,UPI,1,183.25,0.0,5.0,4.4,No,BATCH_2026_OK,
+ORD-10586,2026-07-27,CUS-0272,Regular,South,PRD-104,Electronics,Email Marketing,UPI,1,211.48,10.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10738,2026-09-18,CUS-0017,VIP Loyal,West,PRD-301,Home & Living,Paid Social,UPI,1,293.75,15.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10049,2026-01-20,CUS-0335,Corporate,East,PRD-302,Home & Living,Organic Search,Credit Card,12,340.74,5.0,5.0,4.3,No,BATCH_2026_OK,
+ORD-10054,2026-01-18,CUS-0219,Corporate,East,PRD-303,Home & Living,Email Marketing,UPI,6,208.65,5.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10953,2026-11-19,CUS-0201,VIP Loyal,West,PRD-204,Fashion,Email Marketing,UPI,4,74.74,20.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-11113,2026-12-31,CUS-0240,Corporate,North,PRD-201,Fashion,Email Marketing,UPI,4,96.17,15.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-11094,2026-12-30,CUS-0061,VIP Loyal,South,PRD-203,Fashion,Email Marketing,UPI,2,81.39,10.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-11006,2026-11-08,CUS-0127,Corporate,Central,PRD-202,Fashion,Organic Search,UPI,2,111.72,25.0,5.0,4.6,No,BATCH_2026_OK,
+ORD-10346,2026-05-30,CUS-0058,Regular,South,PRD-101,Electronics,Organic Search,Credit Card,3,787.45,10.0,5.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10503,2026-07-20,CUS-0126,New,West,PRD-304,Home & Living,Organic Search,Net Banking,1,68.0,15.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10567,2026-07-01,CUS-0262,Regular,CENTRAL,PRD-401,Beauty & Wellness,Email Marketing,Credit Card,2,52.13,0.0,7.0,3.7,No,BATCH_2026_OK,
+ORD-10418,2026-06-07,CUS-0106,VIP Loyal,South,PRD-201,Fashion,Referral,UPI,4,96.17,15.0,2.0,3.7,Yes,BATCH_2026_OK,
+ORD-10247,2026-04-08,CUS-0074,New,Central,PRD-202,Fashion,Email Marketing,UPI,2,107.81,25.0,7.0,2.3,Yes,BATCH_2026_OK,
+ORD-11021,2026-11-15,CUS-0249,VIP Loyal,West,PRD-301,Home & Living,Referral,Credit Card,2,298.89,15.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10813,2026-10-09,CUS-0154,Corporate,West,PRD-102,Electronics,Email Marketing,Debit Card,4,188.09,15.0,3.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10841,2026-10-22,CUS-0117,VIP Loyal,South,PRD-204,Fashion,Referral,UPI,1,74.22,20.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10103,2026-02-19,CUS-0313,Corporate,West,PRD-401,Beauty & Wellness,Organic Search,UPI,1,51.99,0.0,4.0,3.8,No,BATCH_2026_OK,
+ORD-10309,2026-05-22,CUS-0349,Regular,East,PRD-304,Home & Living,Organic Search,Credit Card,3,67.36,10.0,4.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10657,2026-08-17,CUS-0261,VIP Loyal,Central,PRD-204,Fashion,Referral,UPI,2,72.65,10.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10005,2026-01-23,CUS-0217,VIP Loyal,West,PRD-203,Fashion,Email Marketing,Credit Card,2,80.87,10.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-11158,2026-12-05,CUS-0046,Regular,East,PRD-202,Fashion,Email Marketing,UPI,4,110.13,30.0,4.0,3.6,Yes,BATCH_2026_OK,
+ORD-10302,2026-04-19,CUS-0158,VIP Loyal,North,PRD-403,Beauty & Wellness,Email Marketing,Net Banking,4,44.65,,2.0,4.9,No,BATCH_2026_OK,
+ORD-10916,2026-10-14,CUS-0223,Regular,Central,PRD-303,Home & Living,Organic Search,UPI,1,205.37,20.0,10.0,,No,BATCH_2026_OK,
+ORD-10909,2026-10-23,CUS-0240,Corporate,North,PRD-102,Electronics,Email Marketing,Debit Card,5,186.07,15.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10299,2026-04-05,CUS-0168,New,Central,PRD-304,Home & Living,Paid Social,Net Banking,1,67.08,15.0,6.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10729,2026-09-23,CUS-0118,VIP Loyal,West,PRD-403,Beauty & Wellness,Referral,Credit Card,2,43.85,5.0,5.0,3.9,No,BATCH_2026_OK,
+ORD-10274,2026-04-18,CUS-0067,New,South,PRD-304,Home & Living,Email Marketing,Credit Card,1,66.82,5.0,4.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10725,2026-09-18,CUS-0038,Regular,West,PRD-301,Home & Living,Referral,Credit Card,1,293.11,5.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10316,2026-05-08,CUS-0026,Corporate,West,PRD-401,Beauty & Wellness,Organic Search,UPI,2,52.29,10.0,1.0,4.6,No,BATCH_2026_OK,
+ORD-10603,2026-07-22,CUS-0161,New,Central,PRD-204,Fashion,Paid Social,Credit Card,4,72.86,20.0,6.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-11170,2026-12-15,CUS-0322,New,North,PRD-201,Fashion,Organic Search,UPI,3,95.6,10.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10109,2026-02-10,CUS-0129,New,West,PRD-201,Fashion,Organic Search,UPI,1,95.84,5.0,2.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10328,2026-05-11,CUS-0128,Corporate,North,PRD-101,Electronics,Email Marketing,Credit Card,2,788.32,5.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10875,2026-10-15,CUS-0297,Corporate,Central,PRD-203,Fashion,Paid Social,Credit Card,1,82.88,15.0,5.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-11182,2026-12-10,CUS-0128,Corporate,North,PRD-302,Home & Living,Organic Search,UPI,4,333.85,20.0,3.0,4.2,Yes,BATCH_2026_OK,
+ORD-10458,2026-06-05,CUS-0127,Corporate,Central,PRD-201,Fashion,Referral,Credit Card,2,95.2,20.0,7.0,3.9,No,BATCH_2026_OK,
+ORD-10917,2026-10-03,CUS-0294,VIP Loyal,South,PRD-404,Beauty & Wellness,Email Marketing,UPI,2,61.04,5.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10314,2026-05-12,CUS-0227,Regular,East,PRD-401,Beauty & Wellness,Organic Search,Credit Card,2,52.51,0.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10968,2026-11-25,CUS-0252,Corporate,West,PRD-301,Home & Living,Organic Search,Credit Card,5,298.32,20.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10067,2026-01-14,CUS-0036,VIP Loyal,West,PRD-401,Beauty & Wellness,Email Marketing,Net Banking,2,52.26,10.0,5.0,3.6,No,BATCH_2026_OK,
+ORD-10176,2026-03-21,CUS-0184,New,South,PRD-102,Electronics,Paid Social,UPI,2,183.34,20.0,3.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-11188,2026-12-22,CUS-0055,Corporate,East,PRD-204,Fashion,Organic Search,UPI,1,73.69,15.0,4.0,4.0,Yes,BATCH_2026_OK,
+ORD-10056,2026-01-26,CUS-0021,New,East,PRD-203,Fashion,Organic Search,Credit Card,1,82.6,20.0,8.0,4.1,No,BATCH_2026_OK,
+ORD-11031,2026-11-05,CUS-0181,Regular,North,PRD-202,Fashion,Organic Search,DEBIT CARD,2,112.01,10.0,,4.2,No,BATCH_2026_OK,
+ORD-10029,2026-01-03,CUS-0174,Corporate,East,PRD-101,Electronics,Paid Social,UPI,2,792.79,10.0,6.0,3.5,Yes,BATCH_2026_OK,legacy_sync
+ORD-10727,2026-09-16,CUS-0125,Regular,South,PRD-402,Beauty & Wellness,Email Marketing,Credit Card,2,66.2,0.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10167,2026-03-12,CUS-0047,VIP Loyal,West,PRD-403,Beauty & Wellness,Email Marketing,Credit Card,2,43.14,0.0,3.0,3.9,No,BATCH_2026_OK,
+ORD-10464,2026-06-02,CUS-0031,VIP Loyal,North,PRD-403,Beauty & Wellness,Paid Social,Credit Card,2,44.01,15.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10826,2026-10-20,CUS-0227,Regular,East,PRD-304,Home & Living,Referral,UPI,1,67.84,10.0,5.0,3.7,No,BATCH_2026_OK,
+ORD-10276,2026-04-15,CUS-0239,New,Central,PRD-401,Beauty & Wellness,,Credit Card,3,51.68,0.0,4.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10760,2026-09-08,CUS-0127,Corporate,Central,PRD-402,Beauty & Wellness,Organic Search,UPI,5,64.03,,9.0,,No,BATCH_2026_OK,
+ORD-10788,2026-09-09,CUS-0021,New,East,PRD-301,Home & Living,Referral,Debit Card,3,294.26,10.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10345,2026-05-24,CUS-0279,Corporate,North,PRD-204,Fashion,Email Marketing,Credit Card,2,73.25,15.0,3.0,5.0,No,BATCH_2026_OK,
+ORD-11173,2026-12-24,CUS-0037,Corporate,East,PRD-303,Home & Living,Organic Search,UPI,3,201.66,20.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10286,2026-04-16,CUS-0238,VIP Loyal,West,PRD-201,Fashion,Organic Search,Credit Card,2,95.41,20.0,1.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-11100,2026-12-12,CUS-0299,New,South,PRD-101,Electronics,Paid Social,Debit Card,3,784.98,10.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10055,2026-01-02,CUS-0190,Corporate,North,PRD-303,Home & Living,Referral,Debit Card,3,201.95,5.0,4.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-10118,2026-02-15,CUS-0227,Regular,East,PRD-202,Fashion,Email Marketing,Debit Card,3,112.16,5.0,8.0,3.9,No,BATCH_2026_OK,
+ORD-10329,2026-05-19,CUS-0294,VIP Loyal,South,PRD-101,Electronics,Organic Search,Credit Card,1,794.86,5.0,2.0,4.0,No,BATCH_2026_OK,
+ORD-10022,2026-01-27,CUS-0328,VIP Loyal,South,PRD-301,Home & Living,Referral,UPI,2,291.45,10.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-ERR-5,2026-02-25,CUS-0269,Regular,Central,PRD-304,Home & Living,Email Marketing,Debit Card,1,0.0,10.0,,4.2,No,BATCH_2026_OK,
+ORD-10124,2026-02-10,CUS-0305,Corporate,North,PRD-402,Beauty & Wellness,Email Marketing,UPI,2,64.84,15.0,6.0,4.4,No,BATCH_2026_OK,
+ORD-11070,2026-12-04,CUS-0017,VIP Loyal,West,PRD-403,Beauty & Wellness,Email Marketing, net banking ,4,44.02,15.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10258,2026-04-13,CUS-0174,Corporate,East,PRD-104,Electronics,Organic Search,Credit Card,3,208.89,5.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10660,2026-08-18,CUS-0223,Regular,Central,PRD-304,Home & Living,,UPI,1,68.67,10.0,8.0,2.9,Yes,BATCH_2026_OK,
+ORD-10757,2026-09-24,CUS-0041,Regular,South,PRD-201,Fashion,Referral,DEBIT CARD,1,94.61,10.0,5.0,3.2,Yes,BATCH_2026_OK,legacy_sync
+ORD-10011,2026-01-22,CUS-0332,VIP Loyal,South,PRD-102,Electronics,Organic Search,UPI,2,186.0,0.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10644,2026-08-25,CUS-0227,Regular,East,PRD-404,Beauty & Wellness,Paid Social,Debit Card,1,63.02,5.0,3.0,3.8,No,BATCH_2026_OK,
+ORD-10570,2026-07-17,CUS-0124,Regular,North,PRD-102,Electronics,Email Marketing,UPI,2,184.29,5.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10240,2026-04-27,CUS-0231,VIP Loyal,West,PRD-203,Fashion,Referral,Debit Card,1,81.72,5.0,4.0,4.2,no,BATCH_2026_OK,
+ORD-10037,2026-01-01,CUS-0048,Regular,Central,PRD-402,Beauty & Wellness,Referral,Credit Card,1,64.13,15.0,6.0,4.0,No,BATCH_2026_OK,
+ORD-10163,2026-03-24,CUS-0213,Regular,South,PRD-104,Electronics,Organic Search,Credit Card,1,206.91,15.0,3.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10396,2026-05-26,CUS-0040,Regular,East,PRD-203,Fashion,,Credit Card,2,83.46,20.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10369,2026-05-18,CUS-0329,VIP Loyal,North,PRD-102,Electronics,Email Marketing,UPI,2,181.55,0.0,2.0,3.8,No,BATCH_2026_OK,legacy_sync
+ORD-10321,2026-05-06,CUS-0214,New,South,PRD-404,Beauty & Wellness,Organic Search,UPI,1,63.08,0.0,2.0,4.0,Yes,BATCH_2026_OK,legacy_sync
+ORD-10271,2026-04-23,CUS-0034,Corporate,South,PRD-303,Home & Living,Organic Search,Credit Card,2,207.88,5.0,4.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10989,2026-11-14,CUS-0123,New,North,PRD-104,Electronics,Organic Search,Credit Card,2,211.61,20.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10679,2026-08-06,CUS-0331,Corporate,North,PRD-304,Home & Living,Organic Search,Credit Card,8,68.98,0.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-ERR-3,2026-09-16,CUS-0281,VIP Loyal,West,PRD-102,Electronics,Organic Search,Credit Card,0,187.0,0.0,5.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-11099,2026-12-12,CUS-0146,New,North,PRD-202,Fashion,Paid Social,UPI,1,107.92,5.0,5.0,3.3,Yes,BATCH_2026_OK,legacy_sync
+ORD-10861,2026-10-23,CUS-0280,New,West,PRD-103,Electronics,Organic Search,UPI,2,363.74,5.0,,4.4,No,BATCH_2026_OK,
+ORD-10667,2026-08-26,CUS-0280,New,West,PRD-202,Fashion,Paid Social,Debit Card,4,108.43,15.0,3.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10601,2026-07-29,CUS-0132,Regular,West,PRD-304,Home & Living,Organic Search,UPI,1,67.88,10.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10702,2026-08-17,CUS-0215,Corporate,West,PRD-404,Beauty & Wellness,Organic Search,  Credit Card,1,61.2,15.0,4.0,4.7,No,BATCH_2026_OK,
+ORD-10101,2026-02-26,CUS-0276,VIP Loyal,North,PRD-403,Beauty & Wellness,Email Marketing,Debit Card,2,43.94,15.0,6.0,4.4,No,BATCH_2026_OK,
+ORD-11097,2026-12-22,CUS-0252,Corporate,West,PRD-401,Beauty & Wellness,Email Marketing, upi ,4,52.15,15.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-11109,2026-12-19,CUS-0049,Corporate,West,PRD-303,Home & Living,Email Marketing,UPI,1,205.54,25.0,4.0,4.9,No,BATCH_2026_OK,
+ORD-10186,2026-03-22,CUS-0056,VIP Loyal,West,PRD-301,Home & Living,Referral,UPI,3,299.83,0.0,1.0,4.9,No,BATCH_2026_OK,
+ORD-10512,2026-07-26,CUS-0253,VIP Loyal,South,PRD-302,Home & Living,Paid Social,Debit Card,1,335.59,30.0,1.0,3.6,Yes,BATCH_2026_OK,
+ORD-10463,2026-06-22,CUS-0089,Corporate,South,PRD-402,Beauty & Wellness,Organic Search,Debit Card,1,63.74,5.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10566,2026-07-07,CUS-0239,New,Central,PRD-202,Fashion,Paid Social,Debit Card,4,110.09,10.0,8.0,3.8,No,BATCH_2026_OK,
+ORD-10152,2026-03-08,CUS-0272,Regular,South,PRD-204,Fashion,Email Marketing,Credit Card,3,74.54,25.0,4.0,3.1,Yes,BATCH_2026_OK,
+ORD-11028,2026-11-19,CUS-0176,Regular,South,PRD-401,Beauty & Wellness,Organic Search,UPI,4,52.6,10.0,4.0,3.7,No,BATCH_2026_OK,
+ORD-10683,2026-08-24,CUS-0149,Corporate,West,PRD-103,Electronics,Email Marketing,Credit Card,4,359.02,15.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10857,2026-10-17,CUS-0276,VIP Loyal,North,PRD-203,Fashion,Organic Search,Credit Card,4,80.49,20.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10990,2026-11-20,CUS-0046,Regular,East,PRD-304,Home & Living,Organic Search,Credit Card,1,67.59,15.0,5.0,3.7,Yes,BATCH_2026_OK,
+ORD-10339,2026-05-27,CUS-0002,VIP Loyal,South,PRD-402,Beauty & Wellness,Organic Search,Credit Card,1,65.2,5.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10370,2026-05-22,CUS-0025,Corporate,West,PRD-402,Beauty & Wellness,Paid Social,Credit Card,7,65.89,25.0,2.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10997,2026-11-19,CUS-0167,Corporate,East,PRD-204,Fashion,Email Marketing,UPI,5,75.18,10.0,6.0,3.5,Yes,BATCH_2026_OK,
+ORD-11193,2026-12-21,CUS-0276,VIP Loyal,North,PRD-104,Electronics,Organic Search,UPI,1,208.33,5.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-11084,2026-12-22,CUS-0347,Regular,North,PRD-102,Electronics,Organic Search,Debit Card,1,182.36,,1.0,4.8,No,BATCH_2026_OK,
+ORD-10427,2026-06-13,CUS-0288,Regular,South,PRD-301,Home & Living,Organic Search,Credit Card,3,294.94,10.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10963,2026-11-16,CUS-0103,Regular,North,PRD-304,Home & Living,Email Marketing,Credit Card,2,67.13,15.0,4.0,3.8,No,BATCH_2026_OK,
+ORD-10823,2026-10-24,CUS-0269,Regular,Central,PRD-201,Fashion,Paid Social,NET BANKING,1,93.37,10.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10079,2026-02-27,CUS-0281,VIP Loyal,West,PRD-204,Fashion,Email Marketing,Credit Card,1,74.72,5.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-11161,2026-12-24,CUS-0252,Corporate, west,PRD-402,Beauty & Wellness,Email Marketing,UPI,4,65.92,10.0,3.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10742,2026-09-14,CUS-0191,VIP Loyal,East,PRD-203,Fashion,Organic Search,Credit Card,2,81.28,20.0,5.0,3.4,Yes,BATCH_2026_OK,
+ORD-10675,2026-08-15,CUS-0169,Regular,North,PRD-304,Home & Living,Email Marketing,Credit Card,3,67.47,10.0,3.0,4.0,No,BATCH_2026_OK,
+ORD-10409,2026-06-04,CUS-0006,New,North,PRD-102,Electronics,Paid Social,UPI,1,182.94,20.0,6.0,4.1,No,BATCH_2026_OK,
+ORD-10196,2026-03-08,CUS-0056,VIP Loyal,West,PRD-203,Fashion,Organic Search,Credit Card,3,81.57,30.0,4.0,4.7,No,BATCH_2026_OK,
+ORD-10080,2026-02-08,CUS-0327,Regular,West,PRD-201,Fashion,Organic Search,Debit Card,3,94.94,5.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10434,2026-06-08,CUS-0108,Corporate,South,PRD-403,Beauty & Wellness,Organic Search,UPI,5,43.74,10.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10470,2026-06-22,CUS-0090,New,West,PRD-103,Electronics,Organic Search,UPI,1,368.04,10.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10491,2026-06-25,CUS-0300,New,South,PRD-103,Electronics,Paid Social,Debit Card,1,359.24,5.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10830,2026-10-17,CUS-0133,VIP Loyal,East,PRD-303,Home & Living,Email Marketing,UPI,2,206.01,5.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10705,2026-09-02,CUS-0272,Regular,South,PRD-204,Fashion,Email Marketing,Debit Card,1,75.3,15.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10699,2026-08-20,CUS-0074,New,Central,PRD-403,Beauty & Wellness,Referral,UPI,3,44.56,10.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10873,2026-10-30,CUS-0045,New,West,PRD-102,Electronics,Referral,UPI,1,184.39,5.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10625,2026-08-07,CUS-0097,Regular,Central,PRD-103,Electronics,Referral,Credit Card,2,360.85,10.0,4.0,,No,BATCH_2026_OK,
+ORD-11147,2026-12-31,CUS-0291,Regular,West,PRD-103,Electronics,Email Marketing,UPI,1,368.19,15.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10394,2026-05-08,CUS-0293,VIP Loyal,East,PRD-302,Home & Living,Organic Search,Net Banking,1,342.52,0.0,6.0,2.9,Yes,BATCH_2026_OK,
+ORD-10991,2026-11-04,CUS-0272,Regular,South,PRD-102,Electronics,Email Marketing,UPI,2,183.98,5.0,3.0,,No,BATCH_2026_OK,
+ORD-11126,2026-12-30,CUS-0217,VIP Loyal,West,PRD-201,Fashion,Email Marketing,UPI,1,93.51,10.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10987,2026-11-01,CUS-0004,VIP Loyal,West,PRD-104,Electronics,Referral,Credit Card,1,211.74,10.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10092,2026-02-12,CUS-0115,VIP Loyal,West,PRD-401,Beauty & Wellness,Organic Search,Debit Card,1,52.58,20.0,1.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10171,2026-03-21,CUS-0210,Corporate,North,PRD-103,Electronics,Organic Search,Credit Card,1,362.14,15.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10273,2026-04-05,CUS-0122,Corporate,South,PRD-403,Beauty & Wellness,Organic Search,Credit Card,2,44.1,15.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10076,2026-02-25,CUS-0055,Corporate,East,PRD-403,Beauty & Wellness,Email Marketing,UPI,2,44.54,10.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10950,2026-11-17,CUS-0223,Regular,Central,PRD-101,Electronics,Email Marketing,UPI,1,803.5,20.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10325,2026-05-06,CUS-0235,New,South,PRD-304,Home & Living,Organic Search,Credit Card,1,68.59,20.0,4.0,3.4,yes,BATCH_2026_OK,
+ORD-10810,2026-10-08,CUS-0110,New,South,PRD-404,Beauty & Wellness,Paid Social,UPI,2,60.81,10.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-11169,2026-12-04,CUS-0166,Regular,South,PRD-104,Electronics,Email Marketing,Credit Card,1,206.48,10.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10057,2026-01-18,CUS-0209,Corporate,North,PRD-304,Home & Living,Referral,Debit Card,2,68.99,15.0,1.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10572,2026-07-19,CUS-0293,VIP Loyal,East,PRD-403,Beauty & Wellness,Email Marketing,UPI,1,43.72,0.0,6.0,3.9,No,BATCH_2026_OK,
+ORD-10088,2026-02-05,CUS-0319,Regular,North,PRD-302,Home & Living,Email Marketing,Credit Card,1,345.53,20.0,6.0,4.1,No,BATCH_2026_OK,
+ORD-10108,2026-02-17,CUS-0177,New,West,PRD-204,Fashion,Referral,UPI,4,74.15,25.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-10237,2026-04-07,CUS-0310,VIP Loyal,East,PRD-103,Electronics,Organic Search,Net Banking,1,358.46,0.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10499,2026-06-09,CUS-0039,New,North,PRD-101,Electronics,Organic Search,UPI,1,780.45,0.0,3.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10542,2026-07-20,CUS-0076,New,West,PRD-103,Electronics,Paid Social,UPI,2,360.22,25.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10663,2026-08-13,CUS-0345,New,North,PRD-103,Electronics,Paid Social,UPI,2,357.79,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-11040,2026-11-10,CUS-0013,VIP Loyal,West,PRD-203,Fashion,Organic Search,Debit Card,3,83.12,10.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10358,2026-05-09,CUS-0194,Regular,South,PRD-401,Beauty & Wellness,Referral,UPI,3,52.21,,3.0,4.1,No,BATCH_2026_OK,
+ORD-10270,2026-04-06,CUS-0228,New,West,PRD-102,Electronics,Paid Social,UPI,3,188.46,15.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10462,2026-06-12,CUS-0163,Regular,West,PRD-103,Electronics,Email Marketing,UPI,2,370.27,15.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10075,2026-02-23,CUS-0197,Corporate,West,PRD-301,Home & Living,Organic Search,Net Banking,2,296.84,0.0,3.0,3.7,Yes,BATCH_2026_OK,legacy_sync
+ORD-10060,2026-01-28,CUS-0020,Corporate,West,PRD-404,Beauty & Wellness,Organic Search,Credit Card,2,62.79,15.0,3.0,4.9,No,BATCH_2026_OK,
+ORD-10865,2026-10-31,CUS-0082,VIP Loyal,West,PRD-203,Fashion,Organic Search,UPI,3,81.61,20.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-ERR-6,2026-12-21,CUS-0019,Regular,West,PRD-104,Electronics,Organic Search,Credit Card,1,-120.0,25.0,2.0,3.6,Yes,BATCH_2026_OK,legacy_sync
+ORD-10493,2026-06-03,CUS-0081,VIP Loyal,East,PRD-403,Beauty & Wellness,Organic Search,UPI,4,43.66,5.0,4.0,4.7,No,BATCH_2026_OK,
+ORD-11047,2026-11-29,CUS-0218,VIP Loyal,South,PRD-402,Beauty & Wellness,Email Marketing,UPI,2,64.06,15.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-11057,2026-11-19,CUS-0030,New,South,PRD-103,Electronics,Organic Search,Debit Card,1,364.43,15.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-11087,2026-12-19,CUS-0304,New,West,PRD-201,Fashion,Paid Social,Debit Card,4,96.68,5.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10883,2026-10-28,CUS-0107,VIP Loyal,West,PRD-403,Beauty & Wellness,Email Marketing,UPI,3,44.88,0.0,,4.4,No,BATCH_2026_OK,
+ORD-10012,2026-01-15,CUS-0195,Regular,Central,PRD-201,Fashion,Organic Search,Credit Card,4,95.72,25.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10548,2026-07-19,CUS-0052,Regular,West,PRD-403,Beauty & Wellness,Paid Social,Net Banking,2,44.65,,1.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10228,2026-04-03,CUS-0159,VIP Loyal,West,PRD-303,Home & Living,Organic Search,UPI,2,206.18,10.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-11135,2026-12-02,CUS-0141,VIP Loyal,West,PRD-404,Beauty & Wellness,Paid Social,Debit Card,1,62.8,10.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10948,2026-11-02,CUS-0329,VIP Loyal,North,PRD-201,Fashion,Email Marketing,Debit Card,1,93.3,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10027,2026-01-07,CUS-0277,New,South,PRD-402,Beauty & Wellness,Email Marketing,UPI,4,65.49,0.0,3.0,5.0,No,BATCH_2026_OK,
+ORD-11102,2026-12-19,CUS-0044,Regular,South,PRD-401,Beauty & Wellness,Organic Search,Credit Card,1,52.77,15.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10733,2026-09-09,CUS-0106,VIP Loyal,South,PRD-201,Fashion,Referral,UPI,1,96.27,5.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10790,2026-09-27,CUS-0307,Corporate,South,PRD-404,Beauty & Wellness,Email Marketing,UPI,1,62.08,15.0,5.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10243,2026-04-05,CUS-0241,Regular,East,PRD-204,Fashion,Email Marketing,UPI,3,72.54,25.0,999.0,3.9,Yes,BATCH_2026_OK,
+ORD-11166,2026-12-22,CUS-0300,New,South,PRD-201,Fashion,Paid Social,UPI,3,96.89,30.0,4.0,3.4,Yes,BATCH_2026_OK,legacy_sync
+ORD-10815,2026-10-30,CUS-0049,Corporate,West,PRD-304,Home & Living,Email Marketing,UPI,1,68.63,0.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-11095,2026-12-02,CUS-0091,New,West,PRD-303,Home & Living,Organic Search,UPI,3,207.95,10.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-11122,2026-12-29,CUS-0187,Regular,South,PRD-401,Beauty & Wellness,Organic Search,UPI,4,52.8,20.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10698,2026-08-07,CUS-0230,New,East,PRD-304,Home & Living,Paid Social,UPI,2,69.0,15.0,4.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10380,2026-05-16,CUS-0139,VIP Loyal,South,PRD-102,Electronics,Email Marketing,Net Banking,1,186.36,15.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10398,2026-05-27,CUS-0318,Regular,West,PRD-203,Fashion,Organic Search,Debit Card,2,81.8,15.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10747,2026-09-13,CUS-0051,VIP Loyal,West,PRD-401,Beauty & Wellness,Email Marketing,UPI,1,51.08,0.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10739,2026-09-04,CUS-0266,VIP Loyal,West,PRD-204,Fashion,Organic Search,Credit Card,2,74.56,5.0,2.0,4.5,Yes,BATCH_2026_OK,
+ORD-10569,2026-07-09,CUS-0134,VIP Loyal,South,PRD-401,Beauty & Wellness,Referral,Credit Card,4,52.94,5.0,1.0,4.9,No,BATCH_2026_OK,
+ORD-10506,2026-07-16,CUS-0177,New,West,PRD-303,Home & Living,Organic Search,Net Banking,2,203.54,15.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10799,2026-09-21,CUS-0032,New,South,PRD-203,Fashion,Paid Social,UPI,3,82.8,10.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10862,2026-10-19,CUS-0104,Regular,North,PRD-204,Fashion,Organic Search,UPI,1,73.26,15.0,3.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-10894,2026-10-29,CUS-0122,Corporate,South,PRD-203,Fashion,Email Marketing,Credit Card,2,81.07,15.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-11055,2026-11-12,CUS-0298,New,West,PRD-301,Home & Living,,UPI,2,294.25,25.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10701,2026-08-08,CUS-0194,Regular,South,PRD-203,Fashion,Email Marketing,Net Banking,1,80.72,10.0,5.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10780,2026-09-11,CUS-0082,VIP Loyal,West,PRD-304,Home & Living,Email Marketing, net banking ,3,66.75,5.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10354,2026-05-05,CUS-0154,Corporate,West ,PRD-203,Fashion,Organic Search,Credit Card,4,81.91,5.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-11107,2026-12-16,CUS-0326,Regular,North,PRD-404,Beauty & Wellness,Referral,UPI,1,62.84,20.0,1.0,4.6,No,BATCH_2026_OK,
+ORD-10480,2026-06-15,CUS-0145,New,South,PRD-403,Beauty & Wellness,Paid Social,Debit Card,2,43.7,10.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10842,2026-10-20,CUS-0169,Regular,North,PRD-204,Fashion,Paid Social,Debit Card,3,72.91,20.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10514,2026-07-26,CUS-0067,New,South,PRD-203,Fashion,Email Marketing,UPI,4,80.94,15.0,4.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-10483,2026-06-14,CUS-0013,VIP Loyal,West,PRD-201,Fashion,Referral,UPI,3,94.42,10.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10629,2026-08-30,CUS-0261,VIP Loyal,Central,PRD-403,Beauty & Wellness,Organic Search,Credit Card,1,44.34,10.0,6.0,3.2,Yes,BATCH_2026_OK,legacy_sync
+ORD-10952,2026-11-14,CUS-0313,Corporate,West,PRD-401,Beauty & Wellness,Organic Search,Debit Card,2,51.52,25.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-10149,2026-03-18,CUS-0019,Regular,West,PRD-304,Home & Living,Organic Search,Credit Card,1,67.28,5.0,2.0,4.1,No,BATCH_2026_OK,
+ORD-10488,2026-06-13,CUS-0039,New,North,PRD-303,Home & Living,Paid Social,UPI,2,201.41,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-11098,2026-12-17,CUS-0029,Regular,North,PRD-203,Fashion,Organic Search,UPI,2,81.98,10.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-10364,2026-05-25,CUS-0164,VIP Loyal,North,PRD-201,Fashion,Organic Search,Net Banking,2,94.29,15.0,5.0,3.2,Yes,BATCH_2026_OK,legacy_sync
+ORD-11034,2026-11-07,CUS-0288,Regular,South,PRD-401,Beauty & Wellness,Email Marketing,UPI,1,52.34,15.0,4.0,4.7,No,BATCH_2026_OK,
+ORD-10843,2026-10-22,CUS-0104,Regular,North,PRD-404,Beauty & Wellness,Organic Search,UPI,1,61.53,20.0,5.0,4.5,No,BATCH_2026_OK,
+ORD-10645,2026-08-25,CUS-0302,Corporate,East,PRD-302,Home & Living,Email Marketing,UPI,2,343.76,10.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10689,2026-08-24,CUS-0135,VIP Loyal,North,PRD-303,Home & Living,Organic Search,Debit Card,2,205.58,10.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-10915,2026-10-18,CUS-0082,VIP Loyal,West,PRD-301,Home & Living,Email Marketing,Credit Card,2,289.88,5.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10908,2026-10-22,CUS-0274,Regular,Central,PRD-102,Electronics,Email Marketing, upi ,2,185.5,10.0,4.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10238,2026-04-30,CUS-0053,VIP Loyal,North,PRD-401,Beauty & Wellness,Email Marketing,Credit Card,3,52.73,0.0,4.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10708,2026-09-07,CUS-0003,Regular,North,PRD-401,Beauty & Wellness,Email Marketing,UPI,4,52.6,10.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-10600,2026-07-22,CUS-0253,VIP Loyal,South,PRD-104,Electronics,Email Marketing,Credit Card,1,212.35,15.0,4.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10726,2026-09-09,CUS-0276,VIP Loyal,North,PRD-403,Beauty & Wellness,Organic Search,Debit Card,3,43.56,10.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10366,2026-05-10,CUS-0079,Regular,South,PRD-104,Electronics,Paid Social,UPI,1,207.73,20.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-11145,2026-12-21,CUS-0118,VIP Loyal,West,PRD-102,Electronics,Email Marketing,UPI,2,182.77,5.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10832,2026-10-02,CUS-0146,New,North,PRD-104,Electronics,Paid Social,Credit Card,3,210.99,25.0,3.0,3.9, YES ,BATCH_2026_OK,
+ORD-11019,2026-11-25,CUS-0298,New,West,PRD-404,Beauty & Wellness,Paid Social,UPI,4,61.28,20.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10814,2026-10-26,CUS-0248,VIP Loyal,West,PRD-104,Electronics,Email Marketing,  Net Banking,2,212.74,15.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10812,2026-10-15,CUS-0183,Regular,West,PRD-104,Electronics,Email Marketing,  Credit Card,1,208.03,0.0,4.0,4.9,No,BATCH_2026_OK,
+ORD-11051,2026-11-16,CUS-0022,Corporate,West,PRD-404,Beauty & Wellness,Paid Social,Debit Card,4,61.51,15.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10694,2026-08-11,CUS-0059,Corporate,North,PRD-301,Home & Living,Organic Search,Credit Card,3,291.59,5.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-11155,2026-12-20,CUS-0344,Corporate,West,PRD-403,Beauty & Wellness,Organic Search,Credit Card,5,44.55,20.0,2.0,3.6,Yes,BATCH_2026_OK,
+ORD-10336,2026-05-17,CUS-0227,Regular,East,PRD-103,Electronics,Email Marketing,Credit Card,3,360.7,10.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-11079,2026-12-11,CUS-0064,Regular,West,PRD-204,Fashion,Paid Social,Credit Card,1,74.06,5.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10203,2026-03-20,CUS-0026,Corporate,West,PRD-401,Beauty & Wellness,Referral,Debit Card,9,52.34,5.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10231,2026-04-10,CUS-0052,Regular,West,PRD-301,Home & Living,Organic Search,Credit Card,2,298.95,0.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-11139,2026-12-21,CUS-0228,New,West,PRD-403,Beauty & Wellness,Email Marketing,Credit Card,4,43.36,25.0,3.0,4.9,No,BATCH_2026_OK,
+ORD-10730,2026-09-23,CUS-0135,VIP Loyal,North,PRD-201,Fashion,Email Marketing,UPI,2,93.45,15.0,5.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10233,2026-04-25,CUS-0320,VIP Loyal,North,PRD-403,Beauty & Wellness,Email Marketing,Credit Card,1,44.39,10.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10728,2026-09-19,CUS-0015,Corporate,West,PRD-301,Home & Living,Organic Search,Credit Card,6,293.62,0.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10342,2026-05-13,CUS-0230,New,East,PRD-404,Beauty & Wellness,Referral,Debit Card,2,61.69,5.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10133,2026-02-07,CUS-0266,VIP Loyal,West,PRD-203,Fashion,Email Marketing,UPI,3,82.84,15.0,4.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-11167,2026-12-06,CUS-0214,New,South,PRD-102,Electronics,Paid Social,Credit Card,1,186.99,5.0,4.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10344,2026-05-05,CUS-0115,VIP Loyal,West,PRD-404,Beauty & Wellness,Email Marketing,UPI,1,62.64,5.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10522,2026-07-08,CUS-0328,VIP Loyal,South,PRD-303,Home & Living,Referral,Credit Card,1,208.58,5.0,4.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10255,2026-04-30,CUS-0159,VIP Loyal,West,PRD-302,Home & Living,Organic Search,UPI,2,346.65,0.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-11144,2026-12-31,CUS-0293,VIP Loyal,East,PRD-201,Fashion,Organic Search,Debit Card,1,96.7,10.0,6.0,4.3,No,BATCH_2026_OK,
+ORD-10284,2026-04-21,CUS-0280,New,West,PRD-202,Fashion,Organic Search,Credit Card,4,112.01,5.0,4.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10870,2026-10-14,CUS-0227,Regular,East,PRD-102,Electronics,Organic Search,UPI,2,185.74,5.0,6.0,3.3,No,BATCH_2026_OK,
+ORD-10083,2026-02-11,CUS-0278,Regular,South,PRD-204,Fashion,Paid Social,UPI,2,72.7,,4.0,4.2,No,BATCH_2026_OK,
+ORD-10065,2026-01-17,CUS-0060,Regular,East,PRD-203,Fashion,Email Marketing,UPI,3,80.98,25.0,3.0,3.9,Yes,BATCH_2026_OK,
+ORD-10634,2026-08-07,CUS-0108,Corporate,South,PRD-304,Home & Living,Email Marketing,UPI,5,67.58,10.0,3.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10825,2026-10-11,CUS-0177,New,West,PRD-304,Home & Living,Paid Social,Credit Card,3,66.71,30.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-11045,2026-11-12,CUS-0007,Corporate,South,PRD-202,Fashion,Email Marketing,UPI,2,112.1,20.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10785,2026-09-22,CUS-0317,Regular,West,PRD-203,Fashion,Email Marketing,Debit Card,4,80.56,,3.0,4.2,No,BATCH_2026_OK,
+ORD-10977,2026-11-13,CUS-0061,VIP Loyal,South,PRD-201,Fashion,Referral,Credit Card,4,95.64,20.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10845,2026-10-03,CUS-0286,Regular,North,PRD-302,Home & Living,Organic Search,UPI,3,334.81,0.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10754,2026-09-03,CUS-0083,Corporate,West,PRD-203,Fashion,Organic Search,UPI,2,82.5,15.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10379,2026-05-04,CUS-0271,Regular,West,PRD-102,Electronics,Paid Social,Debit Card,1,182.86,15.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10904,2026-10-31,CUS-0146,New,North,PRD-303,Home & Living,Referral,Credit Card,1,202.3,0.0,4.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10122,2026-02-08,CUS-0136,New,West,PRD-403,Beauty & Wellness,Email Marketing,Net Banking,4,44.16,0.0,1.0,4.9,No,BATCH_2026_OK,
+ORD-10923,2026-10-30,CUS-0223,Regular,Central,PRD-401,Beauty & Wellness,Organic Search,Debit Card,2,53.02,10.0,4.0,3.5,No,BATCH_2026_OK,
+ORD-10778,2026-09-25,CUS-0128,Corporate,North,PRD-203,Fashion,Paid Social,Net Banking,3,81.17,20.0,5.0,4.1,No,BATCH_2026_OK,
+ORD-10471,2026-06-12,CUS-0268,VIP Loyal,Central,PRD-302,Home & Living,Referral,UPI,3,336.73,0.0,7.0,3.5,No,BATCH_2026_OK,legacy_sync
+ORD-10466,2026-06-09,CUS-0043,VIP Loyal,West,PRD-202,Fashion,Email Marketing,Credit Card,1,110.05,10.0,3.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-11015,2026-11-20,CUS-0278,Regular,South,PRD-303,Home & Living,Email Marketing,UPI,1,207.36,5.0,3.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-ERR-2,2026-10-25,CUS-0160,New,West,PRD-304,Home & Living,Organic Search,Debit Card,-2,67.51,15.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-11085,2026-12-04,CUS-0087,Corporate,West,PRD-102,Electronics,Organic Search,Credit Card,2,183.81,15.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10375,2026-05-09,CUS-0182,VIP Loyal,Central,PRD-201,Fashion,Paid Social,Credit Card,2,93.4,20.0,7.0,3.8,No,BATCH_2026_OK,
+ORD-10357,2026-05-30,CUS-0231,VIP Loyal,West,PRD-404,Beauty & Wellness,Organic Search,Credit Card,2,60.99,0.0,3.0,4.9,No,BATCH_2026_OK,
+ORD-11118,2026-12-01,CUS-0126,New,West,PRD-403,Beauty & Wellness,Organic Search,Credit Card,2,43.94,20.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-11055,2026-11-12,CUS-0298,New,West,PRD-301,Home & Living,,UPI,2,294.25,25.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10484,2026-06-11,CUS-0001,Regular,Central,PRD-402,Beauty & Wellness,Organic Search,Debit Card,4,64.68,0.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10507,2026-07-20,CUS-0113,New,South,PRD-101,Electronics,Paid Social,UPI,1,776.05,10.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-10218,2026-03-09,CUS-0303,New,North,PRD-102,Electronics,Paid Social,UPI,1,185.05,20.0,5.0,4.5,No,BATCH_2026_OK,
+ORD-10781,2026-09-09,CUS-0247,Regular,North,PRD-304,Home & Living,Email Marketing,Debit Card,1,67.18,5.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10390,2026-05-31,CUS-0158,VIP Loyal,North,PRD-204,Fashion,Referral,Debit Card,2,74.77,20.0,2.0,4.3,Yes,BATCH_2026_OK,
+ORD-10426,2026-06-20,CUS-0028,New,South,PRD-404,Beauty & Wellness,,UPI,2,63.12,5.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-11068,2026-12-05,CUS-0073,Regular,South,PRD-401,Beauty & Wellness,Referral,Net Banking,1,51.6,10.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10383,2026-05-29,CUS-0277,New,South,PRD-202,Fashion,Paid Social,Debit Card,2,111.12,15.0,2.0,4.0,Yes,BATCH_2026_OK,legacy_sync
+ORD-10330,2026-05-04,CUS-0239,New,Central,PRD-202,Fashion,Paid Social,UPI,1,109.58,30.0,5.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10350,2026-05-19,CUS-0164,VIP Loyal,North,PRD-303,Home & Living,Email Marketing,Debit Card,2,207.23,0.0,4.0,3.9,No,BATCH_2026_OK,
+ORD-10536,2026-07-09,CUS-0047,VIP Loyal,West,PRD-304,Home & Living,Email Marketing,Debit Card,2,67.69,5.0,3.0,,No,BATCH_2026_OK,
+ORD-10722,2026-09-17,CUS-0008,Regular,South,PRD-402,Beauty & Wellness,Email Marketing,Debit Card,4,63.88,10.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10023,2026-01-31,CUS-0272,Regular,South,PRD-101,Electronics,Paid Social,UPI,2,784.44,15.0,2.0,3.8,Yes,BATCH_2026_OK,legacy_sync
+ORD-10035,2026-01-07,CUS-0098,Regular,West,PRD-302,Home & Living,Paid Social,UPI,2,335.11,15.0,1.0,4.8,No,BATCH_2026_OK,
+ORD-10277,2026-04-21,CUS-0301,New,North,PRD-104,Electronics,Paid Social,Net Banking,1,209.43,5.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-11091,2026-12-20,CUS-0320,VIP Loyal,North,PRD-102,Electronics,Referral,  Credit Card,1,186.19,25.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10371,2026-05-01,CUS-0112,Corporate,South,PRD-301,Home & Living,Email Marketing,Debit Card,1,296.39,5.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10160,2026-03-08,CUS-0326,Regular,North,PRD-104,Electronics,Organic Search,UPI,2,207.91,5.0,4.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10288,2026-04-08,CUS-0239,New,Central,PRD-103,Electronics,Organic Search,UPI,1,364.26,0.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10184,2026-03-17,CUS-0114,Regular,South,PRD-304,Home & Living,Email Marketing,Net Banking,1,68.62,15.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10905,2026-10-18,CUS-0228,New,West,PRD-102,Electronics,Organic Search,Credit Card,1,181.51,5.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10533,2026-07-19,CUS-0282,Corporate,North,PRD-404,Beauty & Wellness,Paid Social,UPI,1,61.65,20.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10888,2026-10-02,CUS-0331,Corporate,North,PRD-103,Electronics,Referral,UPI,5,364.43,5.0,3.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-11048,2026-11-07,CUS-0156,Regular,West,PRD-301,Home & Living,Organic Search,Credit Card,2,300.74,10.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10906,2026-10-13,CUS-0028,New,South,PRD-102,Electronics,Paid Social,Credit Card,2,184.2,20.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10161,2026-03-22,CUS-0071,Regular,West,PRD-304,Home & Living,Referral,DEBIT CARD,1,69.1,5.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10633,2026-08-27,CUS-0281,VIP Loyal,West,PRD-404,Beauty & Wellness,Paid Social,Net Banking,2,62.53,5.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10671,2026-08-06,CUS-0114,Regular,South,PRD-304,Home & Living,Organic Search,Net Banking,1,67.17,10.0,4.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10128,2026-02-02,CUS-0090,New,West,PRD-301,Home & Living,Organic Search,Credit Card,2,296.79,0.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10931,2026-11-30,CUS-0218,VIP Loyal,South,PRD-304,Home & Living,Email Marketing,UPI,1,67.88,10.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10582,2026-07-06,CUS-0161,New,Central,PRD-304,Home & Living,Paid Social,UPI,1,66.65,10.0,6.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10081,2026-02-23,CUS-0147,VIP Loyal,North,PRD-201,Fashion,Referral,Debit Card,2,94.38,5.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-10188,2026-03-11,CUS-0196,New,East,PRD-304,Home & Living,Email Marketing,Credit Card,2,67.44,10.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10774,2026-09-05,CUS-0225,Regular,North,PRD-402,Beauty & Wellness,Paid Social,UPI,1,64.31,15.0,3.0,,No,BATCH_2026_OK,
+ORD-10712,2026-09-18,CUS-0248,VIP Loyal,West,PRD-201,Fashion,Email Marketing,UPI,2,95.3,20.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10365,2026-05-24,CUS-0075,Regular,North,PRD-101,Electronics,Organic Search,Credit Card,1,791.68,10.0,4.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-10416,2026-06-14,CUS-0237,Regular,Central,PRD-201,Fashion,Email Marketing,UPI,2,95.49,15.0,6.0,3.2,Yes,BATCH_2026_OK,
+ORD-10884,2026-10-18,CUS-0327,Regular,West,PRD-201,Fashion,Paid Social,UPI,1,95.53,5.0,2.0,,No,BATCH_2026_OK,
+ORD-10193,2026-03-18,CUS-0031,VIP Loyal,North,PRD-303,Home & Living,Organic Search,UPI,2,205.51,5.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10535,2026-07-10,CUS-0042,Corporate,North,PRD-301,Home & Living,Referral,Net Banking,2,298.36,10.0,4.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10182,2026-03-26,CUS-0122,Corporate,South,PRD-303,Home & Living,Referral,Net Banking,2,203.08,0.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-10215,2026-03-25,CUS-0336,Corporate,South,PRD-102,Electronics,Organic Search,Debit Card,5,184.96,15.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10486,2026-06-23,CUS-0144,Corporate,North,PRD-102,Electronics,Organic Search,Credit Card,7,187.94,5.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10649,2026-08-20,CUS-0027,Regular,South,PRD-403,Beauty & Wellness,Organic Search,Credit Card,4,44.2,0.0,5.0,4.6,No,BATCH_2026_OK,
+ORD-10123,2026-02-04,CUS-0279,Corporate,North,PRD-201,Fashion,Organic Search,UPI,2,96.24,15.0,3.0,4.0,Yes,BATCH_2026_OK,
+ORD-10359,2026-05-25,CUS-0301,New,North,PRD-402,Beauty & Wellness,Paid Social,UPI,4,65.15,20.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10560,2026-07-31,CUS-0243,Regular, south,PRD-303,Home & Living,Paid Social,Credit Card,2,203.77,25.0,1.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10606,2026-07-13,CUS-0234,VIP Loyal,West,PRD-201,Fashion,Email Marketing,UPI,2,95.72,10.0,3.0,,No,BATCH_2026_OK,
+ORD-10417,2026-06-13,CUS-0015,Corporate,West,PRD-402,Beauty & Wellness,Organic Search,CREDIT CARD,2,64.87,10.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10872,2026-10-02,CUS-0075,Regular,North,PRD-404,Beauty & Wellness,Referral,UPI,1,62.41,10.0,4.0,3.9,No,BATCH_2026_OK,
+ORD-10579,2026-07-28,CUS-0349,Regular,East,PRD-203,Fashion,Organic Search,UPI,3,81.34,15.0,5.0,4.3,Yes,BATCH_2026_OK,legacy_sync
+ORD-10930,2026-11-14,CUS-0070,Corporate,South,PRD-102,Electronics,Referral,Debit Card,3,187.67,15.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10285,2026-04-22,CUS-0208,VIP Loyal,South,PRD-202,Fashion,Organic Search,Net Banking,2,108.12,15.0,3.0,4.5, YES ,BATCH_2026_OK,
+ORD-11023,2026-11-26,CUS-0034,Corporate,South,PRD-104,Electronics,Email Marketing,Credit Card,3,206.53,10.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10964,2026-11-25,CUS-0221,VIP Loyal,West,PRD-201,Fashion,Email Marketing,UPI,3,95.54,10.0,5.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10818,2026-10-17,CUS-0022,Corporate,West,PRD-202,Fashion,Organic Search,Debit Card,2,109.24,15.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10668,2026-08-26,CUS-0332,VIP Loyal,South,PRD-203,Fashion,Organic Search,UPI,1,82.18,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10332,2026-05-08,CUS-0113,New,South,PRD-103,Electronics,,Credit Card,2,359.94,25.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10709,2026-09-01,CUS-0193,Corporate,South,PRD-401,Beauty & Wellness,Paid Social, credit card ,2,51.81,5.0,4.0,,No,BATCH_2026_OK,
+ORD-10654,2026-08-22,CUS-0178,Regular, south,PRD-204,Fashion,Organic Search,UPI,1,75.2,15.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10448,2026-06-10,CUS-0082,VIP Loyal,West,PRD-404,Beauty & Wellness,Referral,Net Banking,2,60.99,20.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10692,2026-08-15,CUS-0085,VIP Loyal,West,PRD-201,Fashion,Organic Search,UPI,1,95.06,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10102,2026-02-11,CUS-0126,New,West,PRD-404,Beauty & Wellness,Referral,UPI,1,61.45,0.0,4.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10447,2026-06-15,CUS-0001,Regular,Central,PRD-204,Fashion,Organic Search,UPI,1,75.47,20.0,6.0,3.8,No,BATCH_2026_OK,legacy_sync
+ORD-10759,2026-09-04,CUS-0135,VIP Loyal,North,PRD-304,Home & Living,Organic Search,Credit Card,1,66.87,0.0,4.0,,No,BATCH_2026_OK,
+ORD-10208,2026-03-23,CUS-0118,VIP Loyal,West,PRD-301,Home & Living,Referral,Debit Card,2,298.93,15.0,,4.3,No,BATCH_2026_OK,
+ORD-10095,2026-02-24,CUS-0059,Corporate,North ,PRD-403,Beauty & Wellness,Paid Social,Net Banking,2,43.31,10.0,2.0,4.3,Yes,BATCH_2026_OK,
+ORD-10431,2026-06-27,CUS-0188,New,North,PRD-302,Home & Living,Referral,UPI,1,343.54,10.0,5.0,4.4,No,BATCH_2026_OK,
+ORD-11075,2026-12-27,CUS-0297,Corporate,Central,PRD-402,Beauty & Wellness,Referral,Credit Card,7,65.56,20.0,7.0,3.7,No,BATCH_2026_OK,
+ORD-10824,2026-10-30,CUS-0295,New,North,PRD-102,Electronics,Paid Social,Debit Card,1,186.27,25.0,5.0,3.9,No,BATCH_2026_OK,
+ORD-11061,2026-11-10,CUS-0139,VIP Loyal,South,PRD-401,Beauty & Wellness,Email Marketing,Credit Card,4,52.39,25.0,1.0,3.9,No,BATCH_2026_OK,
+ORD-10851,2026-10-05,CUS-0084,Regular,West,PRD-104,Electronics,Email Marketing,UPI,1,206.07,15.0,2.0,,No,BATCH_2026_OK,
+ORD-10143,2026-03-28,CUS-0211,Regular,Central,PRD-102,Electronics,Referral,UPI,1,186.81,5.0,7.0,3.8,No,BATCH_2026_OK,legacy_sync
+ORD-11136,2026-12-14,CUS-0171,VIP Loyal,North,PRD-401,Beauty & Wellness,Email Marketing,Debit Card,2,52.78,20.0,3.0,3.6,No,BATCH_2026_OK,legacy_sync
+ORD-10490,2026-06-11,CUS-0163,Regular,West,PRD-204,Fashion,Email Marketing,Net Banking,2,73.21,5.0,,3.9,No,BATCH_2026_OK,
+ORD-11008,2026-11-02,CUS-0218,VIP Loyal,South,PRD-302,Home & Living,Email Marketing,Credit Card,2,339.72,5.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-11119,2026-12-21,CUS-0019,Regular,West,PRD-104,Electronics,Organic Search,Credit Card,1,208.09,25.0,2.0,3.6,Yes,BATCH_2026_OK,legacy_sync
+ORD-10786,2026-09-18,CUS-0055,Corporate,East,PRD-103,Electronics,Email Marketing,Credit Card,2,372.03,0.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10734,2026-09-25,CUS-0055,Corporate,East,PRD-103,Electronics,Email Marketing,Credit Card,5,371.65,5.0,7.0,4.0,No,BATCH_2026_OK,
+ORD-10656,2026-08-09,CUS-0277,New,South,PRD-402,Beauty & Wellness,Email Marketing,Credit Card,2,63.76,0.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10254,2026-04-15,CUS-0019,Regular,West,PRD-202,Fashion,Organic Search,Net Banking,1,107.99,10.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10743,2026-09-19,CUS-0118,VIP Loyal,West,PRD-403,Beauty & Wellness,Organic Search,Credit Card,1,44.39,10.0,3.0,3.9,No,BATCH_2026_OK,
+ORD-10539,2026-07-18,CUS-0212,Regular,North,PRD-402,Beauty & Wellness,Organic Search,UPI,3,64.29,15.0,1.0,,No,BATCH_2026_OK,
+ORD-10269,2026-04-20,CUS-0147,VIP Loyal,North,PRD-401,Beauty & Wellness,Email Marketing,UPI,2,51.38,10.0,3.0,,No,BATCH_2026_OK,
+ORD-10064,2026-01-04,CUS-0306,Regular,North,PRD-204,Fashion,Referral,Credit Card,2,74.68,20.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-11063,2026-11-11,CUS-0084,Regular,West,PRD-103,Electronics,Email Marketing,Net Banking,1,359.96,10.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-10546,2026-07-15,CUS-0007,Corporate,South,PRD-403,Beauty & Wellness,Email Marketing,Credit Card,4,44.04,10.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-11150,2026-12-20,CUS-0111,New,West,PRD-404,Beauty & Wellness,Email Marketing,Credit Card,2,62.56,25.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-11130,2026-12-29,CUS-0311,VIP Loyal,West,PRD-101,Electronics,Organic Search,Net Banking,3,795.13,10.0,1.0,,No,BATCH_2026_OK,
+ORD-10922,2026-10-29,CUS-0163,Regular,West,PRD-202,Fashion,Organic Search,Credit Card,3,111.3,20.0,3.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10119,2026-02-20,CUS-0051,VIP Loyal,West,PRD-402,Beauty & Wellness,Email Marketing,Credit Card,1,65.33,0.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-10528,2026-07-03,CUS-0018,Regular,West,PRD-202,Fashion,Organic Search,Credit Card,1,109.2,15.0,4.0,3.8,No,BATCH_2026_OK,
+ORD-11181,2026-12-14,CUS-0041,Regular,South,PRD-403,Beauty & Wellness,Organic Search,Credit Card,2,43.65,15.0,3.0,3.8,No,BATCH_2026_OK,
+ORD-10555,2026-07-24,CUS-0249,VIP Loyal,West,PRD-402,Beauty & Wellness,Email Marketing,Net Banking,3,65.95,5.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10966,2026-11-29,CUS-0255,Regular,West,PRD-104,Electronics,Email Marketing,UPI,3,211.18,20.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-11013,2026-11-12,CUS-0321,Regular,West,PRD-204,Fashion,Paid Social,UPI,4,74.39,10.0,1.0,4.8,No,BATCH_2026_OK,
+ORD-10175,2026-03-31,CUS-0121,New,South,PRD-404,Beauty & Wellness,Paid Social,Credit Card,2,61.01,10.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10802,2026-09-07,CUS-0099,Regular,East,PRD-302,Home & Living,Organic Search,Credit Card,3,336.58,10.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10955,2026-11-22,CUS-0005,VIP Loyal,South,PRD-404,Beauty & Wellness,Email Marketing,Credit Card,1,60.79,5.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-11192,2026-12-07,CUS-0014,VIP Loyal,East,PRD-201,Fashion,Email Marketing,Debit Card,2,95.56,25.0,6.0,3.8,No,BATCH_2026_OK,
+ORD-10878,2026-10-02,CUS-0056,VIP Loyal,West,PRD-303,Home & Living,Organic Search,UPI,3,208.93,10.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-10456,2026-06-14,CUS-0316,New,South,PRD-401,Beauty & Wellness,Email Marketing,UPI,2,52.75,5.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10523,2026-07-08,CUS-0178,Regular,South,PRD-202,Fashion,Organic Search,Credit Card,1,110.6,25.0,1.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10094,2026-02-04,CUS-0289,Corporate,South,PRD-201,Fashion,Referral,Debit Card,2,96.01,5.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10501,2026-07-14,CUS-0203,New,East,PRD-301,Home & Living,,Credit Card,1,293.62,5.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10805,2026-09-11,CUS-0337,New,East,PRD-104,Electronics,Referral,UPI,2,214.19,5.0,7.0,4.3,No,BATCH_2026_OK,
+ORD-10312,2026-05-30,CUS-0141,VIP Loyal,West,PRD-202,Fashion,Email Marketing,UPI,1,110.32,25.0,4.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10828,2026-10-31,CUS-0318,Regular,West,PRD-103,Electronics,Organic Search,UPI,1,357.9,0.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10519,2026-07-26,CUS-0183,Regular,West,PRD-201,Fashion,Paid Social,Credit Card,4,95.34,15.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-11146,2026-12-13,CUS-0317,Regular,West,PRD-204,Fashion,Email Marketing,Net Banking,3,73.29,5.0,4.0,3.6,Yes,BATCH_2026_OK,
+ORD-10154,2026-03-15,CUS-0327,Regular,West,PRD-201,Fashion,Paid Social,Debit Card,2,94.07,15.0,2.0,4.0,Yes,BATCH_2026_OK,legacy_sync
+ORD-10117,2026-02-18,CUS-0214,New,South,PRD-304,Home & Living,Organic Search,Debit Card,2,68.79,5.0,4.0,4.5,no,BATCH_2026_OK,
+ORD-10532,2026-07-18,CUS-0277,New,South,PRD-201,Fashion,Paid Social,Credit Card,4,94.17,25.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10469,2026-06-03,CUS-0223,Regular,Central,PRD-103,Electronics,Organic Search,UPI,2,366.64,10.0,6.0,2.8,Yes,BATCH_2026_OK,
+ORD-11115,2026-12-08,CUS-0078,Regular,Central,PRD-402,Beauty & Wellness,Organic Search,UPI,4,65.69,20.0,5.0,4.4,No,BATCH_2026_OK,
+ORD-10444,2026-06-27,CUS-0109,Regular,North,PRD-301,Home & Living,Referral,Credit Card,1,292.91,5.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10889,2026-10-15,CUS-0212,Regular,North,PRD-402,Beauty & Wellness,Paid Social,Net Banking,1,65.87,25.0,1.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-11138,2026-12-24,CUS-0168,New,Central,PRD-204,Fashion,Paid Social,  UPI,4,72.6,15.0,9.0,2.9,Yes,BATCH_2026_OK,
+ORD-11176,2026-12-24,CUS-0159,VIP Loyal,West,PRD-401,Beauty & Wellness,Referral,UPI,3,51.23,25.0,2.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10024,2026-01-29,CUS-0158,VIP Loyal,North,PRD-201,Fashion,Email Marketing,UPI,1,94.02,20.0,1.0,4.8,No,BATCH_2026_OK,
+ORD-10031,2026-01-22,CUS-0249,VIP Loyal,West,PRD-201,Fashion,Organic Search,UPI,3,93.6,25.0,2.0,,No,BATCH_2026_OK,
+ORD-10226,2026-04-09,CUS-0337,New,East,PRD-304,Home & Living,Paid Social,Debit Card,1,67.55,5.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10001,2026-01-21,CUS-0058,Regular,South,PRD-101,Electronics,Email Marketing,UPI,3,782.89,20.0,3.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10585,2026-07-02,CUS-0274,Regular,Central,PRD-104,Electronics,Email Marketing,Credit Card,3,208.93,5.0,8.0,3.6,Yes,BATCH_2026_OK,
+ORD-11001,2026-11-12,CUS-0139,VIP Loyal,South,PRD-104,Electronics,Paid Social,UPI,1,206.87,20.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10714,2026-09-17,CUS-0206,New,West,PRD-403,Beauty & Wellness,Paid Social,Debit Card,2,44.53,30.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10436,2026-06-18,CUS-0144,Corporate,North,PRD-304,Home & Living,Organic Search,UPI,2,69.3,5.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10783,2026-09-19,CUS-0062,New,North,PRD-203,Fashion,Paid Social,Credit Card,1,80.39,20.0,4.0,4.0,Yes,BATCH_2026_OK,legacy_sync
+ORD-10624,2026-08-16,CUS-0072,Regular,East,PRD-404,Beauty & Wellness,Email Marketing,Credit Card,4,62.6,20.0,5.0,3.7,No,BATCH_2026_OK,
+ORD-10829,2026-10-15,CUS-0242,New,Central,PRD-101,Electronics,Paid Social,Net Banking,1,780.8,25.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10116,2026-02-05,CUS-0077,New,Central,PRD-403,Beauty & Wellness,Email Marketing,UPI,3,44.79,5.0,5.0,4.1,No,BATCH_2026_OK,
+ORD-10509,2026-07-27,CUS-0029,Regular,North,PRD-402,Beauty & Wellness,Email Marketing,UPI,1,65.2,0.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10033,2026-01-14,CUS-0182,VIP Loyal,Central,PRD-204,Fashion,Email Marketing,Net Banking,2,73.9,10.0,-2.0,4.7,No,BATCH_2026_OK,
+ORD-10153,2026-03-20,CUS-0196,New,East,PRD-304,Home & Living,Organic Search,UPI,3,67.3,10.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10995,2026-11-15,CUS-0023,VIP Loyal,South,PRD-103,Electronics,Referral,Credit Card,3,358.47,15.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10793,2026-09-22,CUS-0276,VIP Loyal, north,PRD-403,Beauty & Wellness,Paid Social,UPI,2,43.45,20.0,5.0,3.5,No,BATCH_2026_OK,legacy_sync
+ORD-10039,2026-01-26,CUS-0233,Regular,North,PRD-202,Fashion,,Credit Card,2,110.87,20.0,6.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10025,2026-01-24,CUS-0249,VIP Loyal,West,PRD-403,Beauty & Wellness,Organic Search,Credit Card,1,44.84,5.0,3.0,4.5,no,BATCH_2026_OK,
+ORD-10981,2026-11-27,CUS-0303,New,North,PRD-102,Electronics,Paid Social,UPI,1,182.14,10.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10200,2026-03-05,CUS-0290,New,North,PRD-401,Beauty & Wellness,Paid Social,Debit Card,2,51.1,15.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10206,2026-03-20,CUS-0029,Regular,North,PRD-101,Electronics,Referral,Debit Card,1,783.72,15.0,4.0,,No,BATCH_2026_OK,
+ORD-10821,2026-10-18,CUS-0205,VIP Loyal,North,PRD-201,Fashion,Organic Search,UPI,1,94.61,25.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-11065,2026-11-18,CUS-0059,Corporate,North,PRD-204,Fashion,Organic Search,Credit Card,1,72.87,15.0,4.0,3.4,Yes,BATCH_2026_OK,
+ORD-10899,2026-10-01,CUS-0160,New,West,PRD-102,Electronics,Paid Social,Debit Card,3,187.58,10.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10181,2026-03-09,CUS-0090,New,West,PRD-103,Electronics,Paid Social,Credit Card,3,370.35,20.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10259,2026-04-03,CUS-0218,VIP Loyal,South,PRD-102,Electronics,Paid Social,Debit Card,2,185.76,5.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-11186,2026-12-23,CUS-0153,Corporate,South,PRD-202,Fashion,Referral,UPI,3,111.13,5.0,3.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10411,2026-06-23,CUS-0257,Regular,West,PRD-104,Electronics,Paid Social,Credit Card,1,214.18,20.0,3.0,,No,BATCH_2026_OK,
+ORD-10265,2026-04-08,CUS-0331,Corporate,North,PRD-203,Fashion,Organic Search,Debit Card,4,80.47,20.0,4.0,3.8,Yes,BATCH_2026_OK,
+ORD-10918,2026-10-04,CUS-0228,New,West,PRD-104,Electronics,Paid Social,UPI,1,213.83,20.0,3.0,3.6,Yes,BATCH_2026_OK,
+ORD-10794,2026-09-05,CUS-0314,New,South,PRD-202,Fashion,Organic Search,Credit Card,2,109.6,20.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10720,2026-09-08,CUS-0315,Regular,North,PRD-104,Electronics,Organic Search,Debit Card,3,206.1,15.0,1.0,4.6,No,BATCH_2026_OK,
+ORD-10296,2026-04-09,CUS-0320,VIP Loyal,North,PRD-401,Beauty & Wellness,Email Marketing,Debit Card,3,51.21,0.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-11037,2026-11-17,CUS-0170,Regular,East,PRD-304,Home & Living,Paid Social,UPI,3,67.44,20.0,6.0,3.8,No,BATCH_2026_OK,legacy_sync
+ORD-11106,2026-12-17,CUS-0342,New,West,PRD-203,Fashion,Organic Search,Net Banking,1,82.38,5.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10795,2026-09-22,CUS-0035,Corporate,South,PRD-102,Electronics,Organic Search,UPI,2,182.62,0.0,2.0,3.8,Yes,BATCH_2026_OK,
+ORD-10653,2026-08-20,CUS-0272,Regular,South,PRD-301,Home & Living,Email Marketing,UPI,2,298.82,,4.0,4.1,No,BATCH_2026_OK,
+ORD-10910,2026-10-31,CUS-0115,VIP Loyal,West,PRD-103,Electronics,Email Marketing,Credit Card,2,361.47,0.0,4.0,4.7,No,BATCH_2026_OK,
+ORD-10661,2026-08-11,CUS-0020,Corporate,West,PRD-102,Electronics,Organic Search,Credit Card,7,187.18,0.0,3.0,3.8,No,BATCH_2026_OK,
+ORD-10965,2026-11-04,CUS-0018,Regular,West,PRD-102,Electronics,Email Marketing,Credit Card,1,185.53,15.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10929,2026-11-22,CUS-0065,Corporate,North,PRD-103,Electronics,Email Marketing,Net Banking,11,357.93,10.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10994,2026-11-02,CUS-0331,Corporate,North,PRD-203,Fashion,Referral,Credit Card,3,81.18,20.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10106,2026-02-08,CUS-0244,VIP Loyal,East,PRD-304,Home & Living,Paid Social,UPI,3,67.98,15.0,6.0,3.5,No,BATCH_2026_OK,
+ORD-10072,2026-01-31,CUS-0087,Corporate,West,PRD-401,Beauty & Wellness,Organic Search,Net Banking,10,52.34,5.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-10627,2026-08-04,CUS-0231,VIP Loyal,West,PRD-204,Fashion,Referral,Debit Card,4,74.26,10.0,4.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10235,2026-04-26,CUS-0241,Regular,East,PRD-404,Beauty & Wellness,Organic Search,Credit Card,1,61.67,15.0,6.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10348,2026-05-23,CUS-0025,Corporate,West,PRD-201,Fashion,Organic Search,Credit Card,3,94.77,5.0,4.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10746,2026-09-18,CUS-0162,VIP Loyal,West,PRD-403,Beauty & Wellness,Email Marketing,Credit Card,2,43.65,10.0,4.0,,No,BATCH_2026_OK,
+ORD-11024,2026-11-03,CUS-0056,VIP Loyal,West,PRD-104,Electronics,Organic Search,UPI,1,206.74,10.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10403,2026-06-15,CUS-0150,New,West,PRD-404,Beauty & Wellness,Email Marketing,Debit Card,4,60.93,5.0,4.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-11129,2026-12-05,CUS-0186,VIP Loyal,West,PRD-301,Home & Living,Organic Search,Net Banking,3,293.44,25.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10521,2026-07-13,CUS-0291,Regular,West,PRD-101,Electronics,Organic Search,Debit Card,1,793.24,0.0,1.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10510,2026-07-30,CUS-0089,Corporate,South,PRD-104,Electronics,Referral,UPI,2,212.57,10.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-11049,2026-11-25,CUS-0193,Corporate,South,PRD-102,Electronics,Referral,UPI,11,188.07,,4.0,4.5,No,BATCH_2026_OK,
+ORD-10050,2026-01-29,CUS-0069,Regular,East,PRD-201,Fashion,Referral,Debit Card,1,96.48,15.0,6.0,3.8,No,BATCH_2026_OK,
+ORD-11165,2026-12-03,CUS-0105,Corporate,West,PRD-404,Beauty & Wellness,Email Marketing,UPI,2,62.62,15.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10387,2026-05-12,CUS-0284,VIP Loyal,North,PRD-203,Fashion,Email Marketing,Credit Card,2,80.97,25.0,,4.6,No,BATCH_2026_OK,
+ORD-10303,2026-04-09,CUS-0336,Corporate,South,PRD-403,Beauty & Wellness,Email Marketing,Credit Card,4,44.14,10.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-11133,2026-12-13,CUS-0131,Corporate,West,PRD-202,Fashion,Referral,Debit Card,12,111.13,20.0,3.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-10180,2026-03-26,CUS-0306,Regular,North,PRD-101,Electronics,Referral,Credit Card,1,801.33,5.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10202,2026-03-24,CUS-0167,Corporate,East,PRD-403,Beauty & Wellness,Email Marketing,UPI,4,43.27,0.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-10670,2026-08-24,CUS-0177,New,West,PRD-201,Fashion,Paid Social,Net Banking,2,96.54,20.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-11060,2026-11-04,CUS-0307,Corporate,South,PRD-402,Beauty & Wellness,Email Marketing,Credit Card,2,65.97,15.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-11080,2026-12-10,CUS-0286,Regular,North,PRD-402,Beauty & Wellness,Paid Social,Credit Card,1,63.91,5.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10232,2026-04-11,CUS-0317,Regular,West,PRD-103,Electronics,Referral,UPI,2,363.2,15.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10731,2026-09-03,CUS-0284,VIP Loyal,North,PRD-104,Electronics,Paid Social,Debit Card,2,208.44,20.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10451,2026-06-05,CUS-0304,New,West,PRD-201,Fashion,Paid Social,Debit Card,3,95.68,25.0,3.0,3.8,Yes,BATCH_2026_OK,
+ORD-11177,2026-12-17,CUS-0103,Regular,North,PRD-301,Home & Living,Paid Social,Credit Card,2,299.55,10.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-11105,2026-12-19,CUS-0051,VIP Loyal,West,PRD-403,Beauty & Wellness,Organic Search,Credit Card,2,43.3,10.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10704,2026-09-18,CUS-0001,Regular,Central,PRD-403,Beauty & Wellness,Paid Social,Debit Card,4,44.26,10.0,6.0,4.3,No,BATCH_2026_OK,
+ORD-11108,2026-12-02,CUS-0153,Corporate,South,PRD-303,Home & Living,Referral,Credit Card,2,206.02,20.0,3.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10811,2026-10-09,CUS-0284,VIP Loyal,North,PRD-302,Home & Living,Referral,UPI,2,340.96,0.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10077,2026-02-18,CUS-0128,Corporate,North,PRD-404,Beauty & Wellness,Email Marketing,  UPI,2,62.75,10.0,4.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-11056,2026-11-23,CUS-0062,New,North,PRD-203,Fashion,Organic Search,Credit Card,3,82.76,5.0,2.0,4.6,Yes,BATCH_2026_OK,
+ORD-10298,2026-04-02,CUS-0020,Corporate,West,PRD-103,Electronics,Paid Social,Credit Card,3,365.28,15.0,2.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-11016,2026-11-24,CUS-0029,Regular,North,PRD-302,Home & Living,Organic Search,Debit Card,3,338.15,10.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10876,2026-10-27,CUS-0035,Corporate,South,PRD-402,Beauty & Wellness,Organic Search,Debit Card,4,63.87,0.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10717,2026-09-24,CUS-0197,Corporate,West,PRD-203,Fashion,Email Marketing,UPI,4,81.3,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10126,2026-02-14,CUS-0166,Regular,South,PRD-304,Home & Living,Organic Search,Credit Card,1,66.71,0.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10688,2026-08-21,CUS-0166,Regular,South,PRD-103,Electronics,Organic Search,Credit Card,3,371.84,10.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-11086,2026-12-04,CUS-0120,VIP Loyal,South,PRD-404,Beauty & Wellness,Referral,UPI,2,62.56,20.0,3.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10552,2026-07-10,CUS-0160,New,West,PRD-201,Fashion,Organic Search,UPI,2,96.36,5.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-11022,2026-11-27,CUS-0273,VIP Loyal,Central,PRD-202,Fashion,Referral,UPI,2,110.53,5.0,7.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-11083,2026-12-12,CUS-0092,Regular,South,PRD-101,Electronics,Organic Search,Credit Card,3,789.74,25.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10608,2026-08-06,CUS-0054,Regular,West,PRD-204,Fashion,Organic Search,UPI,3,73.95,25.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10761,2026-09-02,CUS-0340,Corporate,West,PRD-203,Fashion,Organic Search,UPI,2,83.19,20.0,4.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-11156,2026-12-13,CUS-0155,New,Central,PRD-203,Fashion,Paid Social,UPI,4,81.58,5.0,7.0,3.7,No,BATCH_2026_OK,
+ORD-10021,2026-01-01,CUS-0135,VIP Loyal,North,PRD-301,Home & Living,Organic Search,Net Banking,1,295.09,0.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10809,2026-10-10,CUS-0306,Regular,North,PRD-101,Electronics,Email Marketing,Credit Card,2,778.47,0.0,3.0,4.0,No,BATCH_2026_OK,
+ORD-11121,2026-12-28,CUS-0043,VIP Loyal,West,PRD-202,Fashion,Referral,UPI,3,109.11,20.0,2.0,3.6,Yes,BATCH_2026_OK,legacy_sync
+ORD-10541,2026-07-13,CUS-0018,Regular,West,PRD-301,Home & Living,Referral,Credit Card,2,299.73,15.0,3.0,4.0,No,BATCH_2026_OK,
+ORD-10278,2026-04-04,CUS-0266,VIP Loyal,West,PRD-104,Electronics,Email Marketing,Credit Card,1,207.18,15.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10578,2026-07-21,CUS-0299,New,South,PRD-303,Home & Living,Email Marketing,Debit Card,2,201.48,5.0,,4.3,No,BATCH_2026_OK,
+ORD-10797,2026-09-20,CUS-0303,New,North,PRD-201,Fashion,Email Marketing,Credit Card,1,94.49,5.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10864,2026-10-12,CUS-0044,Regular,South,PRD-302,Home & Living,Paid Social,UPI,3,338.42,5.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10257,2026-04-11,CUS-0140,VIP Loyal,Central,PRD-103,Electronics,Email Marketing,UPI,1,364.08,10.0,10.0,3.3,No,BATCH_2026_OK,
+ORD-10697,2026-08-13,CUS-0307,Corporate,South,PRD-303,Home & Living,Organic Search,Debit Card,5,206.87,5.0,4.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10399,2026-05-21,CUS-0305,Corporate,North,PRD-103,Electronics,Organic Search,UPI,4,371.53,15.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10946,2026-11-03,CUS-0075,Regular,North,PRD-304,Home & Living,Paid Social,Net Banking,1,68.92,15.0,1.0,4.6,No,BATCH_2026_OK,
+ORD-11197,2026-12-28,CUS-0254,VIP Loyal,North,PRD-402,Beauty & Wellness,Email Marketing,Net Banking,3,65.25,15.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-10212,2026-03-08,CUS-0224,Corporate,Central,PRD-303,Home & Living,Email Marketing,Net Banking,1,204.15,15.0,8.0,3.2,No,BATCH_2026_OK,
+ORD-10962,2026-11-13,CUS-0171,VIP Loyal,North,PRD-102,Electronics,Organic Search,UPI,1,188.37,20.0,3.0,,No,BATCH_2026_OK,
+ORD-10090,2026-02-11,CUS-0109,Regular,North,PRD-204,Fashion,Organic Search,Credit Card,2,73.52,30.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10405,2026-06-14,CUS-0194,Regular,South,PRD-102,Electronics,Referral,UPI,2,188.63,20.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10741,2026-09-08,CUS-0138,Regular,West,PRD-301,Home & Living,Paid Social,UPI,2,293.15,15.0,3.0,5.0,No,BATCH_2026_OK,
+ORD-10192,2026-03-03,CUS-0044,Regular,South,PRD-102,Electronics,Referral,UPI,2,182.01,5.0,2.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10768,2026-09-07,CUS-0211,Regular,Central,PRD-303,Home & Living,Paid Social,Credit Card,2,204.14,15.0,9.0,2.5,Yes,BATCH_2026_OK,legacy_sync
+ORD-10933,2026-11-24,CUS-0122,Corporate,South,PRD-401,Beauty & Wellness,,Debit Card,3,52.89,15.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-11052,2026-11-01,CUS-0002,VIP Loyal,South,PRD-104,Electronics,Email Marketing,Credit Card,1,208.32,20.0,5.0,3.7,No,BATCH_2026_OK,
+ORD-11114,2026-12-30,CUS-0290,New,North,PRD-402,Beauty & Wellness,Email Marketing,Net Banking,4,63.86,15.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10475,2026-06-09,CUS-0053,VIP Loyal,North,PRD-303,Home & Living,Email Marketing,Net Banking,3,206.83,10.0,5.0,4.4,No,BATCH_2026_OK,
+ORD-10660,2026-08-18,CUS-0223,Regular,Central,PRD-304,Home & Living,,UPI,1,68.67,10.0,8.0,2.9,Yes,BATCH_2026_OK,
+ORD-11137,2026-12-23,CUS-0134,VIP Loyal,South,PRD-301,Home & Living,Email Marketing,Credit Card,1,293.25,15.0,1.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10028,2026-01-22,CUS-0333,Regular,West,PRD-203,Fashion,Organic Search,Credit Card,2,83.31,25.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10224,2026-04-30,CUS-0145,New,South,PRD-203,Fashion,Organic Search,Credit Card,2,82.9,25.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10217,2026-03-21,CUS-0162,VIP Loyal,West,PRD-104,Electronics,Referral,UPI,2,206.37,5.0,1.0,4.1,No,BATCH_2026_OK,
+ORD-10249,2026-04-18,CUS-0260,VIP Loyal,West,PRD-403,Beauty & Wellness,Email Marketing,Net Banking,3,44.1,5.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10190,2026-03-08,CUS-0212,Regular,North,PRD-203,Fashion,Paid Social,Credit Card,2,81.67,30.0,5.0,3.9,No,BATCH_2026_OK,
+ORD-10973,2026-11-23,CUS-0200,New,South,PRD-103,Electronics,Paid Social,Credit Card,3,367.76,15.0,3.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10392,2026-05-18,CUS-0048,Regular,Central,PRD-304,Home & Living,Organic Search,Debit Card,2,68.77,10.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10737,2026-09-09,CUS-0204,Corporate,East,PRD-201,Fashion,Organic Search,Credit Card,2,93.31,20.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10071,2026-01-20,CUS-0336,Corporate,South,PRD-202,Fashion,Organic Search,  Net Banking,3,110.77,10.0,,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10800,2026-09-26,CUS-0030,New,South,PRD-404,Beauty & Wellness,Referral,Debit Card,3,61.42,5.0,2.0,4.2,Yes,BATCH_2026_OK,
+ORD-10853,2026-10-06,CUS-0225,Regular,North,PRD-404,Beauty & Wellness,Organic Search,Credit Card,3,61.98,0.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10700,2026-08-09,CUS-0086,New,North,PRD-402,Beauty & Wellness,Organic Search,Debit Card,4,64.59,0.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10959,2026-11-19,CUS-0095,New,WEST,PRD-103,Electronics,Referral,UPI,3,360.39,25.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10534,2026-07-22,CUS-0321,Regular,West,PRD-304,Home & Living,Paid Social,Net Banking,2,67.18,10.0,2.0,3.6,Yes,BATCH_2026_OK,
+ORD-10628,2026-08-01,CUS-0272,Regular,South,PRD-402,Beauty & Wellness,Paid Social,Credit Card,1,65.14,30.0,2.0,5.0, NO ,BATCH_2026_OK,
+ORD-10926,2026-10-10,CUS-0016,Regular,West,PRD-201,Fashion,Email Marketing,UPI,2,95.77,5.0,4.0,3.8,No,BATCH_2026_OK,
+ORD-11064,2026-11-29,CUS-0287,New,South,PRD-304,Home & Living,Email Marketing,Credit Card,3,68.9,25.0,5.0,4.3,No,BATCH_2026_OK,
+ORD-11012,2026-11-15,CUS-0238,VIP Loyal,West,PRD-402,Beauty & Wellness,Email Marketing,Debit Card,1,65.97,20.0,2.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10881,2026-10-24,CUS-0324,VIP Loyal,East ,PRD-301,Home & Living,Referral,UPI,2,298.63,0.0,6.0,3.6,No,BATCH_2026_OK,
+ORD-10848,2026-10-01,CUS-0314,New,South,PRD-304,Home & Living,Paid Social,UPI,1,68.29,15.0,4.0,4.2,No,BATCH_2026_OK,
+ORD-11058,2026-11-02,CUS-0140,VIP Loyal,Central,PRD-203,Fashion,Organic Search,UPI,2,82.45,20.0,3.0,4.5,no,BATCH_2026_OK,
+ORD-10220,2026-04-20,CUS-0305,Corporate,North,PRD-301,Home & Living,Email Marketing,UPI,4,295.64,5.0,5.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-10234,2026-04-24,CUS-0122,Corporate,South,PRD-204,Fashion,Referral,Debit Card,5,74.84,20.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-10736,2026-09-29,CUS-0295,New,North,PRD-404,Beauty & Wellness,Email Marketing,UPI,2,61.98,10.0,3.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10772,2026-09-21,CUS-0234,VIP Loyal,West,PRD-304,Home & Living,Organic Search,Credit Card,2,67.38,10.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10415,2026-06-22,CUS-0085,VIP Loyal,West,PRD-402,Beauty & Wellness,Organic Search,Debit Card,1,65.04,0.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10289,2026-04-13,CUS-0316,New,South,PRD-204,Fashion,Organic Search,Debit Card,1,75.37,15.0,3.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-10378,2026-05-01,CUS-0088,Corporate,North,PRD-102,Electronics,Referral,UPI,3,186.07,5.0,5.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10673,2026-08-03,CUS-0129,New,West,PRD-102,Electronics,Referral,UPI,1,186.67,15.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-11029,2026-11-17,CUS-0281,VIP Loyal,West,PRD-204,Fashion,Paid Social,UPI,2,73.42,10.0,3.0,3.8,Yes,BATCH_2026_OK,legacy_sync
+ORD-10367,2026-05-18,CUS-0336,Corporate,South,PRD-401,Beauty & Wellness,Organic Search,Credit Card,3,52.97,5.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10860,2026-10-15,CUS-0331,Corporate,North,PRD-204,Fashion,Organic Search,Debit Card,10,72.85,10.0,3.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10515,2026-07-02,CUS-0012,Regular,West,PRD-103,Electronics,Organic Search,UPI,2,367.99,15.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10940,2026-11-02,CUS-0306,Regular,North,PRD-402,Beauty & Wellness,Referral,UPI,2,65.59,15.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-11033,2026-11-05,CUS-0083,Corporate,West,PRD-201,Fashion,Organic Search,Credit Card,8,95.28,25.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-11149,2026-12-27,CUS-0137,VIP Loyal,South,PRD-202,Fashion,Email Marketing,Credit Card,4,109.97,10.0,4.0,3.6,Yes,BATCH_2026_OK,legacy_sync
+ORD-10771,2026-09-26,CUS-0138,Regular,West,PRD-204,Fashion,Organic Search,UPI,1,75.05,15.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-11078,2026-12-06,CUS-0182,VIP Loyal,Central,PRD-203,Fashion,Organic Search,UPI,2,81.06,15.0,9.0,3.1,Yes,BATCH_2026_OK,
+ORD-10565,2026-07-23,CUS-0330,Regular,South,PRD-201,Fashion,Paid Social,Net Banking,2,96.5,25.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10947,2026-11-13,CUS-0122,Corporate,South,PRD-401,Beauty & Wellness,Email Marketing,UPI,5,51.31,5.0,3.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10949,2026-11-16,CUS-0273,VIP Loyal,Central,PRD-201,Fashion,Email Marketing,UPI,2,95.7,5.0,6.0,4.1,No,BATCH_2026_OK,
+ORD-10607,2026-07-29,CUS-0086,New,North,PRD-103,Electronics,Paid Social,Credit Card,1,367.86,20.0,3.0,4.0,Yes,BATCH_2026_OK,legacy_sync
+ORD-10334,2026-05-20,CUS-0042,Corporate,North,PRD-302,Home & Living,Email Marketing,Debit Card,5,338.12,15.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10127,2026-02-28,CUS-0295,New,North,PRD-303,Home & Living,Organic Search,UPI,1,209.1,5.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10579,2026-07-28,CUS-0349,Regular,East,PRD-203,Fashion,Organic Search,UPI,3,81.34,15.0,5.0,4.3,Yes,BATCH_2026_OK,legacy_sync
+ORD-10105,2026-02-01,CUS-0265,New,North,PRD-104,Electronics,Referral,Credit Card,1,207.83,10.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10129,2026-02-19,CUS-0224,Corporate,Central,PRD-304,Home & Living,Referral,UPI,1,67.92,5.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-11082,2026-12-14,CUS-0149,Corporate,West,PRD-404,Beauty & Wellness,Organic Search,Credit Card,1,62.98,15.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10866,2026-10-19,CUS-0338,Corporate,North,PRD-404,Beauty & Wellness,Organic Search,Credit Card,2,61.2,15.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10564,2026-07-20,CUS-0005,VIP Loyal,South,PRD-201,Fashion,Email Marketing,UPI,2,95.41,20.0,4.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10320,2026-05-19,CUS-0119,New,West,PRD-302,Home & Living,Paid Social,Credit Card,3,343.03,10.0,3.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10785,2026-09-22,CUS-0317,Regular,West,PRD-203,Fashion,Email Marketing,Debit Card,4,80.56,,3.0,4.2,No,BATCH_2026_OK,
+ORD-10242,2026-04-26,CUS-0075,Regular,North,PRD-103,Electronics,Organic Search,Debit Card,1,361.89,15.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10846,2026-10-24,CUS-0016,Regular,West,PRD-402,Beauty & Wellness,Email Marketing,Debit Card,2,65.99,5.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10988,2026-11-23,CUS-0244,VIP Loyal,East,PRD-401,Beauty & Wellness,Referral,Net Banking,1,51.39,15.0,6.0,4.4,No,BATCH_2026_OK,
+ORD-10869,2026-10-26,CUS-0003,Regular,North,PRD-304,Home & Living,Paid Social,UPI,2,67.29,20.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10007,2026-01-24,CUS-0236,Corporate,North,PRD-302,Home & Living,Email Marketing,Credit Card,3,334.27,0.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10967,2026-11-09,CUS-0078,Regular,Central,PRD-401,Beauty & Wellness,Email Marketing,Credit Card,2,52.84,20.0,8.0,3.6,No,BATCH_2026_OK,
+ORD-10404,2026-06-22,CUS-0256,New,South,PRD-103,Electronics,Organic Search,UPI,3,362.12,0.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10223,2026-04-02,CUS-0127,Corporate,Central,PRD-401,Beauty & Wellness,Referral,UPI,3,52.05,,7.0,4.2,No,BATCH_2026_OK,
+ORD-10550,2026-07-20,CUS-0312,Regular,West,PRD-401,Beauty & Wellness,Email Marketing,Credit Card,4,51.8,5.0,,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10975,2026-11-16,CUS-0200,New,South,PRD-102,Electronics,Paid Social,Net Banking,2,186.06,15.0,2.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10976,2026-11-26,CUS-0231,VIP Loyal,West,PRD-101,Electronics,Email Marketing,UPI,1,784.92,15.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10893,2026-10-28,CUS-0158,VIP Loyal,North,PRD-401,Beauty & Wellness,Referral,Credit Card,2,52.44,15.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10062,2026-01-03,CUS-0143,New,North,PRD-203,Fashion,Organic Search,UPI,4,82.03,5.0,3.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10527,2026-07-27,CUS-0246,New,West,PRD-403,Beauty & Wellness,Referral,Debit Card,3,44.27,5.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10446,2026-06-02,CUS-0051,VIP Loyal,West,PRD-304,Home & Living,Email Marketing,Debit Card,2,66.68,5.0,3.0,4.9,No,BATCH_2026_OK,
+ORD-10063,2026-01-11,CUS-0015,Corporate,West,PRD-103,Electronics,Email Marketing,UPI,2,360.31,5.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10038,2026-01-13,CUS-0031,VIP Loyal,North,PRD-104,Electronics,Organic Search,UPI,2,205.82,0.0,4.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10643,2026-08-26,CUS-0161,New,Central,PRD-303,Home & Living,Email Marketing,UPI,1,201.01,5.0,6.0,3.7,No,BATCH_2026_OK,
+ORD-11128,2026-12-18,CUS-0217,VIP Loyal,West,PRD-301,Home & Living,Email Marketing,Debit Card,3,292.01,20.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10641,2026-08-24,CUS-0288,Regular,South,PRD-404,Beauty & Wellness,Organic Search,Debit Card,1,62.6,5.0,3.0,3.9,No,BATCH_2026_OK,
+ORD-10626,2026-08-11,CUS-0056,VIP Loyal,West,PRD-402,Beauty & Wellness,Email Marketing,Credit Card,2,63.82,0.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10015,2026-01-21,CUS-0235,New,South,PRD-103,Electronics,Referral,UPI,1,359.74,0.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10166,2026-03-08,CUS-0347,Regular,North,PRD-402,Beauty & Wellness,Email Marketing,Debit Card,4,66.25,5.0,5.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10619,2026-08-26,CUS-0310,VIP Loyal,East,PRD-304,Home & Living,Referral,Debit Card,3,67.47,10.0,7.0,4.1,No,BATCH_2026_OK,
+ORD-11054,2026-11-01,CUS-0062,New,North,PRD-402,Beauty & Wellness,Paid Social,Net Banking,2,64.98,15.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10355,2026-05-23,CUS-0074,New,Central,PRD-403,Beauty & Wellness,Email Marketing,Debit Card,2,44.73,20.0,5.0,3.7,No,BATCH_2026_OK,legacy_sync
+ORD-10551,2026-07-23,CUS-0122,Corporate,South,PRD-102,Electronics,Organic Search,Credit Card,2,187.94,5.0,3.0,3.8,Yes,BATCH_2026_OK,legacy_sync
+ORD-10631,2026-08-14,CUS-0312,Regular,West,PRD-401,Beauty & Wellness,Paid Social,Debit Card,1,51.53,25.0,2.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10401,2026-05-11,CUS-0193,Corporate,South,PRD-201,Fashion,Referral,UPI,3,94.49,5.0,3.0,,No,BATCH_2026_OK,
+ORD-11159,2026-12-02,CUS-0066,VIP Loyal,South,PRD-301,Home & Living,Email Marketing,Debit Card,1,297.92,10.0,3.0,4.0,No,BATCH_2026_OK,
+ORD-10603,2026-07-22,CUS-0161,New,Central,PRD-204,Fashion,Paid Social,Credit Card,4,72.86,20.0,6.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10013,2026-01-25,CUS-0029,Regular,North,PRD-201,Fashion,Organic Search,UPI,1,96.16,20.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-11189,2026-12-15,CUS-0208,VIP Loyal,South,PRD-404,Beauty & Wellness,,UPI,4,63.16,20.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-11027,2026-11-03,CUS-0012,Regular,West,PRD-404,Beauty & Wellness,Paid Social,Net Banking,1,62.83,10.0,1.0,4.4,No,BATCH_2026_OK,
+ORD-10440,2026-06-19,CUS-0324,VIP Loyal,East,PRD-201,Fashion,Email Marketing, credit card ,4,94.67,15.0,5.0,3.8,No,BATCH_2026_OK,
+ORD-10287,2026-04-24,CUS-0177,New,West,PRD-203,Fashion,Paid Social, upi ,1,82.85,30.0,3.0,4.9,No,BATCH_2026_OK,
+ORD-10145,2026-03-19,CUS-0170,Regular,East,PRD-404,Beauty & Wellness,Paid Social,Credit Card,1,62.93,15.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10406,2026-06-17,CUS-0215,Corporate,West,PRD-302,Home & Living,Referral,Debit Card,8,342.74,5.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10594,2026-07-09,CUS-0243,Regular,South,PRD-401,Beauty & Wellness,Paid Social,Credit Card,1,51.39,25.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10414,2026-06-11,CUS-0035,Corporate,South,PRD-202,Fashion,Organic Search,UPI,11,108.31,10.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-11088,2026-12-31,CUS-0208,VIP Loyal,South,PRD-301,Home & Living,Organic Search,Debit Card,2,292.39,15.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-11053,2026-11-04,CUS-0335,Corporate,East,PRD-401,Beauty & Wellness,Organic Search,UPI,3,51.33,10.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10478,2026-06-14,CUS-0164,VIP Loyal,North,PRD-201,Fashion,Email Marketing,UPI,1,95.27,15.0,2.0,3.9,Yes,BATCH_2026_OK,
+ORD-11032,2026-11-18,CUS-0147,VIP Loyal,North,PRD-104,Electronics,Organic Search,UPI,1,212.85,10.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-11104,2026-12-23,CUS-0241,Regular,East,PRD-303,Home & Living,Organic Search,UPI,1,208.98,5.0,5.0,4.5,No,BATCH_2026_OK,
+ORD-10026,2026-01-22,CUS-0244,VIP Loyal,East,PRD-303,Home & Living,Referral,UPI,1,203.07,5.0,4.0,3.8,No,BATCH_2026_OK,
+ORD-10590,2026-07-30,CUS-0207,Regular,West,PRD-101,Electronics,Email Marketing,Credit Card,1,781.29,5.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10676,2026-08-12,CUS-0162,VIP Loyal,West,PRD-204,Fashion,Referral,Debit Card,1,72.53,20.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10082,2026-02-05,CUS-0119,New,West,PRD-203,Fashion,Paid Social,UPI,4,80.86,30.0,2.0,4.3,Yes,BATCH_2026_OK,
+ORD-10362,2026-05-18,CUS-0165,New,West,PRD-403,Beauty & Wellness,Organic Search,Credit Card,2,43.79,15.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10134,2026-02-07,CUS-0137,VIP Loyal,South,PRD-303,Home & Living,Referral,UPI,1,208.51,5.0,2.0,4.0,No,BATCH_2026_OK,
+ORD-10002,2026-01-22,CUS-0280,New,West,PRD-102,Electronics,Organic Search,Credit Card,2,184.42,0.0,3.0,4.1,Yes,BATCH_2026_OK,
+ORD-10294,2026-04-09,CUS-0188,New,North,PRD-402,Beauty & Wellness,Paid Social,UPI,2,64.65,25.0,3.0,4.0,No,BATCH_2026_OK,
+ORD-10020,2026-01-25,CUS-0137,VIP Loyal,South,PRD-402,Beauty & Wellness,Email Marketing,Debit Card,4,64.58,15.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-10030,2026-01-02,CUS-0118,VIP Loyal,West,PRD-102,Electronics,Referral,Credit Card,1,187.66,5.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-10335,2026-05-27,CUS-0281,VIP Loyal,West,PRD-301,Home & Living,Referral, debit card ,1,295.86,5.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10887,2026-10-07,CUS-0170,Regular,East,PRD-404,Beauty & Wellness,Organic Search,Net Banking,2,63.05,5.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10852,2026-10-09,CUS-0212,Regular,North,PRD-201,Fashion,Email Marketing,UPI,4,95.65,10.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10502,2026-07-30,CUS-0096,VIP Loyal,West,PRD-201,Fashion,,UPI,2,94.79,5.0,3.0,3.4,Yes,BATCH_2026_OK,
+ORD-11062,2026-11-27,CUS-0074,New,Central,PRD-101,Electronics,Paid Social,Credit Card,1,790.57,20.0,9.0,3.4,No,BATCH_2026_OK,
+ORD-11007,2026-11-19,CUS-0003,Regular, north,PRD-204,Fashion,Email Marketing,UPI,1,72.64,15.0,4.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10584,2026-07-20,CUS-0223,Regular,Central,PRD-304,Home & Living,Organic Search,UPI,2,67.74,10.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10351,2026-05-29,CUS-0074,New,Central,PRD-401,Beauty & Wellness,Paid Social,Credit Card,3,51.42,25.0,4.0,4.8,No,BATCH_2026_OK,
+ORD-10084,2026-02-25,CUS-0300,New,South,PRD-401,Beauty & Wellness,Paid Social,UPI,1,52.74,5.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10882,2026-10-10,CUS-0100,VIP Loyal,South,PRD-101,Electronics,Referral,UPI,1,774.96,5.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10804,2026-09-15,CUS-0341,New,Central,PRD-204,Fashion,Organic Search,Credit Card,1,73.01,30.0,8.0,2.6,Yes,BATCH_2026_OK,
+ORD-10897,2026-10-25,CUS-0168,New,Central,PRD-103,Electronics,Paid Social,UPI,1,369.7,20.0,5.0,3.6,No,BATCH_2026_OK,
+ORD-10496,2026-06-28,CUS-0232,Regular,North,PRD-303,Home & Living,Paid Social,Credit Card,3,205.41,15.0,4.0,4.2,no,BATCH_2026_OK,
+ORD-10331,2026-05-23,CUS-0160,New,West,PRD-401,Beauty & Wellness,Paid Social,Debit Card,1,52.29,20.0,4.0,,No,BATCH_2026_OK,
+ORD-10986,2026-11-04,CUS-0324,VIP Loyal,East,PRD-304,Home & Living,Referral,Credit Card,2,68.76,5.0,2.0,3.7,Yes,BATCH_2026_OK,
+ORD-10054,2026-01-18,CUS-0219,Corporate,East,PRD-303,Home & Living,Email Marketing,UPI,6,208.65,5.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10511,2026-07-01,CUS-0181,Regular,North,PRD-303,Home & Living,Email Marketing,UPI,2,202.07,10.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10791,2026-09-18,CUS-0188,New,North,PRD-204,Fashion,Paid Social,UPI,1,74.82,25.0,3.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10174,2026-03-04,CUS-0251,Corporate,East,PRD-304,Home & Living,Email Marketing,UPI,2,66.73,0.0,2.0,,No,BATCH_2026_OK,
+ORD-10914,2026-10-26,CUS-0155,New,Central,PRD-302,Home & Living,Paid Social,UPI,2,338.65,15.0,8.0,3.4,No,BATCH_2026_OK,
+ORD-10437,2026-06-28,CUS-0264,New,South,PRD-401,Beauty & Wellness,Organic Search, upi ,1,51.24,5.0,3.0,4.9,No,BATCH_2026_OK,
+ORD-10489,2026-06-10,CUS-0134,VIP Loyal,South,PRD-404,Beauty & Wellness,Organic Search,UPI,2,63.06,5.0,3.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10770,2026-09-26,CUS-0314,New,South,PRD-403,Beauty & Wellness,Referral,UPI,4,44.32,10.0,1.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10935,2026-11-03,CUS-0073,Regular,South,PRD-402,Beauty & Wellness,Organic Search,Net Banking,4,65.07,,2.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10571,2026-07-01,CUS-0336,Corporate,South,PRD-301,Home & Living,Referral,UPI,2,299.8,5.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10420,2026-06-28,CUS-0251,Corporate,East,PRD-302,Home & Living,Organic Search,Credit Card,2,341.32,10.0,5.0,3.9,No,BATCH_2026_OK,
+ORD-11183,2026-12-04,CUS-0262,Regular,Central,PRD-204,Fashion,Paid Social,UPI,2,72.8,,4.0,3.9,No,BATCH_2026_OK,
+ORD-10859,2026-10-06,CUS-0217,VIP Loyal,West,PRD-202,Fashion,Referral,UPI,3,111.84,5.0,2.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10616,2026-08-09,CUS-0026,Corporate,West,PRD-301,Home & Living,,UPI,5,293.57,10.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10467,2026-06-18,CUS-0168,New,Central,PRD-203,Fashion,Paid Social,UPI,3,82.44,20.0,6.0,3.8,No,BATCH_2026_OK,
+ORD-11198,2026-12-16,CUS-0205,VIP Loyal,North,PRD-301,Home & Living,Email Marketing,Debit Card,2,296.07,5.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-10867,2026-10-10,CUS-0229,Regular,South,PRD-202,Fashion,Organic Search,UPI,4,108.6,30.0,3.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10386,2026-05-25,CUS-0168,New,Central,PRD-101,Electronics,Paid Social,UPI,3,782.84,20.0,9.0,3.6,No,BATCH_2026_OK,
+ORD-10424,2026-06-19,CUS-0197,Corporate,West,PRD-204,Fashion,Referral,UPI,5,74.11,20.0,3.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10545,2026-07-03,CUS-0045,New,West,PRD-203,Fashion,Paid Social,Net Banking,3,81.66,15.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10150,2026-03-08,CUS-0047,VIP Loyal,West,PRD-204,Fashion,Paid Social,Credit Card,1,74.77,15.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10517,2026-07-11,CUS-0155,New,Central,PRD-202,Fashion,Paid Social,Credit Card,1,112.09,15.0,9.0,3.0,No,BATCH_2026_OK,
+ORD-10886,2026-10-11,CUS-0175,VIP Loyal,West,PRD-203,Fashion,Email Marketing,Net Banking,4,82.23,15.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10219,2026-03-02,CUS-0189,New,Central,PRD-404,Beauty & Wellness,Paid Social,Credit Card,2,60.95,10.0,7.0,3.8,No,BATCH_2026_OK,legacy_sync
+ORD-10752,2026-09-03,CUS-0196,New,East,PRD-304,Home & Living,Organic Search,Credit Card,1,67.9,0.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10748,2026-09-21,CUS-0050,Regular, west,PRD-204,Fashion,Email Marketing,UPI,4,73.51,20.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-ERR-8,invalid_date,CUS-0284,VIP Loyal,North,PRD-104,Electronics,Paid Social,Debit Card,2,208.44,20.0,4.0,4.6,No,BATCH_2026_OK,
+ORD-11007,2026-11-19,CUS-0003,Regular, north,PRD-204,Fashion,Email Marketing,UPI,1,72.64,15.0,4.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10495,2026-06-02,CUS-0347,Regular,North,PRD-202,Fashion,Email Marketing,Credit Card,2,111.41,10.0,3.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10640,2026-08-25,CUS-0278,Regular,South,PRD-101,Electronics,Paid Social,UPI,1,799.92,10.0,4.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10465,2026-06-14,CUS-0217,VIP Loyal,West,PRD-401,Beauty & Wellness,Organic Search,UPI,2,51.13,10.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10144,2026-03-13,CUS-0340,Corporate,West,PRD-403,Beauty & Wellness,Email Marketing,Debit Card,2,43.99,5.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10239,2026-04-09,CUS-0231,VIP Loyal,West,PRD-302,Home & Living,Email Marketing,UPI,1,344.5,10.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10753,2026-09-21,CUS-0173,Regular,South,PRD-204,Fashion,Paid Social,UPI,4,74.33,30.0,4.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10593,2026-07-27,CUS-0011,New,West,PRD-102,Electronics,Referral,UPI,3,182.16,0.0,,4.6,No,BATCH_2026_OK,
+ORD-10630,2026-08-04,CUS-0199,VIP Loyal,West,PRD-401,Beauty & Wellness,Email Marketing,Credit Card,3,52.22,5.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10925,2026-10-31,CUS-0028,New,South,PRD-101,Electronics,Paid Social,Credit Card,3,791.9,10.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10831,2026-10-22,CUS-0010,New,East,PRD-203,Fashion,Email Marketing,UPI,3,83.33,10.0,5.0,4.2,No,BATCH_2026_OK,
+ORD-10248,2026-04-06,CUS-0341,New,Central,PRD-401,Beauty & Wellness,Paid Social,UPI,1,52.05,10.0,6.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-11014,2026-11-29,CUS-0171,VIP Loyal,North,PRD-302,Home & Living,Paid Social,UPI,1,337.23,25.0,3.0,,No,BATCH_2026_OK,
+ORD-10574,2026-07-29,CUS-0286,Regular,North,PRD-104,Electronics,Organic Search,Debit Card,1,206.62,0.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10384,2026-05-24,CUS-0041,Regular,South,PRD-301,Home & Living,Email Marketing,Credit Card,3,300.6,0.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-11000,2026-11-20,CUS-0233,Regular,NORTH,PRD-104,Electronics,Organic Search,UPI,2,208.94,10.0,,4.2,No,BATCH_2026_OK,
+ORD-10338,2026-05-02,CUS-0287,New, south,PRD-204,Fashion,Referral,Net Banking,4,74.91,5.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10340,2026-05-03,CUS-0278,Regular,South,PRD-102,Electronics,Referral,Debit Card,1,188.6,10.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10605,2026-07-20,CUS-0138,Regular,West,PRD-402,Beauty & Wellness,Organic Search,Net Banking,1,64.67,5.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-10819,2026-10-22,CUS-0202,New,North,PRD-204,Fashion,Paid Social,Credit Card,3,74.22,5.0,6.0,2.9,Yes,BATCH_2026_OK,
+ORD-10602,2026-07-02,CUS-0052,Regular,West,PRD-403,Beauty & Wellness,Organic Search,Debit Card,1,44.66,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10745,2026-09-01,CUS-0091,New,West,PRD-204,Fashion,Email Marketing,Credit Card,2,72.92,5.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10216,2026-03-15,CUS-0349,Regular,East,PRD-303,Home & Living,Organic Search,Debit Card,3,206.11,0.0,4.0,3.7,No,BATCH_2026_OK,legacy_sync
+ORD-10169,2026-03-22,CUS-0120,VIP Loyal,South,PRD-301,Home & Living,Organic Search,UPI,1,296.41,15.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10138,2026-03-08,CUS-0234,VIP Loyal,West,PRD-303,Home & Living,Email Marketing,UPI,1,204.05,15.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10902,2026-10-11,CUS-0226,Corporate,North,PRD-401,Beauty & Wellness,Email Marketing,UPI,7,51.29,5.0,5.0,4.1,No,BATCH_2026_OK,legacy_sync
+ORD-10423,2026-06-04,CUS-0094,VIP Loyal,Central,PRD-203,Fashion,Email Marketing,Credit Card,4,80.82,15.0,6.0,3.9,No,BATCH_2026_OK,
+ORD-10221,2026-04-15,CUS-0293,VIP Loyal,East,PRD-401,Beauty & Wellness,Organic Search,Debit Card,1,51.63,0.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10979,2026-11-05,CUS-0251,Corporate,East,PRD-401,Beauty & Wellness,Organic Search,UPI,10,51.06,20.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10455,2026-06-21,CUS-0085,VIP Loyal,West,PRD-204,Fashion,Referral,Debit Card,2,74.66,10.0,2.0,4.2,No,BATCH_2026_OK,
+ORD-10520,2026-07-23,CUS-0151,New,West,PRD-103,Electronics,Organic Search,Debit Card,1,368.34,10.0,2.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10356,2026-05-18,CUS-0272,Regular,South,PRD-103,Electronics,Paid Social,Credit Card,2,361.25,10.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-10993,2026-11-26,CUS-0077,New,Central,PRD-401,Beauty & Wellness,Organic Search,UPI,2,51.99,25.0,7.0,3.3,Yes,BATCH_2026_OK,legacy_sync
+ORD-10758,2026-09-16,CUS-0281,VIP Loyal,West,PRD-102,Electronics,Organic Search,Credit Card,1,187.0,0.0,5.0,3.9,No,BATCH_2026_OK,legacy_sync
+ORD-11066,2026-12-12,CUS-0160,New,West,PRD-401,Beauty & Wellness,Paid Social,Net Banking,2,51.25,10.0,2.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10195,2026-03-20,CUS-0160,New,West,PRD-203,Fashion,Paid Social,Net Banking,1,82.26,15.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10402,2026-06-18,CUS-0093,Corporate,North,PRD-401,Beauty & Wellness,Organic Search,CREDIT CARD,1,52.94,0.0,1.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10666,2026-08-27,CUS-0339,New,Central,PRD-101,Electronics,Organic Search,Credit Card,2,779.14,10.0,7.0,3.5,No,BATCH_2026_OK,legacy_sync
+ORD-11077,2026-12-23,CUS-0244,VIP Loyal,East,PRD-203,Fashion,Referral,UPI,4,82.29,25.0,5.0,,No,BATCH_2026_OK,legacy_sync
+ORD-11200,2026-12-09,CUS-0332,VIP Loyal,South,PRD-204,Fashion,Referral,UPI,2,72.87,20.0,2.0,4.8,No,BATCH_2026_OK,
+ORD-10732,2026-09-06,CUS-0350,Regular,North,PRD-104,Electronics,Organic Search,UPI,2,211.99,15.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10792,2026-09-29,CUS-0010,New,East,PRD-304,Home & Living,Organic Search,UPI,1,68.75,0.0,,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-11035,2026-11-15,CUS-0277,New,South,PRD-104,Electronics,Organic Search,Debit Card,2,208.33,15.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10323,2026-05-01,CUS-0153,Corporate,South,PRD-303,Home & Living,Organic Search,UPI,2,203.23,10.0,2.0,,no,BATCH_2026_OK,
+ORD-10637,2026-08-24,CUS-0274,Regular,Central,PRD-202,Fashion,Organic Search,UPI,2,111.36,10.0,6.0,4.1,No,BATCH_2026_OK,
+ORD-10674,2026-08-05,CUS-0344,Corporate,West,PRD-401,Beauty & Wellness,Organic Search,Net Banking,2,52.25,,2.0,4.7,No,BATCH_2026_OK,
+ORD-10998,2026-11-08,CUS-0051,VIP Loyal,West,PRD-201,Fashion,Organic Search,Credit Card,4,94.67,10.0,3.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10650,2026-08-19,CUS-0282,Corporate,North,PRD-203,Fashion,Email Marketing,Credit Card,11,81.4,10.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10573,2026-07-21,CUS-0244,VIP Loyal,East,PRD-401,Beauty & Wellness,Referral,UPI,2,52.02,5.0,3.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10313,2026-05-13,CUS-0177,New,West,PRD-402,Beauty & Wellness,Referral,Credit Card,1,64.46,5.0,2.0,4.7,no,BATCH_2026_OK,legacy_sync
+ORD-10326,2026-05-10,CUS-0291,Regular,West,PRD-401,Beauty & Wellness,Email Marketing,Debit Card,1,51.33,5.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10901,2026-10-25,CUS-0160,New,West,PRD-304,Home & Living,Organic Search,Debit Card,1,67.51,15.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10613,2026-08-14,CUS-0339,New,Central,PRD-402,Beauty & Wellness,Organic Search,Debit Card,1,64.95,10.0,7.0,3.7,No,BATCH_2026_OK,
+ORD-10856,2026-10-17,CUS-0056,VIP Loyal,West,PRD-204,Fashion,Email Marketing,Debit Card,2,74.97,20.0,4.0,3.6,Yes,BATCH_2026_OK,legacy_sync
+ORD-10984,2026-11-07,CUS-0024,Regular,South,PRD-303,Home & Living,Organic Search,Debit Card,1,203.65,10.0,4.0,4.3,No,BATCH_2026_OK,
+ORD-10433,2026-06-15,CUS-0135,VIP Loyal,North,PRD-203,Fashion,Email Marketing,Credit Card,1,81.8,20.0,3.0,4.4, NO ,BATCH_2026_OK,legacy_sync
+ORD-10956,2026-11-15,CUS-0180,VIP Loyal,Central,PRD-201,Fashion,Email Marketing,Debit Card,4,94.18,15.0,7.0,3.1,Yes,BATCH_2026_OK,
+ORD-10719,2026-09-26,CUS-0266,VIP Loyal,West,PRD-202,Fashion,Organic Search,UPI,1,107.95,15.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10260,2026-04-11,CUS-0053,VIP Loyal,North,PRD-102,Electronics,Organic Search,Credit Card,1,186.19,10.0,4.0,4.8,No,BATCH_2026_OK,
+ORD-10623,2026-08-26,CUS-0150,New,West,PRD-303,Home & Living,Paid Social,Credit Card,2,203.97,5.0,5.0,4.0,No,BATCH_2026_OK,legacy_sync
+ORD-10442,2026-06-15,CUS-0250,Corporate,Central,PRD-202,Fashion,Organic Search,Net Banking,5,108.21,5.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10796,2026-09-07,CUS-0051,VIP Loyal,West,PRD-101,Electronics,Paid Social,UPI,2,794.48,15.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-10282,2026-04-30,CUS-0289,Corporate,South,PRD-102,Electronics,Email Marketing,Credit Card,1,181.9,10.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10408,2026-06-02,CUS-0289,Corporate,South,PRD-304,Home & Living,Email Marketing,Credit Card,3,69.27,10.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10443,2026-06-23,CUS-0184,New,South,PRD-404,Beauty & Wellness,Paid Social,Credit Card,1,62.73,15.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10635,2026-08-21,CUS-0092,Regular,South,PRD-301,Home & Living,Paid Social,UPI,2,297.29,20.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-11117,2026-12-06,CUS-0132,Regular,West,PRD-401,Beauty & Wellness,Referral,UPI,3,51.45,10.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10900,2026-10-29,CUS-0024,Regular,South,PRD-103,Electronics,Paid Social,Credit Card,2,368.89,30.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10460,2026-06-07,CUS-0201,VIP Loyal,West,PRD-202,Fashion,Organic Search,Net Banking,4,108.04,15.0,3.0,4.4,No,BATCH_2026_OK,legacy_sync
+ORD-10093,2026-02-08,CUS-0103,Regular,North,PRD-404,Beauty & Wellness,Referral,Net Banking,1,62.3,,2.0,, NO ,BATCH_2026_OK,
+ORD-10575,2026-07-26,CUS-0287,New,South,PRD-402,Beauty & Wellness,Paid Social,UPI,1,66.16,20.0,2.0,4.4,No,BATCH_2026_OK,
+ORD-10978,2026-11-28,CUS-0275,VIP Loyal,West,PRD-104,Electronics,Organic Search,Debit Card,3,210.67,,2.0,,No,BATCH_2026_OK,
+ORD-10370,2026-05-22,CUS-0025,Corporate,West,PRD-402,Beauty & Wellness,Paid Social,Credit Card,7,65.89,25.0,2.0,5.0,No,BATCH_2026_OK,legacy_sync
+ORD-10504,2026-07-03,CUS-0144,Corporate,North,PRD-203,Fashion,Organic Search,UPI,2,82.47,30.0,4.0,4.4,No,BATCH_2026_OK,
+ORD-10687,2026-08-26,CUS-0185,Regular,West,PRD-203,Fashion,Paid Social,UPI,2,83.37,30.0,1.0,4.5,No,BATCH_2026_OK,
+ORD-10476,2026-06-02,CUS-0007,Corporate,South,PRD-201,Fashion,Referral,UPI,8,94.56,30.0,2.0,4.2,Yes,BATCH_2026_OK,legacy_sync
+ORD-10932,2026-11-13,CUS-0182,VIP Loyal,Central,PRD-201,Fashion,Email Marketing,Debit Card,1,94.71,10.0,5.0,3.3,Yes,BATCH_2026_OK,
+ORD-10558,2026-07-30,CUS-0185,Regular,West,PRD-401,Beauty & Wellness,Organic Search,Debit Card,1,51.53,5.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10659,2026-08-21,CUS-0034,Corporate,South,PRD-201,Fashion,Email Marketing,Credit Card,2,96.39,15.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10563,2026-07-14,CUS-0263,New,West,PRD-101,Electronics,Email Marketing,UPI,3,774.48,5.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10610,2026-08-24,CUS-0067,New,South,PRD-301,Home & Living,Paid Social,UPI,2,290.43,20.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10198,2026-03-21,CUS-0286,Regular,North,PRD-101,Electronics,Email Marketing,Debit Card,2,803.56,0.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10751,2026-09-10,CUS-0182,VIP Loyal,Central,PRD-202,Fashion,Email Marketing,UPI,4,110.05,15.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-10018,2026-01-22,CUS-0217,VIP Loyal,West,PRD-304,Home & Living,Email Marketing,Credit Card,1,67.69,10.0,6.0,3.7,No,BATCH_2026_OK,
+ORD-11171,2026-12-20,CUS-0232,Regular,North,PRD-202,Fashion,Email Marketing,Credit Card,4,112.2,20.0,2.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10482,2026-06-16,CUS-0101,VIP Loyal,East,PRD-402,Beauty & Wellness,Email Marketing,UPI,3,65.68,10.0,6.0,3.6,No,BATCH_2026_OK,
+ORD-10576,2026-07-08,CUS-0182,VIP Loyal,Central,PRD-201,Fashion,Organic Search,UPI,4,96.41,15.0,2.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10472,2026-06-28,CUS-0138,Regular,West,PRD-402,Beauty & Wellness,Organic Search,UPI,1,65.71,5.0,4.0,3.5,Yes,BATCH_2026_OK,legacy_sync
+ORD-10764,2026-09-21,CUS-0328,VIP Loyal,South,PRD-302,Home & Living,Email Marketing,Net Banking,1,345.56,10.0,1.0,4.4,No,BATCH_2026_OK,
+ORD-10782,2026-09-07,CUS-0058,Regular,South,PRD-201,Fashion,Paid Social,Credit Card,4,94.75,15.0,4.0,3.5,Yes,BATCH_2026_OK,legacy_sync
+ORD-10136,2026-02-14,CUS-0048,Regular,Central,PRD-201,Fashion,Email Marketing,Net Banking,1,94.85,25.0,4.0,3.7,Yes,BATCH_2026_OK,legacy_sync
+ORD-10636,2026-08-12,CUS-0288,Regular,South,PRD-301,Home & Living,Organic Search,UPI,2,295.83,5.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-10461,2026-06-16,CUS-0198,Corporate,Central,PRD-103,Electronics,Organic Search,UPI,5,366.37,15.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-11101,2026-12-12,CUS-0211,Regular,Central,PRD-203,Fashion,,UPI,1,82.53,20.0,,3.1,Yes,BATCH_2026_OK,
+ORD-10553,2026-07-08,CUS-0069,Regular,East,PRD-202,Fashion,Referral,UPI,4,109.75,20.0,3.0,4.7,no,BATCH_2026_OK,
+ORD-11090,2026-12-16,CUS-0348,VIP Loyal,West,PRD-101,Electronics,Organic Search,Credit Card,1,786.29,20.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-11185,2026-12-22,CUS-0237,Regular,Central,PRD-104,Electronics,Email Marketing,UPI,1,212.88,15.0,6.0,3.3,Yes,BATCH_2026_OK,
+ORD-10009,2026-01-10,CUS-0041,Regular,South,PRD-404,Beauty & Wellness,Organic Search,Credit Card,1,62.91,10.0,3.0,3.9,No,BATCH_2026_OK,
+ORD-10078,2026-02-20,CUS-0163,Regular,West,PRD-402,Beauty & Wellness,Email Marketing,Debit Card,2,65.29,0.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10059,2026-01-26,CUS-0343,Corporate,Central,PRD-404,Beauty & Wellness,Organic Search,Credit Card,2,61.42,5.0,9.0,3.6,No,BATCH_2026_OK,
+ORD-10960,2026-11-03,CUS-0328,VIP Loyal,South,PRD-204,Fashion,Organic Search,UPI,2,74.8,15.0,1.0,4.8,No,BATCH_2026_OK,
+ORD-10763,2026-09-19,CUS-0306,Regular,North,PRD-204,Fashion,Email Marketing,Credit Card,4,74.74,25.0,2.0,4.9,No,BATCH_2026_OK,
+ORD-10885,2026-10-03,CUS-0158,VIP Loyal,North,PRD-202,Fashion,Paid Social,Debit Card,3,110.22,10.0,4.0,4.7,No,BATCH_2026_OK,
+ORD-10425,2026-06-06,CUS-0285,New,North,PRD-104,Electronics,Paid Social,UPI,2,208.23,5.0,2.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10481,2026-06-07,CUS-0150,New,West,PRD-303,Home & Living,Organic Search,  UPI,1,206.96,10.0,1.0,5.0, NO ,BATCH_2026_OK,
+ORD-10497,2026-06-26,CUS-0072,Regular,East,PRD-103,Electronics,Email Marketing,Net Banking,1,358.6,10.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-10464,2026-06-02,CUS-0031,VIP Loyal,North,PRD-403,Beauty & Wellness,Paid Social,Credit Card,2,44.01,15.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10413,2026-06-07,CUS-0267,VIP Loyal,West,PRD-301,Home & Living,Organic Search,Credit Card,1,294.72,5.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-10089,2026-02-03,CUS-0330,Regular,South,PRD-204,Fashion,Email Marketing,UPI,1,75.09,20.0,4.0,3.7,Yes,BATCH_2026_OK,
+ORD-10999,2026-11-03,CUS-0242,New,Central,PRD-303,Home & Living,Organic Search,Credit Card,2,201.35,15.0,6.0,,No,BATCH_2026_OK,
+ORD-10820,2026-10-26,CUS-0202,New,North,PRD-103,Electronics,Paid Social,UPI,1,362.61,25.0,4.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10324,2026-05-16,CUS-0069,Regular,East,PRD-404,Beauty & Wellness,Organic Search,UPI,3,61.92,10.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10767,2026-09-16,CUS-0154,Corporate,West,PRD-101,Electronics,Paid Social,UPI,2,793.07,15.0,2.0,4.1,No,BATCH_2026_OK,
+ORD-10322,2026-05-26,CUS-0254,VIP Loyal,North,PRD-104,Electronics,Organic Search,UPI,3,213.88,20.0,3.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10061,2026-01-26,CUS-0117,VIP Loyal,South,PRD-201,Fashion,Email Marketing,UPI,1,95.61,10.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10927,2026-10-13,CUS-0208,VIP Loyal,South,PRD-203,Fashion,Referral,Credit Card,2,82.15,25.0,2.0,4.6,No,BATCH_2026_OK,
+ORD-10837,2026-10-11,CUS-0251,Corporate,East,PRD-203,Fashion,Email Marketing,Debit Card,1,81.5,20.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10980,2026-11-06,CUS-0324,VIP Loyal,East,PRD-102,Electronics,Paid Social,Credit Card,1,187.37,5.0,4.0,3.9,No,BATCH_2026_OK,
+ORD-10297,2026-04-26,CUS-0174,Corporate,East,PRD-303,Home & Living,Referral,UPI,2,202.53,10.0,3.0,4.0,No,BATCH_2026_OK,
+ORD-10272,2026-04-21,CUS-0090,New,West,PRD-403,Beauty & Wellness,Paid Social,Net Banking,2,44.02,20.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10047,2026-01-04,CUS-0038,Regular,West,PRD-302,Home & Living,Paid Social,Net Banking,1,340.08,10.0,3.0,4.1,No,BATCH_2026_OK,
+ORD-11111,2026-12-11,CUS-0103,Regular,North,PRD-204,Fashion,Organic Search,UPI,2,73.26,10.0,3.0,4.0,No,BATCH_2026_OK,
+ORD-11134,2026-12-06,CUS-0225,Regular,North,PRD-304,Home & Living,Email Marketing,UPI,1,69.03,25.0,2.0,4.5,No,BATCH_2026_OK,
+ORD-10361,2026-05-25,CUS-0246,New,West,PRD-201,Fashion,Referral,UPI,4,95.4,20.0,,3.6,Yes,BATCH_2026_OK,legacy_sync
+ORD-10017,2026-01-17,CUS-0253,VIP Loyal,South,PRD-102,Electronics,Referral,Debit Card,1,187.67,5.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-10494,2026-06-07,CUS-0168,New,Central,PRD-103,Electronics,Paid Social,UPI,1,368.08,30.0,7.0,3.8,No,BATCH_2026_OK,
+ORD-10816,2026-10-02,CUS-0172,Regular,Central,PRD-203,Fashion,Organic Search,Credit Card,2,81.73,15.0,3.0,4.9,No,BATCH_2026_OK,legacy_sync
+ORD-10194,2026-03-28,CUS-0341,New, central,PRD-402,Beauty & Wellness,Paid Social,Debit Card,2,65.96,10.0,6.0,,No,BATCH_2026_OK,legacy_sync
+ORD-ERR-4,2026-08-06,CUS-0186,VIP Loyal,West,PRD-304,Home & Living,Email Marketing,Credit Card,3,-45.0,,3.0,4.5,No,BATCH_2026_OK,
+ORD-10868,2026-10-01,CUS-0319,Regular,North,PRD-402,Beauty & Wellness,Paid Social,Net Banking,2,63.73,5.0,5.0,4.1,No,BATCH_2026_OK,
+ORD-10807,2026-10-20,CUS-0124,Regular,North,PRD-303,Home & Living,Organic Search, upi ,2,202.65,5.0,4.0,4.7,No,BATCH_2026_OK,legacy_sync
+ORD-10540,2026-07-17,CUS-0215,Corporate,West,PRD-302,Home & Living,Referral,Debit Card,3,340.99,0.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10439,2026-06-23,CUS-0165,New,West,PRD-404,Beauty & Wellness,Paid Social,UPI,1,62.65,25.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10141,2026-03-22,CUS-0251,Corporate,East,PRD-404,Beauty & Wellness,Organic Search,Credit Card,4,61.96,10.0,6.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10890,2026-10-11,CUS-0285,New,North,PRD-302,Home & Living,,Credit Card,1,336.03,5.0,,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10468,2026-06-03,CUS-0159,VIP Loyal,West,PRD-401,Beauty & Wellness,Referral,Credit Card,2,52.48,15.0,3.0,4.8,No,BATCH_2026_OK,
+ORD-11039,2026-11-11,CUS-0058,Regular,South,PRD-402,Beauty & Wellness,Email Marketing,UPI,2,66.04,10.0,999.0,4.6,No,BATCH_2026_OK,
+ORD-11112,2026-12-18,CUS-0093,Corporate,North,PRD-101,Electronics,Email Marketing,Debit Card,4,801.46,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10266,2026-04-12,CUS-0191,VIP Loyal,East,PRD-204,Fashion,Email Marketing,UPI,1,74.22,20.0,5.0,3.8,No,BATCH_2026_OK,
+ORD-10263,2026-04-22,CUS-0327,Regular,West,PRD-203,Fashion,Paid Social,Debit Card,2,82.04,5.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-11017,2026-11-15,CUS-0317,Regular,West,PRD-102,Electronics,Organic Search,UPI,1,184.01,5.0,4.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10756,2026-09-06,CUS-0095,New,West,PRD-404,Beauty & Wellness,Paid Social,Debit Card,1,61.07,20.0,3.0,4.7,No,BATCH_2026_OK,
+ORD-10004,2026-01-08,CUS-0230,New,East,PRD-303,Home & Living,Organic Search,  UPI,1,207.54,5.0,2.0,4.2,Yes,BATCH_2026_OK,legacy_sync
+ORD-10474,2026-06-15,CUS-0262,Regular,Central,PRD-203,Fashion,Paid Social,UPI,1,82.0,5.0,6.0,4.5,no,BATCH_2026_OK,
+ORD-10662,2026-08-08,CUS-0133,VIP Loyal,East,PRD-204,Fashion,Paid Social,UPI,2,73.86,15.0,-2.0,4.3,No,BATCH_2026_OK,
+ORD-10140,2026-03-17,CUS-0137,VIP Loyal,South,PRD-404,Beauty & Wellness,Referral,UPI,1,61.46,5.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-11092,2026-12-15,CUS-0104,Regular,North,PRD-202,Fashion,Email Marketing,Credit Card,4,109.99,25.0,1.0,4.5,No,BATCH_2026_OK,
+ORD-10516,2026-07-17,CUS-0187,Regular,South,PRD-102,Electronics,Organic Search,UPI,1,186.51,0.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10343,2026-05-18,CUS-0069,Regular,East,PRD-401,Beauty & Wellness,Paid Social,Debit Card,2,51.21,15.0,7.0,3.7,No,BATCH_2026_OK,
+ORD-11081,2026-12-15,CUS-0308,New,NORTH,PRD-402,Beauty & Wellness,Organic Search,Credit Card,2,65.49,15.0,6.0,3.9,No,BATCH_2026_OK,
+ORD-10941,2026-11-16,CUS-0297,Corporate,Central,PRD-104,Electronics,Organic Search,UPI,5,214.12,15.0,5.0,3.8,No,BATCH_2026_OK,
+ORD-10052,2026-01-17,CUS-0251,Corporate,East,PRD-201,Fashion,Email Marketing,UPI,1,93.45,20.0,5.0,4.1,No,BATCH_2026_OK,
+ORD-10531,2026-07-14,CUS-0081,VIP Loyal,East,PRD-102,Electronics,Referral, upi ,1,183.75,0.0,7.0,4.7,No,BATCH_2026_OK,
+ORD-10435,2026-06-06,CUS-0316,New,South,PRD-103,Electronics,Paid Social,Credit Card,1,369.58,15.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10538,2026-07-19,CUS-0032,New,South,PRD-104,Electronics,Paid Social,Debit Card,3,211.41,15.0,5.0,4.1,No,BATCH_2026_OK,
+ORD-10696,2026-08-02,CUS-0294,VIP Loyal,South,PRD-103,Electronics,Organic Search,UPI,1,360.13,10.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10556,2026-07-06,CUS-0034,Corporate,South,PRD-202,Fashion,Organic Search,Credit Card,3,108.4,10.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-11154,2026-12-04,CUS-0286,Regular,North,PRD-102,Electronics,Paid Social,Debit Card,1,183.76,20.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10951,2026-11-17,CUS-0350,Regular,North,PRD-102,Electronics,Organic Search,UPI,1,188.09,20.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10360,2026-05-11,CUS-0156,Regular,West,PRD-101,Electronics,Organic Search,Debit Card,1,803.81,15.0,2.0,4.3,No,BATCH_2026_OK,
+ORD-10256,2026-04-25,CUS-0332,VIP Loyal,South,PRD-104,Electronics,Email Marketing,Debit Card,1,208.8,0.0,3.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10391,2026-05-14,CUS-0230,New,East,PRD-303,Home & Living,Referral,Credit Card,2,205.1,20.0,3.0,3.9, YES ,BATCH_2026_OK,
+ORD-10721,2026-09-06,CUS-0045,New,West,PRD-201,Fashion,Organic Search,UPI,2,94.44,10.0,1.0,4.6,No,BATCH_2026_OK,
+ORD-11179,2026-12-14,CUS-0048,Regular,Central ,PRD-102,Electronics,Email Marketing,Net Banking,2,183.83,15.0,,3.6,No,BATCH_2026_OK,
+ORD-10372,2026-05-16,CUS-0338,Corporate,North,PRD-301,Home & Living,Email Marketing,UPI,10,295.61,0.0,3.0,3.9,Yes,BATCH_2026_OK,
+ORD-10159,2026-03-25,CUS-0026,Corporate,West,PRD-304,Home & Living,Organic Search,UPI,2,68.75,0.0,4.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10412,2026-06-30,CUS-0044,Regular,South,PRD-103,Electronics,Organic Search,UPI,3,359.77,5.0,2.0,4.0,No,BATCH_2026_OK,
+ORD-11004,2026-11-18,CUS-0118,VIP Loyal,West,PRD-102,Electronics,Paid Social,UPI,2,187.64,30.0,4.0,4.6,No,BATCH_2026_OK,legacy_sync
+ORD-10485,2026-06-07,CUS-0272,Regular,South ,PRD-201,Fashion,Organic Search,Credit Card,2,94.97,15.0,3.0,3.5,Yes,BATCH_2026_OK,legacy_sync
+ORD-10147,2026-03-16,CUS-0136,New,West,PRD-203,Fashion,Paid Social,Net Banking,3,82.63,25.0,2.0,4.5,No,BATCH_2026_OK,legacy_sync
+ORD-10827,2026-10-22,CUS-0192,VIP Loyal,North,PRD-104,Electronics,Email Marketing,Credit Card,3,212.96,10.0,3.0,4.6,No,BATCH_2026_OK,
+ORD-10844,2026-10-05,CUS-0221,VIP Loyal,West,PRD-402,Beauty & Wellness,Organic Search,UPI,1,65.41,20.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10577,2026-07-12,CUS-0134,VIP Loyal,South,PRD-303,Home & Living,Referral,Net Banking,1,204.7,15.0,3.0,4.3,No,BATCH_2026_OK,
+ORD-10838,2026-10-08,CUS-0257,Regular,West,PRD-201,Fashion,Organic Search,Debit Card,1,95.48,5.0,3.0,,No,BATCH_2026_OK,legacy_sync
+ORD-10746,2026-09-18,CUS-0162,VIP Loyal,West,PRD-403,Beauty & Wellness,Email Marketing,Credit Card,2,43.65,10.0,4.0,,No,BATCH_2026_OK,
+ORD-10589,2026-07-14,CUS-0069,Regular,East,PRD-203,Fashion,Referral,UPI,2,81.54,10.0,6.0,3.2,Yes,BATCH_2026_OK,legacy_sync
+ORD-10291,2026-04-15,CUS-0256,New,South,PRD-202,Fashion,Paid Social,Credit Card,2,107.9,,4.0,4.4,No,BATCH_2026_OK,
+ORD-10863,2026-10-26,CUS-0084,Regular,West,PRD-401,Beauty & Wellness,Paid Social,  UPI,4,51.22,25.0,1.0,4.7,No,BATCH_2026_OK,
+ORD-10214,2026-03-12,CUS-0331,Corporate,North,PRD-403,Beauty & Wellness,Email Marketing,Credit Card,1,43.38,0.0,1.0,5.0,No,BATCH_2026_OK,
+ORD-10381,2026-05-22,CUS-0017,VIP Loyal,West,PRD-104,Electronics,Organic Search,  Credit Card,1,205.93,5.0,2.0,4.7,No,BATCH_2026_OK,
+ORD-10100,2026-02-27,CUS-0236,Corporate,North,PRD-401,Beauty & Wellness,,Debit Card,2,52.49,0.0,4.0,4.8,No,BATCH_2026_OK,
+ORD-11160,2026-12-29,CUS-0135,VIP Loyal,North,PRD-304,Home & Living,Paid Social,Credit Card,1,68.05,25.0,5.0,4.1,No,BATCH_2026_OK,
+ORD-ERR-1,2026-12-12,CUS-0211,Regular,Central,PRD-203,Fashion,,UPI,-1,82.53,20.0,,3.1,Yes,BATCH_2026_OK,
+ORD-10505,2026-07-26,CUS-0279,Corporate,North,PRD-403,Beauty & Wellness,Email Marketing,Net Banking,9,44.5,5.0,4.0,4.1,No,BATCH_2026_OK,
+ORD-10597,2026-07-16,CUS-0102,Regular,East,PRD-304,Home & Living,Email Marketing,Debit Card,1,68.76,0.0,4.0,3.6,No,BATCH_2026_OK,legacy_sync
+ORD-10040,2026-01-22,CUS-0250,Corporate,Central,PRD-104,Electronics,Organic Search,Debit Card,2,213.94,10.0,,3.9,No,BATCH_2026_OK,
+ORD-10341,2026-05-06,CUS-0070,Corporate,South,PRD-402,Beauty & Wellness,Email Marketing,Net Banking,5,65.38,0.0,2.0,4.8,No,BATCH_2026_OK,legacy_sync
+ORD-10003,2026-01-17,CUS-0309,Regular,East,PRD-101,Electronics,Organic Search,UPI,2,780.48,20.0,,4.4,No,BATCH_2026_OK,
+ORD-10452,2026-06-27,CUS-0062,New,North,PRD-404,Beauty & Wellness,Paid Social,Debit Card,2,62.48,15.0,5.0,4.0,No,BATCH_2026_OK,
+ORD-11093,2026-12-26,CUS-0277,New,South,PRD-302,Home & Living,Paid Social,Credit Card,1,346.16,25.0,1.0,3.8,Yes,BATCH_2026_OK,
+ORD-10609,2026-08-20,CUS-0195,Regular,Central,PRD-403,Beauty & Wellness,Organic Search,UPI,2,44.2,10.0,7.0,3.4,No,BATCH_2026_OK,legacy_sync
+ORD-10421,2026-06-12,CUS-0181,Regular,North,PRD-404,Beauty & Wellness,Organic Search,UPI,2,62.29,5.0,,,No,BATCH_2026_OK,legacy_sync
+ORD-10847,2026-10-15,CUS-0327,Regular,WEST,PRD-402,Beauty & Wellness,Email Marketing,Credit Card,2,64.1,10.0,3.0,4.4,No,BATCH_2026_OK,
+ORD-10112,2026-02-12,CUS-0092,Regular,South,PRD-202,Fashion,Paid Social,Debit Card,1,110.92,5.0,4.0,3.4,Yes,BATCH_2026_OK,
+ORD-10225,2026-04-21,CUS-0332,VIP Loyal,South,PRD-202,Fashion,Organic Search,UPI,1,109.25,10.0,2.0,5.0,No,BATCH_2026_OK,
+ORD-10943,2026-11-05,CUS-0316,New,South,PRD-201,Fashion,Paid Social,Credit Card,2,96.36,15.0,3.0,3.8,Yes,BATCH_2026_OK,
+ORD-10074,2026-02-08,CUS-0244,VIP Loyal,East,PRD-304,Home & Living,Paid Social,Debit Card,1,67.88,15.0,4.0,4.5,No,BATCH_2026_OK,
+ORD-10048,2026-01-03,CUS-0126,New,West,PRD-203,Fashion,Paid Social,Net Banking,2,80.88,15.0,3.0,4.2,No,BATCH_2026_OK,legacy_sync
+ORD-10639,2026-08-10,CUS-0350,Regular,North,PRD-201,Fashion,Organic Search,UPI,1,96.29,15.0,3.0,4.5,No,BATCH_2026_OK,
+ORD-10114,2026-02-04,CUS-0007,Corporate,South,PRD-303,Home & Living,Organic Search,Debit Card,3,204.51,5.0,4.0,4.0,No,BATCH_2026_OK,
+ORD-10097,2026-02-04,CUS-0155,New,Central,PRD-404,Beauty & Wellness,Organic Search,Debit Card,4,62.25,15.0,6.0,3.3,Yes,BATCH_2026_OK,legacy_sync
+ORD-11148,2026-12-15,CUS-0345,New,North,PRD-301,Home & Living,Referral,Credit Card,1,291.75,10.0,1.0,4.3,No,BATCH_2026_OK,legacy_sync
+ORD-10107,2026-02-08,CUS-0208,VIP Loyal,South,PRD-401,Beauty & Wellness,Organic Search,UPI,1,51.6,0.0,3.0,4.2,No,BATCH_2026_OK,
+ORD-11042,2026-11-09,CUS-0101,VIP Loyal,East,PRD-101,Electronics,Organic Search,Credit Card,1,791.21,20.0,5.0,3.8,No,BATCH_2026_OK,
+ORD-11123,2026-12-27,CUS-0072,Regular,East,PRD-201,Fashion,Organic Search,Credit Card,1,95.27,20.0,4.0,4.6,No,BATCH_2026_OK,

@@ -1,0 +1,17 @@
+Product_ID,Product_Name,Category,Sub_Category,Unit_Cost,List_Price
+PRD-101,"ProBook Ultrabook 15""",Electronics,Laptops,580.0,790.0
+PRD-102,SoundMax ANC Headphones,Electronics,Audio,115.0,185.0
+PRD-103,"VisionPro 4K Monitor 27""",Electronics,Monitors,245.0,365.0
+PRD-104,PulseTrack Smartwatch,Electronics,Wearables,130.0,210.0
+PRD-201,AeroRun Knit Sneakers,Fashion,Footwear,48.0,95.0
+PRD-202,UrbanCraft Denim Jacket,Fashion,Outerwear,54.0,110.0
+PRD-203,Nomad Travel Backpack,Fashion,Accessories,38.0,82.0
+PRD-204,FlexFit Thermal Hoodie,Fashion,Activewear,34.0,74.0
+PRD-301,ErgoFlex Office Chair,Home & Living,Furniture,165.0,295.0
+PRD-302,BaristaPro Espresso Maker,Home & Living,Appliances,190.0,340.0
+PRD-303,PureAir HEPA Purifier,Home & Living,Appliances,110.0,205.0
+PRD-304,Lumina Smart Desk Lamp,Home & Living,Lighting,32.0,68.0
+PRD-401,GlowVita C Serum Kit,Beauty & Wellness,Skincare,18.0,52.0
+PRD-402,SonicClean Toothbrush,Beauty & Wellness,Personal Care,24.0,65.0
+PRD-403,ZenMist Aroma Diffuser,Beauty & Wellness,Wellness,16.0,44.0
+PRD-404,HydraLuxe Recovery Set,Beauty & Wellness,Skincare,22.0,62.0

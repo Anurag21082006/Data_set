@@ -1,0 +1,351 @@
+Customer_ID,Customer_Name,Customer_Segment,Region,City,Signup_Date,Loyalty_Tier
+CUS-0001,Pooja Nair,Regular,Central,Nagpur,2025-04-23,Silver
+CUS-0002,Anurag Nair,VIP Loyal,South,Chennai,2025-05-12,Platinum
+CUS-0003,Nandini Nair,Regular,North,Lucknow,2024-03-13,Silver
+CUS-0004,Tanvi Nair,VIP Loyal,West,Mumbai,2025-03-31,Platinum
+CUS-0005,Vikram Verma,VIP Loyal,South,Kochi,2024-11-29,Platinum
+CUS-0006,Siddharth Krishnan,New,North,Jaipur,2024-03-05,Bronze
+CUS-0007,Devansh Mehta,Corporate,South,Hyderabad,2024-04-23,Gold
+CUS-0008,Kavya Banerjee,Regular,South,Kochi,2025-01-23,Silver
+CUS-0009,Siddharth Joshi,Regular,West,Vadodara,2025-11-15,Silver
+CUS-0010,Devansh Pandey,New,East,Kolkata,2025-07-01,Bronze
+CUS-0011,Rohan Verma,New,West,Ahmedabad,2025-01-03,Bronze
+CUS-0012,Aarav Malhotra,Regular,West,Mumbai,2025-03-18,Silver
+CUS-0013,Kabir Malhotra,VIP Loyal,West,Pune,2025-02-18,Platinum
+CUS-0014,Manav Verma,VIP Loyal,East,Kolkata,2025-05-25,Platinum
+CUS-0015,Sneha Kapoor,Corporate,West,Surat,2025-11-30,Gold
+CUS-0016,Aarav Deshmukh,Regular,West,Mumbai,2025-08-12,Silver
+CUS-0017,Aditya Mehta,VIP Loyal,West,Surat,2025-09-11,Platinum
+CUS-0018,Riya Iyer,Regular,West,Pune,2025-07-14,Silver
+CUS-0019,Riya Iyer,Regular,West,Pune,2024-11-15,Silver
+CUS-0020,Ishita Krishnan,Corporate,West,Mumbai,2025-07-15,Gold
+CUS-0021,Vikram Verma,New,East,Kolkata,2024-07-16,Bronze
+CUS-0022,Tanvi Banerjee,Corporate,West,Ahmedabad,2024-06-06,Gold
+CUS-0023,Tanvi Mehta,VIP Loyal,South,Kochi,2024-04-24,Platinum
+CUS-0024,Sneha Banerjee,Regular,South,Bengaluru,2024-10-14,Silver
+CUS-0025,Kavya Rao,Corporate,West,Mumbai,2025-10-10,Gold
+CUS-0026,Meera Mehta,Corporate,West,Ahmedabad,2024-09-01,Gold
+CUS-0027,Tanvi Shah,Regular,South,Chennai,2024-12-08,Silver
+CUS-0028,Aarav Iyer,New,South,Chennai,2025-11-26,Bronze
+CUS-0029,Aditya Krishnan,Regular,North,Delhi,2024-08-13,Silver
+CUS-0030,Sneha Deshmukh,New,South,Hyderabad,2025-11-11,Bronze
+CUS-0031,Rohan Iyer,VIP Loyal,North,Delhi,2025-01-13,Platinum
+CUS-0032,Aarav Mehta,New,South,Chennai,2025-06-09,Bronze
+CUS-0033,Manav Nair,Regular,West,Vadodara,2025-07-12,Silver
+CUS-0034,Vikram Banerjee,Corporate,South,Chennai,2024-09-18,Gold
+CUS-0035,Siddharth Joshi,Corporate,South,Kochi,2024-10-31,Gold
+CUS-0036,Anurag Sharma,VIP Loyal,West,Surat,2024-12-16,Platinum
+CUS-0037,Rahul Mehta,Corporate,East,Patna,2024-02-22,Gold
+CUS-0038,Tanvi Nair,Regular,West,Vadodara,2025-09-25,Silver
+CUS-0039,Anurag Pandey,New,North,Lucknow,2025-11-14,Bronze
+CUS-0040,Tanvi Iyer,Regular,East,Patna,2025-10-13,Silver
+CUS-0041,Anurag Patel,Regular,South,Bengaluru,2024-03-29,Silver
+CUS-0042,Arjun Mehta,Corporate,North,Delhi,2024-05-30,Gold
+CUS-0043,Karan Joshi,VIP Loyal,West,Ahmedabad,2024-01-07,Platinum
+CUS-0044,Siddharth Verma,Regular,South,Bengaluru,2024-08-25,Silver
+CUS-0045,Rahul Nair,New,West,Pune,2025-08-24,Bronze
+CUS-0046,Manav Nair,Regular,East,Kolkata,2024-02-08,Silver
+CUS-0047,Priya Sharma,VIP Loyal,West,Surat,2025-06-24,Platinum
+CUS-0048,Aarav Banerjee,Regular,Central,Bhopal,2025-08-13,Silver
+CUS-0049,Manav Shah,Corporate,West,Mumbai,2024-04-23,Gold
+CUS-0050,Anurag Mehta,Regular,West,Ahmedabad,2025-02-16,Silver
+CUS-0051,Neha Patel,VIP Loyal,West,Ahmedabad,2025-12-01,Platinum
+CUS-0052,Sneha Patel,Regular,West,Ahmedabad,2024-10-22,Silver
+CUS-0053,Siddharth Rao,VIP Loyal,North,Lucknow,2024-06-04,Platinum
+CUS-0054,Nandini Banerjee,Regular,West,Pune,2024-11-08,Silver
+CUS-0055,Meera Sharma,Corporate,East,Kolkata,2024-07-24,Gold
+CUS-0056,Devansh Iyer,VIP Loyal,West,Vadodara,2025-03-25,Platinum
+CUS-0057,Karan Nair,Regular,South,Bengaluru,2024-07-14,Silver
+CUS-0058,Ishita Patel,Regular,South,Chennai,2025-06-22,Silver
+CUS-0059,Tanvi Patel,Corporate,North,Jaipur,2024-09-17,Gold
+CUS-0060,Pooja Verma,Regular,East,Patna,2024-09-27,Silver
+CUS-0061,Anurag Mehta,VIP Loyal,South,Bengaluru,2024-06-29,Platinum
+CUS-0062,Manav Pandey,New,North,Lucknow,2024-02-15,Bronze
+CUS-0063,Meera Patel,Regular,North,Delhi,2024-08-25,Silver
+CUS-0064,Aarav Krishnan,Regular,West,Vadodara,2025-02-04,Silver
+CUS-0065,Rohan Rao,Corporate,North,Lucknow,2024-10-03,Gold
+CUS-0066,Aditya Nair,VIP Loyal,South,Kochi,2024-05-21,Platinum
+CUS-0067,Kabir Shah,New,South,Hyderabad,2025-03-06,Bronze
+CUS-0068,Sneha Patel,VIP Loyal,West,Surat,2024-04-19,Platinum
+CUS-0069,Nandini Pandey,Regular,East,Bhubaneswar,2025-04-12,Silver
+CUS-0070,Kavya Verma,Corporate,South,Hyderabad,2025-01-08,Gold
+CUS-0071,Karan Sharma,Regular,West,Vadodara,2024-03-06,Silver
+CUS-0072,Meera Kulkarni,Regular,East,Kolkata,2025-07-08,Silver
+CUS-0073,Anurag Mehta,Regular,South,Chennai,2025-01-26,Silver
+CUS-0074,Kabir Deshmukh,New,Central,Bhopal,2025-07-05,Bronze
+CUS-0075,Sneha Joshi,Regular,North,Jaipur,2024-02-25,Silver
+CUS-0076,Aditya Kulkarni,New,West,Pune,2024-09-18,Bronze
+CUS-0077,Nandini Rao,New,Central,Bhopal,2025-07-29,Bronze
+CUS-0078,Rahul Kapoor,Regular,Central,Bhopal,2025-07-19,Silver
+CUS-0079,Pooja Deshmukh,Regular,South,Hyderabad,2024-02-22,Silver
+CUS-0080,Vikram Nair,Regular,East,Kolkata,2025-09-12,Silver
+CUS-0081,Neha Shah,VIP Loyal,East,Bhubaneswar,2024-07-07,Platinum
+CUS-0082,Neha Rao,VIP Loyal,West,Vadodara,2025-03-10,Platinum
+CUS-0083,Karan Patel,Corporate,West,Ahmedabad,2024-03-17,Gold
+CUS-0084,Pooja Malhotra,Regular,West,Mumbai,2024-01-08,Silver
+CUS-0085,Ishita Patel,VIP Loyal,West,Ahmedabad,2024-08-23,Platinum
+CUS-0086,Kavya Rao,New,North,Jaipur,2025-10-15,Bronze
+CUS-0087,Priya Banerjee,Corporate,West,Surat,2024-12-08,Gold
+CUS-0088,Aditya Krishnan,Corporate,North,Jaipur,2025-08-10,Gold
+CUS-0089,Vivaan Kapoor,Corporate,South,Kochi,2024-06-10,Gold
+CUS-0090,Manav Iyer,New,West,Vadodara,2024-04-20,Bronze
+CUS-0091,Sneha Joshi,New,West,Ahmedabad,2024-08-04,Bronze
+CUS-0092,Riya Shah,Regular,South,Hyderabad,2024-04-17,Silver
+CUS-0093,Diya Joshi,Corporate,North,Delhi,2024-11-06,Gold
+CUS-0094,Kabir Iyer,VIP Loyal,Central,Raipur,2024-03-03,Platinum
+CUS-0095,Nandini Verma,New,West,Pune,2024-07-28,Bronze
+CUS-0096,Vikram Kapoor,VIP Loyal,West,Pune,2024-02-24,Platinum
+CUS-0097,Meera Verma,Regular,Central,Bhopal,2025-10-18,Silver
+CUS-0098,Nandini Shah,Regular,West,Pune,2025-01-06,Silver
+CUS-0099,Kabir Pandey,Regular,East,Bhubaneswar,2025-10-12,Silver
+CUS-0100,Manav Sharma,VIP Loyal,South,Kochi,2024-11-24,Platinum
+CUS-0101,Diya Joshi,VIP Loyal,East,Bhubaneswar,2024-02-09,Platinum
+CUS-0102,Nandini Verma,Regular,East,Kolkata,2024-03-15,Silver
+CUS-0103,Aditya Verma,Regular,North,Delhi,2024-02-29,Silver
+CUS-0104,Diya Mehta,Regular,North,Chandigarh,2024-08-16,Silver
+CUS-0105,Tanvi Nair,Corporate,West,Surat,2024-07-26,Gold
+CUS-0106,Neha Kapoor,VIP Loyal,South,Bengaluru,2024-05-27,Platinum
+CUS-0107,Aditya Pandey,VIP Loyal,West,Surat,2025-02-28,Platinum
+CUS-0108,Manav Banerjee,Corporate,South,Chennai,2025-08-05,Gold
+CUS-0109,Ishita Iyer,Regular,North,Jaipur,2025-03-20,Silver
+CUS-0110,Anurag Pandey,New,South,Chennai,2024-07-19,Bronze
+CUS-0111,Siddharth Banerjee,New,West,Mumbai,2025-11-29,Bronze
+CUS-0112,Vivaan Deshmukh,Corporate,South,Chennai,2024-06-04,Gold
+CUS-0113,Aditya Pandey,New,South,Hyderabad,2024-02-04,Bronze
+CUS-0114,Sneha Pandey,Regular,South,Kochi,2024-03-25,Silver
+CUS-0115,Riya Banerjee,VIP Loyal,West,Vadodara,2025-01-26,Platinum
+CUS-0116,Meera Banerjee,New,North,Delhi,2025-08-12,Bronze
+CUS-0117,Rohan Malhotra,VIP Loyal,South,Kochi,2024-03-16,Platinum
+CUS-0118,Devansh Nair,VIP Loyal,West,Mumbai,2024-08-18,Platinum
+CUS-0119,Karan Rao,New,West,Mumbai,2025-06-17,Bronze
+CUS-0120,Kabir Kapoor,VIP Loyal,South,Kochi,2025-04-19,Platinum
+CUS-0121,Diya Rao,New,South,Chennai,2025-11-28,Bronze
+CUS-0122,Kabir Deshmukh,Corporate,South,Chennai,2024-02-11,Gold
+CUS-0123,Rahul Rao,New,North,Delhi,2025-02-19,Bronze
+CUS-0124,Anurag Rao,Regular,North,Delhi,2025-07-13,Silver
+CUS-0125,Priya Iyer,Regular,South,Kochi,2024-03-27,Silver
+CUS-0126,Rahul Krishnan,New,West,Vadodara,2024-06-29,Bronze
+CUS-0127,Meera Banerjee,Corporate,Central,Indore,2024-04-10,Gold
+CUS-0128,Sneha Pandey,Corporate,North,Jaipur,2025-07-02,Gold
+CUS-0129,Kavya Mehta,New,West,Ahmedabad,2025-06-22,Bronze
+CUS-0130,Pooja Mehta,Regular,West,Pune,2024-04-18,Silver
+CUS-0131,Manav Mehta,Corporate,West,Pune,2024-08-17,Gold
+CUS-0132,Anurag Pandey,Regular,West,Ahmedabad,2024-07-27,Silver
+CUS-0133,Ishita Sharma,VIP Loyal,East,Kolkata,2024-05-05,Platinum
+CUS-0134,Anurag Nair,VIP Loyal,South,Kochi,2025-07-24,Platinum
+CUS-0135,Riya Kulkarni,VIP Loyal,North,Delhi,2024-09-05,Platinum
+CUS-0136,Ishita Kapoor,New,West,Mumbai,2025-09-12,Bronze
+CUS-0137,Riya Rao,VIP Loyal,South,Bengaluru,2024-01-11,Platinum
+CUS-0138,Anurag Kulkarni,Regular,West,Mumbai,2024-05-23,Silver
+CUS-0139,Kavya Krishnan,VIP Loyal,South,Bengaluru,2025-10-03,Platinum
+CUS-0140,Anurag Iyer,VIP Loyal,Central,Indore,2025-05-23,Platinum
+CUS-0141,Devansh Malhotra,VIP Loyal,West,Vadodara,2024-12-03,Platinum
+CUS-0142,Neha Banerjee,VIP Loyal,East,Patna,2025-09-12,Platinum
+CUS-0143,Rahul Sharma,New,North,Jaipur,2024-07-05,Bronze
+CUS-0144,Kavya Mehta,Corporate,North,Chandigarh,2025-11-09,Gold
+CUS-0145,Anurag Sharma,New,South,Bengaluru,2024-07-05,Bronze
+CUS-0146,Riya Shah,New,North,Chandigarh,2024-04-24,Bronze
+CUS-0147,Riya Malhotra,VIP Loyal,North,Chandigarh,2024-09-16,Platinum
+CUS-0148,Devansh Sharma,Regular,North,Chandigarh,2024-07-30,Silver
+CUS-0149,Arjun Banerjee,Corporate,West,Surat,2024-07-03,Gold
+CUS-0150,Ishita Sharma,New,West,Vadodara,2025-08-31,Bronze
+CUS-0151,Sneha Shah,New,West,Ahmedabad,2024-09-14,Bronze
+CUS-0152,Siddharth Patel,Corporate,West,Ahmedabad,2024-08-11,Gold
+CUS-0153,Devansh Kulkarni,Corporate,South,Hyderabad,2025-04-18,Gold
+CUS-0154,Aarav Malhotra,Corporate,West,Surat,2025-02-08,Gold
+CUS-0155,Pooja Kapoor,New,Central,Indore,2025-07-16,Bronze
+CUS-0156,Rohan Kapoor,Regular,West,Surat,2025-07-19,Silver
+CUS-0157,Rahul Pandey,VIP Loyal,West,Vadodara,2024-03-22,Platinum
+CUS-0158,Siddharth Pandey,VIP Loyal,North,Chandigarh,2024-09-28,Platinum
+CUS-0159,Nandini Shah,VIP Loyal,West,Pune,2025-05-17,Platinum
+CUS-0160,Riya Joshi,New,West,Pune,2024-10-09,Bronze
+CUS-0161,Vikram Joshi,New,Central,Nagpur,2024-06-29,Bronze
+CUS-0162,Devansh Shah,VIP Loyal,West,Pune,2025-01-10,Platinum
+CUS-0163,Meera Mehta,Regular,West,Mumbai,2024-10-08,Silver
+CUS-0164,Devansh Shah,VIP Loyal,North,Chandigarh,2025-09-11,Platinum
+CUS-0165,Pooja Shah,New,West,Ahmedabad,2024-05-15,Bronze
+CUS-0166,Nandini Kulkarni,Regular,South,Hyderabad,2025-09-20,Silver
+CUS-0167,Vikram Joshi,Corporate,East,Bhubaneswar,2024-11-09,Gold
+CUS-0168,Sneha Kulkarni,New,Central,Indore,2025-04-30,Bronze
+CUS-0169,Anurag Sharma,Regular,North,Chandigarh,2025-09-24,Silver
+CUS-0170,Rahul Sharma,Regular,East,Bhubaneswar,2024-10-01,Silver
+CUS-0171,Ishita Mehta,VIP Loyal,North,Lucknow,2024-02-29,Platinum
+CUS-0172,Sneha Verma,Regular,Central,Raipur,2025-11-30,Silver
+CUS-0173,Neha Joshi,Regular,South,Chennai,2024-06-19,Silver
+CUS-0174,Pooja Krishnan,Corporate,East,Bhubaneswar,2025-05-10,Gold
+CUS-0175,Sneha Krishnan,VIP Loyal,West,Mumbai,2024-01-07,Platinum
+CUS-0176,Diya Kulkarni,Regular,South,Kochi,2024-08-15,Silver
+CUS-0177,Ishita Nair,New,West,Mumbai,2024-08-15,Bronze
+CUS-0178,Anurag Sharma,Regular,South,Kochi,2024-09-15,Silver
+CUS-0179,Pooja Malhotra,New,East,Kolkata,2025-01-03,Bronze
+CUS-0180,Anurag Iyer,VIP Loyal,Central,Indore,2025-05-20,Platinum
+CUS-0181,Neha Deshmukh,Regular,North,Lucknow,2025-02-17,Silver
+CUS-0182,Nandini Iyer,VIP Loyal,Central,Indore,2024-07-30,Platinum
+CUS-0183,Arjun Rao,Regular,West,Pune,2025-07-06,Silver
+CUS-0184,Vivaan Nair,New,South,Kochi,2025-10-14,Bronze
+CUS-0185,Siddharth Rao,Regular,West,Vadodara,2024-08-14,Silver
+CUS-0186,Arjun Shah,VIP Loyal,West,Vadodara,2025-04-12,Platinum
+CUS-0187,Aditya Banerjee,Regular,South,Hyderabad,2025-10-21,Silver
+CUS-0188,Rahul Malhotra,New,North,Chandigarh,2025-10-06,Bronze
+CUS-0189,Karan Malhotra,New,Central,Bhopal,2025-06-28,Bronze
+CUS-0190,Karan Nair,Corporate,North,Delhi,2025-02-24,Gold
+CUS-0191,Kavya Deshmukh,VIP Loyal,East,Kolkata,2024-01-10,Platinum
+CUS-0192,Aditya Mehta,VIP Loyal,North,Lucknow,2024-08-16,Platinum
+CUS-0193,Tanvi Pandey,Corporate,South,Hyderabad,2024-01-18,Gold
+CUS-0194,Arjun Banerjee,Regular,South,Hyderabad,2025-05-19,Silver
+CUS-0195,Arjun Sharma,Regular,Central,Indore,2024-10-24,Silver
+CUS-0196,Sneha Verma,New,East,Patna,2024-07-11,Bronze
+CUS-0197,Manav Rao,Corporate,West,Pune,2024-02-18,Gold
+CUS-0198,Aditya Patel,Corporate,Central,Nagpur,2024-12-01,Gold
+CUS-0199,Aditya Kulkarni,VIP Loyal,West,Pune,2025-01-05,Platinum
+CUS-0200,Kavya Iyer,New,South,Hyderabad,2025-02-27,Bronze
+CUS-0201,Devansh Pandey,VIP Loyal,West,Vadodara,2024-01-18,Platinum
+CUS-0202,Vivaan Verma,New,North,Lucknow,2025-04-06,Bronze
+CUS-0203,Priya Mehta,New,East,Patna,2024-04-10,Bronze
+CUS-0204,Rohan Rao,Corporate,East,Patna,2025-01-04,Gold
+CUS-0205,Anurag Rao,VIP Loyal,North,Delhi,2025-04-01,Platinum
+CUS-0206,Meera Malhotra,New,West,Mumbai,2024-01-31,Bronze
+CUS-0207,Rahul Deshmukh,Regular,West,Vadodara,2025-11-10,Silver
+CUS-0208,Meera Deshmukh,VIP Loyal,South,Bengaluru,2024-04-30,Platinum
+CUS-0209,Aditya Sharma,Corporate,North,Delhi,2024-04-18,Gold
+CUS-0210,Ishita Banerjee,Corporate,North,Jaipur,2024-03-21,Gold
+CUS-0211,Siddharth Patel,Regular,Central,Indore,2025-06-08,Silver
+CUS-0212,Nandini Rao,Regular,North,Delhi,2025-07-07,Silver
+CUS-0213,Kavya Sharma,Regular,South,Chennai,2024-12-28,Silver
+CUS-0214,Rahul Kulkarni,New,South,Bengaluru,2025-09-16,Bronze
+CUS-0215,Meera Krishnan,Corporate,West,Ahmedabad,2024-09-24,Gold
+CUS-0216,Siddharth Iyer,VIP Loyal,South,Bengaluru,2025-07-14,Platinum
+CUS-0217,Rahul Mehta,VIP Loyal,West,Surat,2025-01-29,Platinum
+CUS-0218,Manav Kulkarni,VIP Loyal,South,Hyderabad,2025-10-14,Platinum
+CUS-0219,Meera Deshmukh,Corporate,East,Bhubaneswar,2024-12-23,Gold
+CUS-0220,Riya Malhotra,New,North,Chandigarh,2024-12-18,Bronze
+CUS-0221,Kavya Shah,VIP Loyal,West,Vadodara,2024-03-26,Platinum
+CUS-0222,Devansh Iyer,Corporate,South,Bengaluru,2024-11-18,Gold
+CUS-0223,Vivaan Malhotra,Regular,Central,Bhopal,2024-12-23,Silver
+CUS-0224,Priya Krishnan,Corporate,Central,Indore,2024-11-19,Gold
+CUS-0225,Ishita Pandey,Regular,North,Lucknow,2025-11-09,Silver
+CUS-0226,Siddharth Banerjee,Corporate,North,Delhi,2024-11-07,Gold
+CUS-0227,Nandini Kapoor,Regular,East,Patna,2025-10-06,Silver
+CUS-0228,Nandini Iyer,New,West,Ahmedabad,2025-02-04,Bronze
+CUS-0229,Vikram Krishnan,Regular,South,Chennai,2024-06-01,Silver
+CUS-0230,Riya Pandey,New,East,Kolkata,2024-03-30,Bronze
+CUS-0231,Sneha Deshmukh,VIP Loyal,West,Mumbai,2025-01-07,Platinum
+CUS-0232,Aditya Sharma,Regular,North,Delhi,2024-07-07,Silver
+CUS-0233,Neha Kulkarni,Regular,North,Jaipur,2025-03-29,Silver
+CUS-0234,Priya Kulkarni,VIP Loyal,West,Ahmedabad,2024-12-07,Platinum
+CUS-0235,Siddharth Kulkarni,New,South,Hyderabad,2025-06-15,Bronze
+CUS-0236,Vivaan Malhotra,Corporate,North,Delhi,2024-02-24,Gold
+CUS-0237,Neha Kapoor,Regular,Central,Nagpur,2025-02-19,Silver
+CUS-0238,Anurag Mehta,VIP Loyal,West,Vadodara,2024-12-12,Platinum
+CUS-0239,Nandini Malhotra,New,Central,Raipur,2025-06-07,Bronze
+CUS-0240,Sneha Kulkarni,Corporate,North,Jaipur,2024-01-10,Gold
+CUS-0241,Rohan Sharma,Regular,East,Bhubaneswar,2025-05-24,Silver
+CUS-0242,Rahul Joshi,New,Central,Nagpur,2024-12-30,Bronze
+CUS-0243,Tanvi Shah,Regular,South,Chennai,2025-11-10,Silver
+CUS-0244,Siddharth Krishnan,VIP Loyal,East,Kolkata,2025-05-18,Platinum
+CUS-0245,Siddharth Rao,Corporate,North,Lucknow,2024-04-24,Gold
+CUS-0246,Aditya Deshmukh,New,West,Vadodara,2024-06-19,Bronze
+CUS-0247,Aarav Malhotra,Regular,North,Delhi,2024-03-31,Silver
+CUS-0248,Rahul Malhotra,VIP Loyal,West,Mumbai,2024-07-13,Platinum
+CUS-0249,Karan Sharma,VIP Loyal,West,Pune,2025-10-15,Platinum
+CUS-0250,Rahul Shah,Corporate,Central,Indore,2024-12-08,Gold
+CUS-0251,Anurag Verma,Corporate,East,Patna,2025-06-16,Gold
+CUS-0252,Karan Banerjee,Corporate,West,Vadodara,2025-06-30,Gold
+CUS-0253,Diya Shah,VIP Loyal,South,Chennai,2024-06-20,Platinum
+CUS-0254,Kabir Kulkarni,VIP Loyal,North,Delhi,2024-02-21,Platinum
+CUS-0255,Arjun Mehta,Regular,West,Pune,2025-07-21,Silver
+CUS-0256,Arjun Pandey,New,South,Kochi,2025-08-29,Bronze
+CUS-0257,Riya Malhotra,Regular,West,Pune,2025-07-01,Silver
+CUS-0258,Devansh Banerjee,Regular,West,Vadodara,2025-06-11,Silver
+CUS-0259,Diya Verma,Regular,West,Vadodara,2025-01-13,Silver
+CUS-0260,Ishita Iyer,VIP Loyal,West,Surat,2025-06-12,Platinum
+CUS-0261,Rahul Krishnan,VIP Loyal,Central,Nagpur,2024-12-10,Platinum
+CUS-0262,Karan Verma,Regular,Central,Indore,2024-04-30,Silver
+CUS-0263,Nandini Verma,New,West,Vadodara,2025-09-25,Bronze
+CUS-0264,Vivaan Iyer,New,South,Chennai,2025-05-01,Bronze
+CUS-0265,Rahul Kulkarni,New,North,Delhi,2025-04-10,Bronze
+CUS-0266,Meera Shah,VIP Loyal,West,Ahmedabad,2024-04-27,Platinum
+CUS-0267,Diya Krishnan,VIP Loyal,West,Ahmedabad,2024-04-18,Platinum
+CUS-0268,Anurag Iyer,VIP Loyal,Central,Raipur,2024-04-20,Platinum
+CUS-0269,Meera Pandey,Regular,Central,Nagpur,2025-04-26,Silver
+CUS-0270,Neha Sharma,Corporate,South,Kochi,2024-08-21,Gold
+CUS-0271,Karan Malhotra,Regular,West,Surat,2024-09-24,Silver
+CUS-0272,Rahul Nair,Regular,South,Kochi,2024-04-05,Silver
+CUS-0273,Vikram Patel,VIP Loyal,Central,Nagpur,2024-08-08,Platinum
+CUS-0274,Tanvi Kulkarni,Regular,Central,Bhopal,2025-01-05,Silver
+CUS-0275,Vivaan Patel,VIP Loyal,West,Mumbai,2025-01-27,Platinum
+CUS-0276,Arjun Mehta,VIP Loyal,North,Chandigarh,2024-01-29,Platinum
+CUS-0277,Meera Nair,New,South,Bengaluru,2024-11-07,Bronze
+CUS-0278,Riya Banerjee,Regular,South,Chennai,2024-09-08,Silver
+CUS-0279,Aditya Mehta,Corporate,North,Lucknow,2025-02-04,Gold
+CUS-0280,Rahul Verma,New,West,Vadodara,2025-07-16,Bronze
+CUS-0281,Kabir Krishnan,VIP Loyal,West,Vadodara,2024-12-16,Platinum
+CUS-0282,Rohan Mehta,Corporate,North,Jaipur,2024-09-18,Gold
+CUS-0283,Devansh Malhotra,Regular,South,Hyderabad,2024-04-02,Silver
+CUS-0284,Aarav Krishnan,VIP Loyal,North,Chandigarh,2024-04-29,Platinum
+CUS-0285,Meera Kapoor,New,North,Jaipur,2025-12-01,Bronze
+CUS-0286,Rohan Sharma,Regular,North,Jaipur,2025-09-06,Silver
+CUS-0287,Diya Shah,New,South,Chennai,2024-06-29,Bronze
+CUS-0288,Devansh Banerjee,Regular,South,Hyderabad,2024-10-29,Silver
+CUS-0289,Aarav Kapoor,Corporate,South,Chennai,2024-04-15,Gold
+CUS-0290,Kavya Rao,New,North,Chandigarh,2024-09-25,Bronze
+CUS-0291,Pooja Banerjee,Regular,West,Vadodara,2024-04-15,Silver
+CUS-0292,Diya Sharma,Regular,West,Surat,2025-10-20,Silver
+CUS-0293,Rahul Patel,VIP Loyal,East,Patna,2025-08-09,Platinum
+CUS-0294,Pooja Kapoor,VIP Loyal,South,Bengaluru,2024-03-22,Platinum
+CUS-0295,Devansh Rao,New,North,Delhi,2024-08-31,Bronze
+CUS-0296,Pooja Krishnan,Regular,South,Bengaluru,2024-11-11,Silver
+CUS-0297,Aditya Kulkarni,Corporate,Central,Raipur,2024-02-18,Gold
+CUS-0298,Ishita Joshi,New,West,Vadodara,2024-08-10,Bronze
+CUS-0299,Riya Shah,New,South,Chennai,2025-03-21,Bronze
+CUS-0300,Manav Banerjee,New,South,Bengaluru,2025-01-22,Bronze
+CUS-0301,Aditya Rao,New,North,Lucknow,2024-05-29,Bronze
+CUS-0302,Pooja Kulkarni,Corporate,East,Kolkata,2024-09-26,Gold
+CUS-0303,Vivaan Deshmukh,New,North,Delhi,2025-02-05,Bronze
+CUS-0304,Pooja Sharma,New,West,Pune,2025-08-26,Bronze
+CUS-0305,Siddharth Kapoor,Corporate,North,Delhi,2024-06-04,Gold
+CUS-0306,Devansh Nair,Regular,North,Lucknow,2024-09-02,Silver
+CUS-0307,Devansh Rao,Corporate,South,Kochi,2025-04-02,Gold
+CUS-0308,Tanvi Kulkarni,New,North,Lucknow,2025-08-25,Bronze
+CUS-0309,Pooja Mehta,Regular,East,Kolkata,2025-10-18,Silver
+CUS-0310,Tanvi Joshi,VIP Loyal,East,Patna,2024-08-06,Platinum
+CUS-0311,Neha Rao,VIP Loyal,West,Mumbai,2024-03-08,Platinum
+CUS-0312,Arjun Kulkarni,Regular,West,Ahmedabad,2025-03-10,Silver
+CUS-0313,Rahul Krishnan,Corporate,West,Surat,2025-11-13,Gold
+CUS-0314,Sneha Pandey,New,South,Hyderabad,2025-04-10,Bronze
+CUS-0315,Aditya Sharma,Regular,North,Delhi,2025-02-18,Silver
+CUS-0316,Manav Banerjee,New,South,Kochi,2024-10-30,Bronze
+CUS-0317,Kabir Mehta,Regular,West,Vadodara,2025-02-17,Silver
+CUS-0318,Vivaan Deshmukh,Regular,West,Pune,2025-06-17,Silver
+CUS-0319,Karan Sharma,Regular,North,Delhi,2025-08-10,Silver
+CUS-0320,Aditya Iyer,VIP Loyal,North,Chandigarh,2024-03-11,Platinum
+CUS-0321,Siddharth Verma,Regular,West,Vadodara,2024-02-01,Silver
+CUS-0322,Siddharth Patel,New,North,Chandigarh,2025-05-17,Bronze
+CUS-0323,Priya Kapoor,VIP Loyal,North,Chandigarh,2025-11-01,Platinum
+CUS-0324,Priya Sharma,VIP Loyal,East,Kolkata,2025-03-24,Platinum
+CUS-0325,Aarav Sharma,New,South,Bengaluru,2024-12-23,Bronze
+CUS-0326,Devansh Iyer,Regular,North,Lucknow,2024-06-10,Silver
+CUS-0327,Neha Krishnan,Regular,West,Vadodara,2024-09-26,Silver
+CUS-0328,Siddharth Nair,VIP Loyal,South,Hyderabad,2024-02-04,Platinum
+CUS-0329,Neha Deshmukh,VIP Loyal,North,Jaipur,2024-06-06,Platinum
+CUS-0330,Riya Mehta,Regular,South,Bengaluru,2025-03-13,Silver
+CUS-0331,Diya Krishnan,Corporate,North,Delhi,2025-06-15,Gold
+CUS-0332,Karan Shah,VIP Loyal,South,Kochi,2024-06-28,Platinum
+CUS-0333,Devansh Iyer,Regular,West,Pune,2024-02-12,Silver
+CUS-0334,Aarav Rao,VIP Loyal,Central,Indore,2025-10-27,Platinum
+CUS-0335,Manav Shah,Corporate,East,Kolkata,2024-05-18,Gold
+CUS-0336,Vivaan Mehta,Corporate,South,Bengaluru,2024-05-08,Gold
+CUS-0337,Rahul Sharma,New,East,Bhubaneswar,2025-03-26,Bronze
+CUS-0338,Aditya Iyer,Corporate,North,Chandigarh,2025-06-29,Gold
+CUS-0339,Priya Joshi,New,Central,Raipur,2025-01-26,Bronze
+CUS-0340,Aditya Joshi,Corporate,West,Mumbai,2024-08-04,Gold
+CUS-0341,Kabir Sharma,New,Central,Raipur,2024-05-27,Bronze
+CUS-0342,Devansh Verma,New,West,Mumbai,2024-01-04,Bronze
+CUS-0343,Anurag Mehta,Corporate,Central,Raipur,2024-12-28,Gold
+CUS-0344,Pooja Iyer,Corporate,West,Pune,2024-04-27,Gold
+CUS-0345,Devansh Joshi,New,North,Delhi,2025-07-11,Bronze
+CUS-0346,Riya Malhotra,Corporate,West,Pune,2024-05-11,Gold
+CUS-0347,Devansh Malhotra,Regular,North,Chandigarh,2024-11-01,Silver
+CUS-0348,Meera Patel,VIP Loyal,West,Vadodara,2025-03-09,Platinum
+CUS-0349,Devansh Verma,Regular,East,Bhubaneswar,2025-11-21,Silver
+CUS-0350,Meera Nair,Regular,North,Jaipur,2024-02-01,Silver

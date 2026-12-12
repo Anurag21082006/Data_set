@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Power BI temp/cache files
+*.pbix.tmp
+*.abf
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.tmp
+~$*.docx
