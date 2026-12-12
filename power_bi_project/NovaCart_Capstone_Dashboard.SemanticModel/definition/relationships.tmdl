@@ -1,0 +1,11 @@
+relationship rel_FactOrders_DimCustomers
+	fromColumn: Fact_Orders.Customer_ID
+	toColumn: Dim_Customers.Customer_ID
+
+relationship rel_FactOrders_DimProducts
+	fromColumn: Fact_Orders.Product_ID
+	toColumn: Dim_Products.Product_ID
+
+relationship rel_FactOrders_DimDate
+	fromColumn: Fact_Orders.Order_Date
+	toColumn: Dim_Date.Date

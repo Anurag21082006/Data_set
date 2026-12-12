@@ -1,0 +1,160 @@
+{
+  "config": "{\"version\":\"5.51\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU06\",\"version\":\"5.51\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU06",
+            "path": "BaseThemes/CY24SU06.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "NovaCart Executive Analytics Dashboard",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSection1",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"kpi_net_revenue\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":65,\"z\":1000,\"width\":230,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Fact_Orders.Total Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Total Net Revenue\"},\"Name\":\"Fact_Orders.Total Net Revenue\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total Net Revenue'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 230,
+          "x": 20,
+          "y": 65,
+          "z": 1000
+        },
+        {
+          "config": "{\"name\":\"kpi_total_profit\",\"layouts\":[{\"id\":0,\"position\":{\"x\":268,\"y\":65,\"z\":1001,\"width\":230,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Fact_Orders.Total Profit\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Total Profit\"},\"Name\":\"Fact_Orders.Total Profit\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total Profit'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 230,
+          "x": 268,
+          "y": 65,
+          "z": 1001
+        },
+        {
+          "config": "{\"name\":\"kpi_profit_margin\",\"layouts\":[{\"id\":0,\"position\":{\"x\":516,\"y\":65,\"z\":1002,\"width\":230,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Fact_Orders.Profit Margin %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Profit Margin %\"},\"Name\":\"Fact_Orders.Profit Margin %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Profit Margin %'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 230,
+          "x": 516,
+          "y": 65,
+          "z": 1002
+        },
+        {
+          "config": "{\"name\":\"kpi_total_orders\",\"layouts\":[{\"id\":0,\"position\":{\"x\":764,\"y\":65,\"z\":1003,\"width\":230,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Fact_Orders.Total Orders\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Total Orders\"},\"Name\":\"Fact_Orders.Total Orders\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total Orders'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 230,
+          "x": 764,
+          "y": 65,
+          "z": 1003
+        },
+        {
+          "config": "{\"name\":\"kpi_return_rate\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1012,\"y\":65,\"z\":1004,\"width\":248,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Fact_Orders.Return Rate %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Return Rate %\"},\"Name\":\"Fact_Orders.Return Rate %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Return Rate %'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 248,
+          "x": 1012,
+          "y": 65,
+          "z": 1004
+        },
+        {
+          "config": "{\"name\":\"slicer_quarter\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":170,\"z\":1005,\"width\":200,\"height\":120}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Date.Quarter\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Dim_Date\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Quarter\"},\"Name\":\"Dim_Date.Quarter\"}]}}}",
+          "filters": "[]",
+          "height": 120,
+          "width": 200,
+          "x": 20,
+          "y": 170,
+          "z": 1005
+        },
+        {
+          "config": "{\"name\":\"slicer_region\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":300,\"z\":1006,\"width\":200,\"height\":130}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Customers.Region\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Customers\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Region\"},\"Name\":\"Dim_Customers.Region\"}]}}}",
+          "filters": "[]",
+          "height": 130,
+          "width": 200,
+          "x": 20,
+          "y": 300,
+          "z": 1006
+        },
+        {
+          "config": "{\"name\":\"slicer_category\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":440,\"z\":1007,\"width\":200,\"height\":130}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Products.Category\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Dim_Products\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Category\"},\"Name\":\"Dim_Products.Category\"}]}}}",
+          "filters": "[]",
+          "height": 130,
+          "width": 200,
+          "x": 20,
+          "y": 440,
+          "z": 1007
+        },
+        {
+          "config": "{\"name\":\"slicer_segment\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":580,\"z\":1008,\"width\":200,\"height\":120}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Customers.Customer_Segment\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Customers\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Customer_Segment\"},\"Name\":\"Dim_Customers.Customer_Segment\"}]}}}",
+          "filters": "[]",
+          "height": 120,
+          "width": 200,
+          "x": 20,
+          "y": 580,
+          "z": 1008
+        },
+        {
+          "config": "{\"name\":\"chart_col_category\",\"layouts\":[{\"id\":0,\"position\":{\"x\":235,\"y\":170,\"z\":1009,\"width\":495,\"height\":255}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Products.Category\",\"active\":true}],\"Y\":[{\"queryRef\":\"Fact_Orders.Total Net Revenue\"},{\"queryRef\":\"Fact_Orders.Total Profit\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Dim_Products\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Category\"},\"Name\":\"Dim_Products.Category\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Total Net Revenue\"},\"Name\":\"Fact_Orders.Total Net Revenue\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Total Profit\"},\"Name\":\"Fact_Orders.Total Profit\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Revenue & Profit by Category'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 255,
+          "width": 495,
+          "x": 235,
+          "y": 170,
+          "z": 1009
+        },
+        {
+          "config": "{\"name\":\"chart_line_monthly\",\"layouts\":[{\"id\":0,\"position\":{\"x\":745,\"y\":170,\"z\":1010,\"width\":515,\"height\":255}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Date.Month_Name\",\"active\":true}],\"Y\":[{\"queryRef\":\"Fact_Orders.Total Net Revenue\"},{\"queryRef\":\"Fact_Orders.Total Profit\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Dim_Date\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Month_Name\"},\"Name\":\"Dim_Date.Month_Name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Total Net Revenue\"},\"Name\":\"Fact_Orders.Total Net Revenue\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Total Profit\"},\"Name\":\"Fact_Orders.Total Profit\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Monthly Revenue & Profit Trend (2026)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 255,
+          "width": 515,
+          "x": 745,
+          "y": 170,
+          "z": 1010
+        },
+        {
+          "config": "{\"name\":\"chart_donut_segment\",\"layouts\":[{\"id\":0,\"position\":{\"x\":235,\"y\":440,\"z\":1011,\"width\":320,\"height\":260}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Customers.Customer_Segment\",\"active\":true}],\"Y\":[{\"queryRef\":\"Fact_Orders.Total Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Customers\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Customer_Segment\"},\"Name\":\"Dim_Customers.Customer_Segment\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Total Net Revenue\"},\"Name\":\"Fact_Orders.Total Net Revenue\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Revenue by Customer Segment'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260,
+          "width": 320,
+          "x": 235,
+          "y": 440,
+          "z": 1011
+        },
+        {
+          "config": "{\"name\":\"chart_bar_region\",\"layouts\":[{\"id\":0,\"position\":{\"x\":570,\"y\":440,\"z\":1012,\"width\":340,\"height\":260}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Customers.Region\",\"active\":true}],\"Y\":[{\"queryRef\":\"Fact_Orders.Total Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Customers\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Region\"},\"Name\":\"Dim_Customers.Region\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Total Net Revenue\"},\"Name\":\"Fact_Orders.Total Net Revenue\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Net Revenue by Region'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260,
+          "width": 340,
+          "x": 570,
+          "y": 440,
+          "z": 1012
+        },
+        {
+          "config": "{\"name\":\"chart_scatter_delivery\",\"layouts\":[{\"id\":0,\"position\":{\"x\":925,\"y\":440,\"z\":1013,\"width\":335,\"height\":260}}],\"singleVisual\":{\"visualType\":\"scatterChart\",\"projections\":{\"Details\":[{\"queryRef\":\"Dim_Customers.Region\",\"active\":true}],\"X\":[{\"queryRef\":\"Fact_Orders.Avg Delivery Days\"}],\"Y\":[{\"queryRef\":\"Fact_Orders.Avg Customer Rating\"}],\"Size\":[{\"queryRef\":\"Fact_Orders.Return Rate %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Customers\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"Fact_Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Region\"},\"Name\":\"Dim_Customers.Region\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Avg Delivery Days\"},\"Name\":\"Fact_Orders.Avg Delivery Days\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Avg Customer Rating\"},\"Name\":\"Fact_Orders.Avg Customer Rating\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Return Rate %\"},\"Name\":\"Fact_Orders.Return Rate %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Delivery Days vs. Rating & Return Rate'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260,
+          "width": 335,
+          "x": 925,
+          "y": 440,
+          "z": 1013
+        }
+      ],
+      "width": 1280
+    }
+  ]
+}

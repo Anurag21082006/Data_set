@@ -1,0 +1,189 @@
+table Fact_Orders
+	lineageTag: a1b2c3d4-0001-0001-0001-000000000001
+
+	measure 'Total Net Revenue' = SUM(Fact_Orders[Net_Sales])
+		formatString: \$#,0.00
+		lineageTag: m6000001-0001-0001-0001-000000000001
+
+	measure 'Gross Revenue' = SUM(Fact_Orders[Gross_Sales])
+		formatString: \$#,0.00
+		lineageTag: m6000001-0001-0001-0001-000000000002
+
+	measure 'Total Profit' = SUM(Fact_Orders[Profit])
+		formatString: \$#,0.00
+		lineageTag: m6000001-0001-0001-0001-000000000003
+
+	measure 'Profit Margin %' = DIVIDE([Total Profit], [Total Net Revenue], 0)
+		formatString: 0.00%
+		lineageTag: m6000001-0001-0001-0001-000000000004
+
+	measure 'Total Orders' = COUNTROWS(Fact_Orders)
+		formatString: #,0
+		lineageTag: m6000001-0001-0001-0001-000000000005
+
+	measure 'Total Units Sold' = SUM(Fact_Orders[Quantity])
+		formatString: #,0
+		lineageTag: m6000001-0001-0001-0001-000000000006
+
+	measure 'Average Order Value' = DIVIDE([Total Net Revenue], [Total Orders], 0)
+		formatString: \$#,0.00
+		lineageTag: m6000001-0001-0001-0001-000000000007
+
+	measure 'Avg Customer Rating' = AVERAGE(Fact_Orders[Customer_Rating])
+		formatString: 0.00
+		lineageTag: m6000001-0001-0001-0001-000000000008
+
+	measure 'Return Rate %' = DIVIDE(SUM(Fact_Orders[Is_Returned]), [Total Orders], 0)
+		formatString: 0.00%
+		lineageTag: m6000001-0001-0001-0001-000000000009
+
+	measure 'Avg Delivery Days' = AVERAGE(Fact_Orders[Delivery_Days])
+		formatString: 0.00
+		lineageTag: m6000001-0001-0001-0001-000000000010
+
+	column Order_ID
+		dataType: string
+		isKey
+		lineageTag: c1000001-0001-0001-0001-000000000001
+		summarizeBy: none
+		sourceColumn: Order_ID
+
+	column Order_Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: c1000001-0001-0001-0001-000000000002
+		summarizeBy: none
+		sourceColumn: Order_Date
+
+	column Customer_ID
+		dataType: string
+		lineageTag: c1000001-0001-0001-0001-000000000003
+		summarizeBy: none
+		sourceColumn: Customer_ID
+
+	column Product_ID
+		dataType: string
+		lineageTag: c1000001-0001-0001-0001-000000000004
+		summarizeBy: none
+		sourceColumn: Product_ID
+
+	column Acquisition_Channel
+		dataType: string
+		lineageTag: c1000001-0001-0001-0001-000000000005
+		summarizeBy: none
+		sourceColumn: Acquisition_Channel
+
+	column Payment_Method
+		dataType: string
+		lineageTag: c1000001-0001-0001-0001-000000000006
+		summarizeBy: none
+		sourceColumn: Payment_Method
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: c1000001-0001-0001-0001-000000000007
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+	column Unit_Price
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: c1000001-0001-0001-0001-000000000008
+		summarizeBy: average
+		sourceColumn: Unit_Price
+
+	column Discount_Pct
+		dataType: double
+		lineageTag: c1000001-0001-0001-0001-000000000009
+		summarizeBy: average
+		sourceColumn: Discount_Pct
+
+	column Delivery_Days
+		dataType: int64
+		lineageTag: c1000001-0001-0001-0001-000000000010
+		summarizeBy: average
+		sourceColumn: Delivery_Days
+
+	column Customer_Rating
+		dataType: double
+		lineageTag: c1000001-0001-0001-0001-000000000011
+		summarizeBy: average
+		sourceColumn: Customer_Rating
+
+	column Return_Status
+		dataType: string
+		lineageTag: c1000001-0001-0001-0001-000000000012
+		summarizeBy: none
+		sourceColumn: Return_Status
+
+	column Gross_Sales
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: c1000001-0001-0001-0001-000000000013
+		summarizeBy: sum
+		sourceColumn: Gross_Sales
+
+	column Discount_Amount
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: c1000001-0001-0001-0001-000000000014
+		summarizeBy: sum
+		sourceColumn: Discount_Amount
+
+	column Net_Sales
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: c1000001-0001-0001-0001-000000000015
+		summarizeBy: sum
+		sourceColumn: Net_Sales
+
+	column Total_Cost
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: c1000001-0001-0001-0001-000000000016
+		summarizeBy: sum
+		sourceColumn: Total_Cost
+
+	column Profit
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: c1000001-0001-0001-0001-000000000017
+		summarizeBy: sum
+		sourceColumn: Profit
+
+	column Profit_Margin_Pct
+		dataType: double
+		lineageTag: c1000001-0001-0001-0001-000000000018
+		summarizeBy: average
+		sourceColumn: Profit_Margin_Pct
+
+	column Is_Returned
+		dataType: int64
+		lineageTag: c1000001-0001-0001-0001-000000000019
+		summarizeBy: sum
+		sourceColumn: Is_Returned
+
+	column Delivery_Tier
+		dataType: string
+		lineageTag: c1000001-0001-0001-0001-000000000020
+		summarizeBy: none
+		sourceColumn: Delivery_Tier
+
+	partition Fact_Orders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\vppan\OneDrive\Documents\All code work\Internship\InterNova\week_6\dataset\ecommerce_orders_clean.csv"), [Delimiter=",", Columns=29, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {
+				        {"Order_ID", type text}, {"Order_Date", type date}, {"Customer_ID", type text}, {"Product_ID", type text},
+				        {"Acquisition_Channel", type text}, {"Payment_Method", type text}, {"Quantity", Int64.Type},
+				        {"Unit_Price", type number}, {"Discount_Pct", type number}, {"Delivery_Days", Int64.Type},
+				        {"Customer_Rating", type number}, {"Return_Status", type text}, {"Gross_Sales", type number},
+				        {"Discount_Amount", type number}, {"Net_Sales", type number}, {"Total_Cost", type number},
+				        {"Profit", type number}, {"Profit_Margin_Pct", type number}, {"Is_Returned", Int64.Type},
+				        {"Delivery_Tier", type text}
+				    })
+				in
+				    ChangedTypes

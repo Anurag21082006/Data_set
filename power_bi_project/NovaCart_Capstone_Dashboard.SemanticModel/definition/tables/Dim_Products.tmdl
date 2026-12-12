@@ -1,0 +1,54 @@
+table Dim_Products
+	lineageTag: a1b2c3d4-0003-0001-0001-000000000001
+
+	column Product_ID
+		dataType: string
+		isKey
+		lineageTag: c3000001-0001-0001-0001-000000000001
+		summarizeBy: none
+		sourceColumn: Product_ID
+
+	column Product_Name
+		dataType: string
+		lineageTag: c3000001-0001-0001-0001-000000000002
+		summarizeBy: none
+		sourceColumn: Product_Name
+
+	column Category
+		dataType: string
+		lineageTag: c3000001-0001-0001-0001-000000000003
+		summarizeBy: none
+		sourceColumn: Category
+
+	column Sub_Category
+		dataType: string
+		lineageTag: c3000001-0001-0001-0001-000000000004
+		summarizeBy: none
+		sourceColumn: Sub_Category
+
+	column Unit_Cost
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: c3000001-0001-0001-0001-000000000005
+		summarizeBy: none
+		sourceColumn: Unit_Cost
+
+	column List_Price
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: c3000001-0001-0001-0001-000000000006
+		summarizeBy: none
+		sourceColumn: List_Price
+
+	partition Dim_Products = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\vppan\OneDrive\Documents\All code work\Internship\InterNova\week_6\dataset\dim_products.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {
+				        {"Product_ID", type text}, {"Product_Name", type text}, {"Category", type text},
+				        {"Sub_Category", type text}, {"Unit_Cost", type number}, {"List_Price", type number}
+				    })
+				in
+				    ChangedTypes

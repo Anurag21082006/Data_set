@@ -1,0 +1,30 @@
+// ============================================================================
+// NovaCart E-Commerce Capstone — Power BI DAX Measures
+// ============================================================================
+
+Total Net Revenue = SUM(Fact_Orders[Net_Sales])
+
+Gross Revenue = SUM(Fact_Orders[Gross_Sales])
+
+Total Profit = SUM(Fact_Orders[Profit])
+
+Profit Margin % = DIVIDE([Total Profit], [Total Net Revenue], 0)
+
+Total Orders = COUNTROWS(Fact_Orders)
+
+Total Units Sold = SUM(Fact_Orders[Quantity])
+
+Average Order Value = DIVIDE([Total Net Revenue], [Total Orders], 0)
+
+Avg Customer Rating = AVERAGE(Fact_Orders[Customer_Rating])
+
+Return Rate % = DIVIDE(SUM(Fact_Orders[Is_Returned]), [Total Orders], 0)
+
+Avg Delivery Days = AVERAGE(Fact_Orders[Delivery_Days])
+
+% of Total Revenue =
+DIVIDE(
+    [Total Net Revenue],
+    CALCULATE([Total Net Revenue], ALL(Fact_Orders)),
+    0
+)

@@ -1,0 +1,70 @@
+table Dim_Date
+	lineageTag: a1b2c3d4-0004-0001-0001-000000000001
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: c4000001-0001-0001-0001-000000000001
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: c4000001-0001-0001-0001-000000000002
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Quarter
+		dataType: string
+		lineageTag: c4000001-0001-0001-0001-000000000003
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column Month_Num
+		dataType: int64
+		formatString: 0
+		lineageTag: c4000001-0001-0001-0001-000000000004
+		summarizeBy: none
+		sourceColumn: Month_Num
+
+	column Month_Name
+		dataType: string
+		lineageTag: c4000001-0001-0001-0001-000000000005
+		summarizeBy: none
+		sourceColumn: Month_Name
+		sortByColumn: Month_Num
+
+	column Month_Year
+		dataType: string
+		lineageTag: c4000001-0001-0001-0001-000000000006
+		summarizeBy: none
+		sourceColumn: Month_Year
+		sortByColumn: Month_Num
+
+	column Day_of_Week
+		dataType: string
+		lineageTag: c4000001-0001-0001-0001-000000000007
+		summarizeBy: none
+		sourceColumn: Day_of_Week
+
+	column Is_Weekend
+		dataType: string
+		lineageTag: c4000001-0001-0001-0001-000000000008
+		summarizeBy: none
+		sourceColumn: Is_Weekend
+
+	partition Dim_Date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\vppan\OneDrive\Documents\All code work\Internship\InterNova\week_6\dataset\dim_date.csv"), [Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {
+				        {"Date", type date}, {"Year", Int64.Type}, {"Quarter", type text},
+				        {"Month_Num", Int64.Type}, {"Month_Name", type text}, {"Month_Year", type text},
+				        {"Day_of_Week", type text}, {"Is_Weekend", type text}
+				    })
+				in
+				    ChangedTypes

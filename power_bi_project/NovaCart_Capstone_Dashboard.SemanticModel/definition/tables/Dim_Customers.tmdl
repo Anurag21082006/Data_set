@@ -1,0 +1,59 @@
+table Dim_Customers
+	lineageTag: a1b2c3d4-0002-0001-0001-000000000001
+
+	column Customer_ID
+		dataType: string
+		isKey
+		lineageTag: c2000001-0001-0001-0001-000000000001
+		summarizeBy: none
+		sourceColumn: Customer_ID
+
+	column Customer_Name
+		dataType: string
+		lineageTag: c2000001-0001-0001-0001-000000000002
+		summarizeBy: none
+		sourceColumn: Customer_Name
+
+	column Customer_Segment
+		dataType: string
+		lineageTag: c2000001-0001-0001-0001-000000000003
+		summarizeBy: none
+		sourceColumn: Customer_Segment
+
+	column Region
+		dataType: string
+		lineageTag: c2000001-0001-0001-0001-000000000004
+		summarizeBy: none
+		sourceColumn: Region
+
+	column City
+		dataType: string
+		lineageTag: c2000001-0001-0001-0001-000000000005
+		summarizeBy: none
+		sourceColumn: City
+
+	column Signup_Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: c2000001-0001-0001-0001-000000000006
+		summarizeBy: none
+		sourceColumn: Signup_Date
+
+	column Loyalty_Tier
+		dataType: string
+		lineageTag: c2000001-0001-0001-0001-000000000007
+		summarizeBy: none
+		sourceColumn: Loyalty_Tier
+
+	partition Dim_Customers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\vppan\OneDrive\Documents\All code work\Internship\InterNova\week_6\dataset\dim_customers.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {
+				        {"Customer_ID", type text}, {"Customer_Name", type text}, {"Customer_Segment", type text},
+				        {"Region", type text}, {"City", type text}, {"Signup_Date", type date}, {"Loyalty_Tier", type text}
+				    })
+				in
+				    ChangedTypes
